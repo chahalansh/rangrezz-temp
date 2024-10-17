@@ -46,7 +46,7 @@ export default function RootLayout({ children }) {
             strokeLinecap="round"
           />
         </svg>
-        <img src="/images/logos/rangrezz virtical.png" alt="Logo" className="h-9 md:h-[4rem]" />4
+        <img src="/images/logos/rangrezz virtical.png" alt="Logo" className="h-9 md:h-[4rem]" />
         </span>
         <span className="text-white flex flex-row justify-evenly w-[25%] cursor-pointer">
           <a>Home</a>
