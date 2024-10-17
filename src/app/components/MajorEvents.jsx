@@ -18,7 +18,7 @@ export default function EventCards2() {
       <h1 className="text-center text-[2.5rem] md:text-[4rem] lg:text-[5rem] text-red-600 font-serif">Major Events</h1>
       <div className="flex flex-col items-center gap-8 md:gap-12">
         {/* Image Row */}
-        <div className="flex flex-col md:flex-row flex-wrap justify-center items-center gap-8">
+        <div className="flex md:flex-row justify-center items-center gap-8">
           <div className="w-full md:w-1/2 p-2">
             <img
               src="/images/MajorEvents/NukkadNatak.png"
