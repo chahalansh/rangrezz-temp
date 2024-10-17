@@ -24,7 +24,7 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <nav className="absolute z-[1] w-full bg-transparent p-4">
+        <nav className="absolute z-[30] w-full bg-transparent p-4 ">
       <div className="container mx-auto flex flex-row md:flex-row justify-center md:justify-start items-start gap-4 flex-wrap">
         <img src="/images/logos/chitkara.png" alt="Logo" className="h-9"   layout='fill'/>
         <svg

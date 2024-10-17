@@ -30,13 +30,13 @@ export default function Hero() {
     return (
         <>
         <div className="bg-black min-h-screen w-screen flex justify-center items-center">
-            <div className="w-[95vw] h-[90vh] absolute rounded-xl">
+            <div className="w-[95vw] h-[90vh] absolute rounded-xl z-[0]">
             <img
                 src={images[currentIndex]}
                 alt="Slideshow"
                 className={`w-full h-full object-cover rounded-xl transition-opacity duration-500 ${fade ? 'opacity-25' : 'opacity-0'}`}
             />
-            <div className="absolute inset-0 bg-gradient-to-r from-black via-transparent to-black opacity-90 rounded-xl"></div>
+            <div className="absolute inset-0 bg-gradient-to-r from-black via-transparent to-black opacity-50 rounded-xl z-[1]"></div>
             </div>
                 <span className="flex flex-col justify-center h-screen w-[90vw] gap-6 z-20">
                     <h1 className="title text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-9xl text-red-600">
