@@ -28,7 +28,7 @@ export default function EventCards2() {
           </div>
           <div className="w-full md:w-1/2 p-2">
             <img
-              src="/images/MajorEvents/Proscenium.png"
+              src="/images/MajorEvents/proscenium.png"
               alt="Proscenium"
               className="w-full h-[250px] sm:h-[300px] md:h-[400px] lg:h-[450px] object-cover rounded-lg shadow-lg transition-transform transform hover:scale-105"
             />

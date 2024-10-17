@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState, useEffect } from 'react';
-import Image from 'next/image';
+import Timer from './Timer';
 
 export default function Hero() {
     const images = [
@@ -45,6 +45,9 @@ export default function Hero() {
                     <p className="text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl w-[55%] text-white font-serif">
                         Zikr: The Language of Memories, The Stage of Expressions
                     </p>
+                    <span>
+                    <Timer/>
+                    </span>
                 </span>
         </div>
         </>
