@@ -1,5 +1,6 @@
 import localFont from "next/font/local";
 import "./globals.css";
+import Image from "next/image";
 
 const geistSans = localFont({
   src: "./fonts/GeistVF.woff",
@@ -25,7 +26,7 @@ export default function RootLayout({ children }) {
       >
         <nav className="absolute z-[1] w-full bg-transparent p-4">
       <div className="container mx-auto flex flex-row md:flex-row justify-center md:justify-start items-start gap-4 flex-wrap">
-        <img src="/images/logos/chitkara.png" alt="Logo" className="h-9" />
+        <img src="/images/logos/chitkara.png" alt="Logo" className="h-9"   layout='fill'/>
         <svg
           width="2"
           height="61"

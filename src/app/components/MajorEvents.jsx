@@ -20,7 +20,7 @@ export default function EventCards2() {
         {/* Image Row */}
         <div className="flex md:flex-row justify-center items-center gap-8">
           <div className="w-full md:w-1/2 p-2">
-            <Image
+            <img
               src="/images/MajorEvents/NukkadNatak.png"
               alt="Nukkad Natak"
               className="w-full h-[250px] sm:h-[300px] md:h-[400px] lg:h-[450px] object-cover rounded-lg shadow-lg transition-transform transform hover:scale-105"

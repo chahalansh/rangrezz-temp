@@ -29,7 +29,7 @@ export default function EventCards() {
             onMouseEnter={() => setHoveredCard(card.id)}
             onMouseLeave={() => setHoveredCard(null)}
           >
-            <Image
+            <img
               src={card.img}
               alt={card.title}
               className="w-full h-[400px] object-cover rounded-lg shadow-lg transition-transform transform group-hover:scale-110"
