@@ -34,6 +34,13 @@ export default function EventCards() {
               alt={card.title}
               className="w-full h-[400px] object-cover rounded-lg shadow-lg transition-transform transform group-hover:scale-110"
             />
+            <div
+              className="absolute inset-[-20px] bg-black bg-opacity-80 opacity-0 group-hover:opacity-100 transition-opacity flex justify-center items-center rounded-lg"
+            >
+              <button className="text-black px-6 py-3 bg-white rounded-lg">
+                Register Now
+              </button>
+            </div>
           </div>
         ))}
       </div>
