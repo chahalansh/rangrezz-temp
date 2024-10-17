@@ -26,14 +26,51 @@ export default function Hero() {
         return () => clearInterval(interval);
     }, [images.length]);
 
+    useEffect(() => {
+        const spotlight = document.querySelector('.spotlight');
+
+        if (!spotlight) return;
+
+        let spotlightSize = 'transparent 160px, rgba(0, 0, 0, 0.85) 200px';
+
+        const updateSpotlight = (e) => {
+            const { pageX, pageY } = e;
+            spotlight.style.backgroundImage = `radial-gradient(circle at ${pageX / window.innerWidth * 100}% ${pageY / window.innerHeight * 100}%, ${spotlightSize})`;
+        };
+
+        const handleMouseDown = () => {
+            spotlightSize = 'transparent 130px, rgba(0, 0, 0, 0.95) 150px';
+        };
+
+        const handleMouseUp = () => {
+            spotlightSize = 'transparent 160px, rgba(0, 0, 0, 0.85) 200px';
+        };
+
+        window.addEventListener('mousemove', updateSpotlight);
+        window.addEventListener('mousedown', handleMouseDown);
+        window.addEventListener('mouseup', handleMouseUp);
+
+        return () => {
+            window.removeEventListener('mousemove', updateSpotlight);
+            window.removeEventListener('mousedown', handleMouseDown);
+            window.removeEventListener('mouseup', handleMouseUp);
+        };
+    }, []);
+
     return (
         <>
         <div className="bg-black min-h-screen w-screen flex justify-center items-center">
+            <div
+            style={{
+                backgroundImage: 'radial-gradient(circle, transparent 160px, rgba(0, 0, 0, 0.85) 200px)',
+              }}
+             className="spotlight absolute h-[100%] w-[100%] z-10"
+             ></div>
             <div className="w-[95vw] h-[90vh] absolute rounded-xl">
             <img
                 src={images[currentIndex]}
                 alt="Slideshow"
-                className={`w-full h-full object-cover rounded-xl transition-opacity duration-500 ${fade ? 'opacity-25' : 'opacity-0'}`}
+                className={`w-full h-full object-cover rounded-xl transition-opacity duration-500 ${fade ? 'opacity-50' : 'opacity-0'}`}
             />
             <div className="absolute inset-0 bg-gradient-to-r from-black via-transparent to-black opacity-100 rounded-xl"></div>
             </div>
