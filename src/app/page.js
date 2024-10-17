@@ -2,6 +2,8 @@ import Hero from './components/hero';
 import Aboutus from './components/aboutus';
 import EventCards from './components/funevents';
 import EventCards2 from './components/MajorEvents';
+import Footer from './components/Footer';
+
 export default function Home() {
   return (
    <>
@@ -9,6 +11,7 @@ export default function Home() {
     <Aboutus/>
     <EventCards2/>
     <EventCards/>
+    <Footer/>
    </>
   );
 }

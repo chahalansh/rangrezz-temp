@@ -20,8 +20,8 @@ export default function Hero() {
             setTimeout(() => {
                 setCurrentIndex((prevIndex) => (prevIndex + 1) % images.length);
                 setFade(true);
-            }, 500); // Duration of the fade-out effect
-        }, 5000); // Change image every 3 seconds
+            }, 500);
+        }, 5000);
 
         return () => clearInterval(interval);
     }, [images.length]);
@@ -35,7 +35,7 @@ export default function Hero() {
                 alt="Slideshow"
                 className={`w-full h-full object-cover rounded-xl transition-opacity duration-500 ${fade ? 'opacity-25' : 'opacity-0'}`}
             />
-            <div className="absolute inset-0 bg-gradient-to-r from-black via-transparent to-black opacity-100 rounded-xl"></div>
+            <div className="absolute inset-0 bg-gradient-to-r from-black via-transparent to-black opacity-90 rounded-xl"></div>
             </div>
                 <span className="flex flex-col justify-center h-screen w-[90vw] gap-6 z-20">
                     <h1 className="title text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-9xl text-red-600">
