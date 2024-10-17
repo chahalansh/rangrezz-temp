@@ -1,6 +1,6 @@
 import localFont from "next/font/local";
 import "./globals.css";
-import Image from "next/image";
+import HamburgerMenu from "./components/Hamburger";
 
 const geistSans = localFont({
   src: "./fonts/GeistVF.woff",
@@ -25,8 +25,9 @@ export default function RootLayout({ children }) {
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <nav className="absolute z-[30] w-full bg-transparent p-4 ">
-      <div className="container mx-auto flex flex-row md:flex-row justify-center md:justify-start items-start gap-4 flex-wrap">
-        <img src="/images/logos/chitkara.png" alt="Logo" className="h-9"   layout='fill'/>
+      <div className="container mx-auto flex flex-row md:flex-row justify-between items-start gap-4 flex-wrap">
+        <span className="flex flex-row justify-between w-[30%]">
+        <img src="/images/logos/chitkara.png" alt="Logo" className="h-10 mt-1"/>
         <svg
           width="2"
           height="61"
@@ -45,8 +46,17 @@ export default function RootLayout({ children }) {
             strokeLinecap="round"
           />
         </svg>
-        <img src="/images/logos/rangrezz virtical.png" alt="Logo" className="h-9 md:h-[4rem]" />
+        <img src="/images/logos/rangrezz virtical.png" alt="Logo" className="h-9 md:h-[4rem]" />4
+        </span>
+        <span className="text-white flex flex-row justify-evenly w-[25%] cursor-pointer">
+          <a>Home</a>
+          <a>About</a>
+          <a>Major Events</a>
+          <a>Fun Events</a>
+          <a>Contact Us</a>
+        </span>
       </div>
+      {/* <HamburgerMenu /> */}
     </nav>
         {children}
       </body>
