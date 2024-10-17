@@ -14,8 +14,8 @@ export default function EventCards2() {
   ];
 
   return (
-    <div className="bg-black min-h-screen py-16 relative">
-      <h1 className="text-center text-[2.5rem] md:text-[4rem] lg:text-[5rem] text-red-600 font-serif">Major Events</h1>
+    <div className="bg-black min-h-screen py-16 relative" id='major'>
+      <h1 className="heading text-center text-[2.5rem] md:text-[4rem] lg:text-[5rem] text-red-600 font-serif">Major Events</h1>
       <div className="flex flex-col items-center gap-8 md:gap-12">
         {/* Image Row */}
         <div className="flex md:flex-row justify-center items-center gap-8">

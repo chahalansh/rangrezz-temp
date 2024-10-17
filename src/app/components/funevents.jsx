@@ -17,8 +17,8 @@ export default function EventCards() {
   ];
 
   return (
-    <div className="bg-black min-h-screen py-16">
-      <h1 className="text-center text-[3rem] md:text-[5rem] text-red-600 font-serif">Fun Events</h1>
+    <div className="bg-black min-h-screen py-16" id='funevents'>
+      <h1 className="heading text-center text-[3rem] md:text-[5rem] text-red-600 font-serif">Fun Events</h1>
 
       {/* Grid Layout - Center Aligned */}
       <div className="flex flex-row justify-center items-center flex-wrap justify-items-center gap-11">

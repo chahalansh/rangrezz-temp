@@ -2,15 +2,30 @@
 @tailwind components;
 @tailwind utilities;
 
+
+*{
+  scroll-behavior: smooth;
+}
+
 @font-face {
   font-family: Samarkan;
   src: url(./fonts/finalsaman.woff);
+}
+@font-face {
+  font-family: Kalam;
+  src: url(./fonts/Kalam-Regular.ttf)
 }
 
 body{
   height: 100%;
   width: 100%;
   overflow-x: hidden;
+  user-select: none;
+  z-index: -3;
+}
+
+.heading {
+  font-family: Kalam;
 }
 
 .title {

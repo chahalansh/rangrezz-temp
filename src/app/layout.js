@@ -25,9 +25,9 @@ export default function RootLayout({ children }) {
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <nav className="absolute z-[30] w-full bg-transparent p-4 ">
-      <div className="container mx-auto flex flex-row md:flex-row justify-between items-start gap-4 flex-wrap">
-        <span className="flex flex-row justify-between w-[30%]">
-        <img src="/images/logos/chitkara.png" alt="Logo" className="h-10 mt-1"/>
+      <div className="container mx-auto flex flex-row md:flex-row justify-between items-start gap-2 flex-wrap">
+        <span className="flex flex-row justify-evenly w-[30%]">
+        <img src="/images/logos/chitkara.png" alt="Logo" className="h-10 mt-3"/>
         <svg
           width="2"
           height="61"
@@ -46,14 +46,15 @@ export default function RootLayout({ children }) {
             strokeLinecap="round"
           />
         </svg>
-        <img src="/images/logos/rangrezz virtical.png" alt="Logo" className="h-9 md:h-[4rem]" />4
+        <img src="/images/logos/rangrezz virtical.png" alt="Logo" className="h-9 md:h-[4rem]" />
         </span>
-        <span className="text-white flex flex-row justify-evenly w-[25%] cursor-pointer">
-          <a>Home</a>
-          <a>About</a>
-          <a>Major Events</a>
-          <a>Fun Events</a>
-          <a>Contact Us</a>
+        <span className="heading text-white flex flex-row justify-evenly w-[50%] cursor-pointer gap-5 text-lg mr-6 mt-4">
+          <a href="">Home</a>
+          <a href="#about">About</a>
+          <a href="#major">Major Events</a>
+          <a href="#funevents">Fun Events</a>
+          <a href="">Contact Us</a>
+          <a className="bg-yellow-400 py-1 px-3 rounded-xl text-black">Download RuleBook</a>
         </span>
       </div>
       {/* <HamburgerMenu /> */}
