@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useEffect } from 'react';
+import Image from 'next/image';
 
 export default function Hero() {
     const images = [
@@ -30,7 +31,7 @@ export default function Hero() {
         <>
         <div className="bg-black min-h-screen w-screen flex justify-center items-center">
             <div className="w-[95vw] h-[90vh] absolute rounded-xl">
-            <img
+            <Image
                 src={images[currentIndex]}
                 alt="Slideshow"
                 className={`w-full h-full object-cover rounded-xl transition-opacity duration-500 ${fade ? 'opacity-25' : 'opacity-0'}`}
