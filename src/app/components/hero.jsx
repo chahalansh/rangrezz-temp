@@ -71,7 +71,7 @@ export default function Hero() {
             <img
                 src={images[currentIndex]}
                 alt="Slideshow"
-                className={`w-full h-full object-cover rounded-xl transition-opacity duration-500 ${fade ? 'opacity-50' : 'opacity-0'}`}
+                className={`w-full h-full object-cover rounded-xl transition-opacity duration-500 ${fade ? 'opacity-100' : 'opacity-0'}`}
             />
             <div className="absolute inset-0 bg-gradient-to-r from-black via-transparent to-black opacity-50 rounded-xl z-[1]"></div>
             </div>

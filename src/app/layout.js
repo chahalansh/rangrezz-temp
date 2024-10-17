@@ -24,41 +24,57 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <nav className="absolute z-[30] w-full bg-transparent p-4 ">
-      <div className="container mx-auto flex flex-row md:flex-row justify-between items-start gap-2 flex-wrap">
-        <span className="flex flex-row justify-evenly w-[30%]">
-        <img src="/images/logos/chitkara.png" alt="Logo" className="h-10 mt-3"/>
-        <svg
-          width="2"
-          height="61"
-          viewBox="0 0 2 61"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-          className="hidden md:block"
-        >
-          <line 
-            x1="1.09722" 
-            y1="59.7638" 
-            x2="1.09722" 
-            y2="0.902737" 
-            stroke="white"
-            strokeWidth="1.80556" 
-            strokeLinecap="round"
-          />
-        </svg>
-        <img src="/images/logos/rangrezz virtical.png" alt="Logo" className="h-9 md:h-[4rem]" />
-        </span>
-        <span className="heading text-white flex flex-row justify-evenly w-[50%] cursor-pointer gap-5 text-lg mr-6 mt-4">
-          <a href="">Home</a>
-          <a href="#about">About</a>
-          <a href="#major">Major Events</a>
-          <a href="#funevents">Fun Events</a>
-          <a href="">Contact Us</a>
-          <a className="bg-yellow-400 py-1 px-3 rounded-xl text-black">Download RuleBook</a>
-        </span>
-      </div>
-      {/* <HamburgerMenu /> */}
-    </nav>
+        <nav className="absolute z-[30] w-full bg-transparent p-4">
+          <div className="container mx-auto flex flex-wrap justify-between items-center gap-2">
+            <span className="flex flex-row items-center w-[30%]">
+              <img
+                src="/images/logos/chitkara.png"
+                alt="Logo"
+                className="h-10 mt-3"
+              />
+              <svg
+                width="2"
+                height="61"
+                viewBox="0 0 2 61"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                className="hidden md:block mx-4"
+              >
+                <line
+                  x1="1.09722"
+                  y1="59.7638"
+                  x2="1.09722"
+                  y2="0.902737"
+                  stroke="white"
+                  strokeWidth="1.80556"
+                  strokeLinecap="round"
+                />
+              </svg>
+              <img
+                src="/images/logos/rangrezz virtical.png"
+                alt="Logo"
+                className="h-9 md:h-[4rem]"
+              />
+            </span>
+            <span className="w-[50%]">
+              {/* Navigation links for larger screens */}
+              <div className="heading hidden lg:flex flex-row justify-evenly gap-5 mr-6 mt-4 cursor-pointer text-lg text-white">
+                <a href="">Home</a>
+                <a href="#about">About</a>
+                <a href="#major">Major Events</a>
+                <a href="#funevents">Fun Events</a>
+                <a href="">Contact Us</a>
+                <a className="bg-yellow-400 py-1 px-3 rounded-xl text-black">
+                  Download RuleBook
+                </a>
+              </div>
+              {/* Hamburger menu for smaller screens */}
+              <div className="block lg:hidden">
+                <HamburgerMenu />
+              </div>
+            </span>
+          </div>
+        </nav>
         {children}
       </body>
     </html>
