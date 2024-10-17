@@ -32,8 +32,7 @@ export default function RootLayout({ children }) {
               <img
                 src="/images/logos/chitkara.png"
                 alt="Chitkara Logo"
-                className="h-6 sm:h-8 md:h-10 lg:h-12 mt-[-0.25rem] sm:mt-[-0.5rem] lg:mt-[-0.75rem]" // Smaller logos for mobile and slight upward shift
-                style={{ maxWidth: "80px" }} // Smaller max-width for mobile
+                className="h-6 sm:h-8 md:h-10 lg:h-12 mt-[-0.25rem] sm:mt-[-0.5rem] lg:mt-[-0.75rem]"
               />
               {/* Vertical Divider */}
               <svg
@@ -56,10 +55,9 @@ export default function RootLayout({ children }) {
               </svg>
               {/* Second Logo */}
               <img
-                src="/images/logos/rangrezz virtical.png"
+                src="/images/logos/rangrezz-virtical.png"
                 alt="Rangrezz Logo"
-                className="h-6 sm:h-8 md:h-10 lg:h-12 mt-[-0.25rem] sm:mt-[-0.5rem] lg:mt-[-0.75rem]" // Smaller logos for mobile
-                style={{ maxWidth: "80px" }} // Smaller max-width for mobile
+                className="h-6 sm:h-8 sm:w-[100%] md:h-10 lg:h-12 lg:w-36 mt-[-0.25rem] sm:mt-[-0.5rem] lg:mt-[-0.75rem]"
               />
             </span>
 
