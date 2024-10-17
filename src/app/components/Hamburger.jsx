@@ -12,7 +12,7 @@ const HamburgerMenu = () => {
     return (
         <div className="relative">
             <button 
-                className="absolute top-4 right-4 z-20 text-white focus:outline-none"
+                className="absolute top-0 right-0 z-20 text-white focus:outline-none mt-3 mr-4"
                 onClick={toggleMenu}
                 aria-label="Toggle menu"
             >

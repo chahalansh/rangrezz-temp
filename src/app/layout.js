@@ -26,19 +26,23 @@ export default function RootLayout({ children }) {
       >
         <nav className="absolute z-[30] w-full bg-transparent p-4">
           <div className="container mx-auto flex flex-wrap justify-between items-center gap-2">
-            <span className="flex flex-row items-center w-[30%]">
+            {/* Logo and Branding Section */}
+            <span className="flex flex-row items-center w-full md:w-[30%] justify-start gap-2 sm:gap-4">
+              {/* First Logo */}
               <img
                 src="/images/logos/chitkara.png"
-                alt="Logo"
-                className="h-10 mt-3"
+                alt="Chitkara Logo"
+                className="h-6 sm:h-8 md:h-10 lg:h-12 mt-[-0.25rem] sm:mt-[-0.5rem] lg:mt-[-0.75rem]" // Smaller logos for mobile and slight upward shift
+                style={{ maxWidth: "80px" }} // Smaller max-width for mobile
               />
+              {/* Vertical Divider */}
               <svg
                 width="2"
                 height="61"
                 viewBox="0 0 2 61"
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
-                className="hidden md:block mx-4"
+                className="hidden md:block mx-2 sm:mx-4"
               >
                 <line
                   x1="1.09722"
@@ -50,13 +54,21 @@ export default function RootLayout({ children }) {
                   strokeLinecap="round"
                 />
               </svg>
+              {/* Second Logo */}
               <img
                 src="/images/logos/rangrezz virtical.png"
-                alt="Logo"
-                className="h-9 md:h-[4rem]"
+                alt="Rangrezz Logo"
+                className="h-6 sm:h-8 md:h-10 lg:h-12 mt-[-0.25rem] sm:mt-[-0.5rem] lg:mt-[-0.75rem]" // Smaller logos for mobile
+                style={{ maxWidth: "80px" }} // Smaller max-width for mobile
               />
             </span>
-            <span className="w-[50%]">
+
+            {/* Navigation Links and Hamburger */}
+            <span className="flex w-full md:w-[50%] justify-end items-center">
+              {/* Hamburger menu for smaller screens */}
+              <div className="absolute right-4 top-0 lg:hidden">
+                <HamburgerMenu />
+              </div>
               {/* Navigation links for larger screens */}
               <div className="heading hidden lg:flex flex-row justify-evenly gap-5 mr-6 mt-4 cursor-pointer text-lg text-white">
                 <a href="">Home</a>
@@ -67,10 +79,6 @@ export default function RootLayout({ children }) {
                 <a className="bg-yellow-400 py-1 px-3 rounded-xl text-black">
                   Download RuleBook
                 </a>
-              </div>
-              {/* Hamburger menu for smaller screens */}
-              <div className="block lg:hidden">
-                <HamburgerMenu />
               </div>
             </span>
           </div>
