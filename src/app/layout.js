@@ -73,7 +73,7 @@ export default function RootLayout({ children }) {
                 <a href="#about">About</a>
                 <a href="#major">Major Events</a>
                 <a href="#funevents">Fun Events</a>
-                <a href="">Contact Us</a>
+                <a href="#contact">Contact Us</a>
                 {/* <a className="bg-yellow-400 py-1 px-3 rounded-xl text-black">
                   Download RuleBook
                 </a> */}

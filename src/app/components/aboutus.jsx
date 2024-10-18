@@ -82,7 +82,7 @@ function AboutUs() {
   return (
     <>
       {/* Animation section for larger screens */}
-      <div className="hidden lg:block xl:block">
+      <div id='about' className="about hidden lg:block xl:block">
         <div className="aboutus h-[300vh] relative">
           <div className="sticky top-0 bg-black text-white h-screen">
             <div className="flex overflow-hidden items-center justify-center pt-20">
