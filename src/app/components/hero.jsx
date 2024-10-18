@@ -79,7 +79,7 @@ export default function Hero() {
                     <h1 className="title text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-9xl text-red-600">
                         Rangrezz
                     </h1>
-                    <p className="text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl w-[55%] text-white font-serif">
+                    <p className="text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl w-[60%] text-white font-serif">
                         Zikr: The Language of Memories, The Stage of Expressions
                     </p>
                     <span>

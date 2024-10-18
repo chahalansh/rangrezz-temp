@@ -81,16 +81,9 @@ function AboutUs() {
 
   return (
     <>
-      {/* Display content when visible */}
-      {visible && (
-        <div className="fixed text-black z-50 flex items-center w-screen h-screen justify-center">
-          Content about us :DDDD
-        </div>
-      )}
-
       {/* Animation section for larger screens */}
       <div className="hidden lg:block xl:block">
-        <div className="aboutus h-[600vh] relative">
+        <div className="aboutus h-[400vh] relative">
           <div className="sticky top-0 bg-black text-white h-screen">
             <div className="flex overflow-hidden items-center justify-center pt-20">
               <img

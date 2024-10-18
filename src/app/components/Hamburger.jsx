@@ -19,37 +19,51 @@ const HamburgerMenu = () => {
                 {/* Hamburger Icon */}
                 <div className="flex flex-col items-center">
                     {/* Top Bar */}
-                    <div className={classNames("w-8 h-1 bg-white mb-1 transition-all duration-300", {
-                        'rotate-45 translate-y-1.5': isOpen,
+                    <div className={classNames("w-[26px] h-[3px] bg-white mb-1 transition-transform duration-300", {
+                        'rotate-45 translate-y-2': isOpen,
                         'translate-y-0': !isOpen,
                     })} />
                     
-                    {/* Conditionally Render Middle Bar */}
-                    {!isOpen && (
-                        <div className="w-8 h-1 bg-white mb-1 transition-all duration-300" />
-                    )}
+                    {/* Middle Bar */}
+                    <div className={classNames("w-[26px] h-[3px] bg-white mb-1 transition-opacity duration-300", {
+                        'opacity-0': isOpen,
+                        'opacity-100': !isOpen,
+                    })} />
                     
                     {/* Bottom Bar */}
-                    <div className={classNames("w-8 h-1 bg-white transition-all duration-300", {
-                        '-rotate-45 -translate-y-1.5': isOpen,
+                    <div className={classNames("w-[26px] h-[3px] bg-white transition-transform duration-300", {
+                        '-rotate-45 -translate-y-[7.1px]': isOpen,
                         'translate-y-0': !isOpen,
-                        'mt-1': isOpen
                     })} />
                 </div>
             </button>
 
             {/* Menu Panel */}
             <div className={classNames(
-                'fixed top-0 right-0 h-full bg-rangrezz-gradient transition-transform transform z-10',
+                'fixed top-0 right-0 h-full bg-gradient-to-b from-black to-black transition-transform transform z-10 opacity-70',
                 { 'translate-x-0': isOpen, 'translate-x-full': !isOpen }
-            )} style={{ width: '30%' }}>
-                <nav className="flex flex-col items-center justify-center h-full">
-                    <a href="#majorEvents" className="text-white text-xl" onClick={toggleMenu}>Major Events</a>
-                    <a href="#funEvents" className="text-white text-xl" onClick={toggleMenu}>Fun Events</a>
-                    <a href="#aboutUs" className="text-white text-xl" onClick={toggleMenu}>About Us</a>
+            )} style={{ width: '75%', maxWidth: '300px' }}>
+                <nav className="flex flex-col items-center justify-center h-full space-y-6">
+                    <a href="#major" className="text-white text-xl" onClick={toggleMenu}>Major Events</a>
+                    <a href="#funevents" className="text-white text-xl" onClick={toggleMenu}>Fun Events</a>
+                    <a href="#about" className="text-white text-xl" onClick={toggleMenu}>
+                        About Us
+                    </a>
                     <a href="#contact" className="text-white text-xl" onClick={toggleMenu}>Contact</a>
+                    <a className="bg-yellow-400 py-1 px-3 rounded-xl text-black">
+                        Download RuleBook
+                    </a>
                 </nav>
             </div>
+
+            {/* Overlay for closing the menu when clicking outside */}
+            {isOpen && (
+                <div
+                    className="fixed inset-0 bg-black bg-opacity-50 z-5"
+                    onClick={toggleMenu}
+                    aria-hidden="true"
+                />
+            )}
         </div>
     );
 };
