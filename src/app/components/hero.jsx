@@ -80,7 +80,7 @@ export default function Hero() {
             />
             <div className="absolute inset-0 bg-gradient-to-r from-black via-transparent to-black opacity-50 rounded-xl z-[1]"></div>
             </div>
-                <span className="flex flex-col justify-center h-screen w-[90vw] gap-4 z-20 sm:items-center ">
+                <span className="flex flex-col justify-center h-screen w-[90vw] gap-4 z-20 items-center ">
                     <h1 className="title text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-9xl text-[#ffebc2] mt-10">
                         Rangrezz 24
                     </h1>
@@ -93,7 +93,7 @@ export default function Hero() {
                     <a href='https://paym.chitkara.edu.in/rangrezz-2024/' target='_blank'>
                     <img 
                     src="/images/register.png" 
-                    className="w-[5rem] sm:w-[7rem] md:w-[9rem] lg:w-[11rem] xl:w-[13rem] z-[20000] hover:cursor-pointer"
+                    className="w-[7rem] sm:w-[9rem] md:w-[10rem] lg:w-[12rem] xl:w-[14rem] z-[20000] hover:cursor-pointer"
                     alt="register"
                     />
                     </a>

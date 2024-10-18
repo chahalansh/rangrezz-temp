@@ -50,12 +50,15 @@ const HamburgerMenu = () => {
                         About Us
                     </a>
                     <a href="#contact" className="text-white text-xl" onClick={toggleMenu}>Contact</a>
+                    <a className="bg-yellow-400 py-1 px-3 rounded-xl text-black"
+                    href="https://drive.google.com/file/d/1rLlllXFmcTey-KGwvaPNNy4Ah6r0WZY3/view"
+                    target='_blank'>
+                        Download Brochure
+                    </a>
                     <a className="bg-yellow-400 py-1 px-3 rounded-xl text-black">
                         Download RuleBook
                     </a>
-                    <a className="bg-yellow-400 py-1 px-3 rounded-xl text-black">
-                        Download Brochure
-                    </a>
+                    
                 </nav>
             </div>
 

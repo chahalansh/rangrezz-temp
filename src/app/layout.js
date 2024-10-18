@@ -27,12 +27,12 @@ export default function RootLayout({ children }) {
         <nav className="absolute z-[30] w-full bg-transparent p-4">
           <div className="container mx-auto flex flex-wrap justify-between items-center">
             {/* Logo and Branding Section */}
-            <span className="flex flex-row items-center w-full md:w-[20%] justify-start mt-4">
+            <span className="flex flex-row items-center w-full md:w-[20%] justify-start !sm:mt-2 !md:mt-4 !lg:mt-4 !xl:mt-4">
               {/* First Logo */}
               <img
                 src="/images/logos/chitkara.png"
                 alt="Chitkara Logo"
-                className="h-3 sm:h-3 md:h-4 lg:h-10 sm:mt-[-0.5rem] lg:mt-[-0.75rem]"
+                className="h-[1.5rem] sm:h-4 md:h-4 lg:h-10 sm:mt-[-0.5rem] lg:mt-[-0.75rem]"
               />
               {/* Vertical Divider */}
               <svg
