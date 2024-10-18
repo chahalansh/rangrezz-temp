@@ -29,9 +29,11 @@ export default function EventCards2() {
       <div
         className="absolute inset-[-6px] bg-black bg-opacity-80 opacity-0 group-hover:opacity-100 transition-opacity flex justify-center items-center rounded-lg"
       >
+        <a href='https://paym.chitkara.edu.in/rangrezz-2024/' target='_blank'>
         <button className="text-black px-6 py-3 bg-white rounded-lg">
           Register Now
         </button>
+        </a>
       </div>
     </div>
     
@@ -44,9 +46,11 @@ export default function EventCards2() {
       <div
         className="absolute inset-[-5px] bg-black bg-opacity-80 opacity-0 group-hover:opacity-100 transition-opacity flex justify-center items-center rounded-lg"
       >
+        <a href='https://paym.chitkara.edu.in/rangrezz-2024/' target='_blank'>
         <button className="text-black px-6 py-3 bg-white rounded-lg">
           Register Now
         </button>
+        </a>
       </div>
     </div>
   </div>
@@ -69,9 +73,11 @@ export default function EventCards2() {
                 className="w-full h-full object-cover rounded-lg shadow-lg transition-transform transform group-hover:scale-105"
               />
               <div className="absolute inset-[-10px] bg-black bg-opacity-80 opacity-0 group-hover:opacity-100 transition-opacity flex justify-center items-center rounded-lg">
+              <a href='https://paym.chitkara.edu.in/rangrezz-2024/' target='_blank'>
                 <button className="text-black px-6 py-3 bg-white rounded-lg">
                   Register Now
                 </button>
+                </a>
               </div>
             </div>
           </div>

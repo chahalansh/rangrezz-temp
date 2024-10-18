@@ -90,11 +90,13 @@ export default function Hero() {
                     <span>
                     <Timer/>
                     </span>
+                    <a href='https://paym.chitkara.edu.in/rangrezz-2024/' target='_blank'>
                     <img 
-                    src="/images/Soon (4).png" 
+                    src="/images/register.png" 
                     className="w-[5rem] sm:w-[7rem] md:w-[9rem] lg:w-[11rem] xl:w-[13rem] z-[20000] hover:cursor-pointer"
                     alt="register"
                     />
+                    </a>
                 </span>
         </div>
         </>
