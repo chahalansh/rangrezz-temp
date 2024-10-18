@@ -14,7 +14,7 @@ export default function Hero() {
     ];
     const [currentIndex, setCurrentIndex] = useState(0);
     const [fade, setFade] = useState(true);
-    const [isMobile, setIsMobile] = useState(window.innerWidth <= 640);
+    const [isMobile, setIsMobile] = useState(false);
 
     useEffect(() => {
         const handleResize = () => {
