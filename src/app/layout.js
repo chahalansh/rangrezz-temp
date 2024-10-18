@@ -64,7 +64,7 @@ export default function RootLayout({ children }) {
             {/* Navigation Links and Hamburger */}
             <span className="flex w-full md:w-[80%] justify-end items-center">
               {/* Hamburger menu for smaller screens */}
-              <div className="absolute right-4 top-0 lg:hidden">
+              <div className="absolute right-4 top-0 lg:hidden mt-[0.7rem]">
                 <HamburgerMenu />
               </div>
               {/* Navigation links for larger screens */}

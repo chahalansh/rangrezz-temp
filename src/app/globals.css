@@ -26,6 +26,12 @@
   src: url(./fonts/Poppins-Regular.ttf);
 }
 
+.glassmorphism {
+  background: rgba(0, 0, 0, 0.6); /* Adjust opacity as needed */
+  backdrop-filter: blur(10px); /* Adjust blur strength as needed */
+  border-radius: 10px; /* Optional for rounded corners */
+}
+
 body{
   height: 100%;
   width: 100%;

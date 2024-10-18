@@ -14,6 +14,17 @@ export default function Hero() {
     ];
     const [currentIndex, setCurrentIndex] = useState(0);
     const [fade, setFade] = useState(true);
+    const [isMobile, setIsMobile] = useState(window.innerWidth <= 640);
+
+    useEffect(() => {
+        const handleResize = () => {
+            setIsMobile(window.innerWidth <= 640);
+        };
+
+        window.addEventListener('resize', handleResize);
+
+        return () => window.removeEventListener('resize', handleResize);
+    }, []);
 
     useEffect(() => {
         const interval = setInterval(() => {
@@ -30,16 +41,13 @@ export default function Hero() {
     useEffect(() => {
         const spotlight = document.querySelector('.spotlight');
 
-        if (!spotlight) return;
+        if (!spotlight || isMobile) return;
 
         let spotlightSize = 'transparent 160px, rgba(0, 0, 0, 0.85) 200px';
 
         const updateSpotlight = (e) => {
-            if (screen.width <= 640) return;
-            else{
             const { pageX, pageY } = e;
             spotlight.style.backgroundImage = `radial-gradient(circle at ${pageX / window.innerWidth * 100}% ${pageY / window.innerHeight * 100}%, ${spotlightSize})`;
-            }
         };
 
         const handleMouseDown = () => {
@@ -59,46 +67,58 @@ export default function Hero() {
             window.removeEventListener('mousedown', handleMouseDown);
             window.removeEventListener('mouseup', handleMouseUp);
         };
-    }, []);
+    }, [isMobile]);
 
     return (
         <>
-        <div className="bg-black min-h-screen w-screen flex justify-center items-center">
-            <div
-    style={{
-        backgroundImage:
-            'radial-gradient(circle, transparent 160px, rgba(0, 0, 0, 0.85) 200px)',
-    }}
-    className="spotlight absolute h-[100%] w-[100%] z-10 opacity-100 sm:block"
-></div>
+            <div className="bg-black min-h-screen w-screen flex justify-center items-center">
+                {/* Spotlight Effect - Visible Only on Larger Screens */}
+                {!isMobile && (
+                    <div
+                        style={{
+                            backgroundImage:
+                                'radial-gradient(circle, transparent 160px, rgba(0, 0, 0, 0.85) 200px)',
+                        }}
+                        className="spotlight absolute h-[100%] w-[100%] z-10 opacity-100"
+                    ></div>
+                )}
 
-            <div className="w-[95vw] h-[90vh] absolute rounded-xl">
-            <img
-                src={images[currentIndex]}
-                alt="Slideshow"
-                className={`w-full h-full object-cover rounded-xl transition-opacity duration-500 ${fade ? 'opacity-100' : 'opacity-0'}`}
-            />
-            <div className="absolute inset-0 bg-gradient-to-r from-black via-transparent to-black opacity-50 rounded-xl z-[1]"></div>
-            </div>
-                <span className="flex flex-col justify-center h-screen w-[90vw] gap-4 z-20 items-center ">
+                {/* Dark Gradient Overlay - Visible Only on Mobile */}
+                {isMobile && (
+                    <>
+                        <div className="absolute inset-0 bg-gradient-to-b from-black to-transparent opacity-75 rounded-xl z-[1]"></div>
+                        <div className="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-75 rounded-xl z-[1]"></div>
+                    </>
+                )}
+
+                <div className="w-[95vw] h-[90vh] absolute rounded-xl">
+                    <img
+                        src={images[currentIndex]}
+                        alt="Slideshow"
+                        className={`w-full h-full object-cover rounded-xl transition-opacity duration-500 ${fade ? 'opacity-100' : 'opacity-0'}`}
+                    />
+                </div>
+                
+                <span className="flex flex-col justify-center h-screen w-[90vw] gap-4 z-20 items-center">
                     <h1 className="title text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-9xl text-[#ffebc2] mt-10">
                         Rangrezz 24
                     </h1>
                     <p className="text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl w-[60%] text-[#ffebc2] font-serif text-center">
-                      Zikr: The Language of Memories, The Stage of Expressions
+                        Zikr: The Language of Memories, The Stage of Expressions
                     </p>
                     <span>
-                    <Timer/>
+                        <Timer />
                     </span>
-                    <a href='https://paym.chitkara.edu.in/rangrezz-2024/' target='_blank'>
-                    <img 
-                    src="/images/register.png" 
-                    className="w-[7rem] sm:w-[9rem] md:w-[10rem] lg:w-[12rem] xl:w-[14rem] z-[20000] hover:cursor-pointer"
-                    alt="register"
-                    />
+                    <a href='https://paym.chitkara.edu.in/rangrezz-2024/' target='_blank' rel="noopener noreferrer">
+                        <img
+                            src="/images/register.png"
+                            className="w-[7rem] sm:w-[9rem] md:w-[10rem] lg:w-[12rem] xl:w-[14rem] z-[20000] hover:cursor-pointer"
+                            alt="register"
+                            rel="noopener noreferrer"
+                        />
                     </a>
                 </span>
-        </div>
+            </div>
         </>
     );
 }
