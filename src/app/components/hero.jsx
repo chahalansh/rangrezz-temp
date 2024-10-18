@@ -91,7 +91,7 @@ export default function Hero() {
                     <Timer/>
                     </span>
                     <img 
-                    src="/images/register.png" 
+                    src="/images/Soon (4).png" 
                     className="w-[5rem] sm:w-[7rem] md:w-[9rem] lg:w-[11rem] xl:w-[13rem] z-[20000] hover:cursor-pointer"
                     alt="register"
                     />
