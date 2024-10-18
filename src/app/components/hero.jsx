@@ -82,7 +82,7 @@ export default function Hero() {
             </div>
                 <span className="flex flex-col justify-center h-screen w-[90vw] gap-4 z-20 sm:items-center ">
                     <h1 className="title text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-9xl text-[#ffebc2] mt-10">
-                        Rangrezz' 24
+                        Rangrezz 24
                     </h1>
                     <p className="text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl w-[60%] text-[#ffebc2] font-serif text-center">
                       Zikr: The Language of Memories, The Stage of Expressions
