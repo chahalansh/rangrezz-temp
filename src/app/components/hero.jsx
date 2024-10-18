@@ -41,7 +41,7 @@ export default function Hero() {
     useEffect(() => {
         const spotlight = document.querySelector('.spotlight');
 
-        if (!spotlight || isMobile) return;
+        if (!spotlight || window.innerWidth <= 640) return;
 
         let spotlightSize = 'transparent 160px, rgba(0, 0, 0, 0.85) 200px';
 
@@ -67,7 +67,7 @@ export default function Hero() {
             window.removeEventListener('mousedown', handleMouseDown);
             window.removeEventListener('mouseup', handleMouseUp);
         };
-    }, [isMobile]);
+    }, []);
 
     return (
         <>
@@ -109,7 +109,7 @@ export default function Hero() {
                     <span>
                         <Timer />
                     </span>
-                    <a href='https://paym.chitkara.edu.in/rangrezz-2024/' target='_blank' rel="noopener noreferrer">
+                    <a href='https://paym.chitkara.edu.in/rangrezz-2024/' target='_blank' >
                         <img
                             src="/images/register.png"
                             className="w-[7rem] sm:w-[9rem] md:w-[10rem] lg:w-[12rem] xl:w-[14rem] z-[20000] hover:cursor-pointer"
