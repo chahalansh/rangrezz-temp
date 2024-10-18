@@ -53,6 +53,9 @@ const HamburgerMenu = () => {
                     <a className="bg-yellow-400 py-1 px-3 rounded-xl text-black">
                         Download RuleBook
                     </a>
+                    <a className="bg-yellow-400 py-1 px-3 rounded-xl text-black">
+                        Download Brochure
+                    </a>
                 </nav>
             </div>
 

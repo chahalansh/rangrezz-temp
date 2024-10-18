@@ -83,14 +83,14 @@ function AboutUs() {
     <>
       {/* Animation section for larger screens */}
       <div className="hidden lg:block xl:block">
-        <div className="aboutus h-[400vh] relative">
+        <div className="aboutus h-[300vh] relative">
           <div className="sticky top-0 bg-black text-white h-screen">
             <div className="flex overflow-hidden items-center justify-center pt-20">
               <img
                 src="./images/hand.png"
                 alt="Hand Animation"
                 style={{
-                  transform: `translateX(${handPosition * 0.6}px) translateY(${micPosition * 0.2}px) rotate(${rotation * 0.2 - 10}deg) scale(${zoom - 0.2})`,
+                  transform: `translateX(${handPosition * 0.7}px) translateY(${micPosition * 0.2}px) rotate(${rotation * 0.3 - 10}deg) scale(${zoom - 0.2})`,
                 }}
                 className="hand z-10 pr-40"
               />

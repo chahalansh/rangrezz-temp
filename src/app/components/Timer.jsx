@@ -61,7 +61,7 @@ export default function Timer() {
 
   return (
     <div className="">
-      <h1 className="text-[2rem] xs:text-[1.5rem] sm:text-[2rem] md:text-[3rem] lg:text-[4rem] text-white font-serif">
+      <h1 className="text-[2rem] xs:text-[1.5rem] sm:text-[2rem] md:text-[3rem] lg:text-[4rem] text-[#ffebc2] font-serif">
   {expiryTime ? 
     `${countdownTime.countdownDays}d : ${countdownTime.countdownHours}h : ${countdownTime.countdownMinutes}m : ${countdownTime.countdownSeconds}s` 
     : "00:00:00"}

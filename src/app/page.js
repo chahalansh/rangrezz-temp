@@ -9,9 +9,6 @@ import Map from './components/Map';
 export default function Home() {
   return (
    <>
-   {/* <div className='h-screen w-[100%] absolute z-[1]'>
-    <ParticlesComponent/>
-    </div> */}
     <Hero/>
     <Aboutus/>
     <EventCards2/>

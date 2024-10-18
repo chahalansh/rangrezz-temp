@@ -9,11 +9,13 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@heroicons/react": "^1.0.6",
     "@react-three/fiber": "^8.17.10",
     "@react-three/gltfjsx": "^4.3.4",
     "@tsparticles/react": "^3.0.0",
     "@tsparticles/slim": "^3.5.0",
     "classnames": "^2.5.1",
+    "flipdown": "^0.3.2",
     "gltfjsx": "^6.5.2",
     "next": "14.2.15",
     "react": "^18",

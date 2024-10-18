@@ -17,15 +17,15 @@ export default function EventCards() {
 
   return (
     <div className="bg-black min-h-screen py-16" id="funevents">
-      <h1 className="heading text-center text-[3rem] md:text-[5rem] text-red-600 font-serif">Fun Events</h1>
-      <hr className="w-[30%] mx-auto border-t-2 border-red-500 mt-[-17px]" />
+      <h1 className="heading text-center text-[3rem] md:text-[5rem] text-[#ffebc2] font-serif">Fun Events</h1>
+      <hr className="w-[30%] mx-auto border-t-2 border-[#ffebc2] mt-[-17px]" />
 
       {/* Grid Layout for cards */}
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-1 justify-center items-center lg:px-[15rem] mt-[4rem]">
         {cardData.map((card) => (
           <div
             key={card.id}
-            className="relative group cursor-pointer mb-[2rem] p-2 max-w-[300px] mx-auto"
+            className="relative group cursor-pointer mb-[2rem] p-2 max-w-[300px] mx-auto border-2 border-slate-500 rounded-lg"
             onMouseEnter={() => setHoveredCard(card.id)}
             onMouseLeave={() => setHoveredCard(null)}
           >
