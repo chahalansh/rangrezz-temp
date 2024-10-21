@@ -62,7 +62,7 @@ export default function Map() {
   <h2 className="text-2xl font-semibold mb-2">Faculty Coordinator</h2>
     <strong className="text-xl">Dr. Saksham Sahni:</strong>
     <br/>
-    <span className="text-white ml-2">+91 8872535528</span>
+    <span className="text-white ml-2">+91 7221050003</span>
   </div>
 
   <div>
