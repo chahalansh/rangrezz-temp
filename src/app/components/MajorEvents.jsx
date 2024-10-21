@@ -15,45 +15,46 @@ export default function EventCards2() {
 
   return (
     <div className="bg-black min-h-screen py-16 relative" id='major'>
-      <h1 className="heading text-center text-[2.5rem] md:text-[4rem] lg:text-[5rem] text-[#ffebc2] font-serif">Major Events</h1>
-      <hr className="w-[30%] mx-auto border-t-2 border-[#ffebc2] mt-[-17px]" />
-      <div className="flex flex-col items-center gap-8 md:gap-12 mt-[4rem]">
-  {/* Image Row */}
-  <div className="flex flex-col md:flex-row justify-center items-center gap-8 md:gap-20">
-    <div className="relative w-full md:w-1/2 p-2 group">
-      <img
-        src="/images/MajorEvents/proscenium.png"
-        alt="Proscenium"
-        className="w-full h-[250px] sm:h-[300px] md:h-[400px] lg:h-[450px] object-cover rounded-lg shadow-lg transition-transform transform border-yellow-400 border-4 border-double group-hover:scale-105"
-      />
-      <div
-        className="absolute inset-[-6px] bg-black bg-opacity-80 opacity-0 group-hover:opacity-100 transition-opacity flex justify-center items-center rounded-lg"
-      >
-        <a href='https://paym.chitkara.edu.in/rangrezz-2024/' target='_blank'>
-        <button className="text-black px-6 py-3 bg-white rounded-lg">
-          Register Now
-        </button>
-        </a>
+    <h1 className="heading text-center text-[2.5rem] md:text-[4rem] lg:text-[5rem] text-[#ffebc2] font-serif">Major Events</h1>
+    <hr className="w-[30%] mx-auto border-t-2 border-[#ffebc2] mt-[-17px]" />
+    <div className="flex flex-col items-center gap-8 md:gap-12 mt-[4rem]">
+      {/* Image Row */}
+      <div className="flex flex-col md:flex-row justify-center items-center gap-8 md:gap-20">
+        <div className="relative w-full md:w-1/2 p-2 group">
+          <img
+            src="/images/MajorEvents/proscenium.png"
+            alt="Proscenium"
+            className="w-full h-[450px] sm:h-[350px] md:h-[400px] lg:h-[450px] object-cover rounded-lg shadow-lg transition-transform transform border-yellow-400 border-4 border-double group-hover:scale-105"
+          />
+          <div
+            className="absolute inset-[-6px] bg-black bg-opacity-80 opacity-0 group-hover:opacity-100 transition-opacity flex justify-center items-center rounded-lg"
+          >
+            <a href='https://paym.chitkara.edu.in/rangrezz-2024/' target='_blank'>
+              <button className="text-black px-6 py-3 bg-white rounded-lg">
+                Register Now
+              </button>
+            </a>
+          </div>
+        </div>
+        
+        <div className="relative w-full md:w-1/2 p-2 group">
+          <img
+            src="/images/MajorEvents/NukkadNatak.png"
+            alt="Proscenium"
+            className="w-full h-[450px] sm:h-[350px] md:h-[400px] lg:h-[450px] object-cover rounded-lg shadow-lg transition-transform transform border-yellow-400 border-4 border-double group-hover:scale-105"
+          />
+          <div
+            className="absolute inset-[-5px] bg-black bg-opacity-80 opacity-0 group-hover:opacity-100 transition-opacity flex justify-center items-center rounded-lg"
+          >
+            <a href='https://paym.chitkara.edu.in/rangrezz-2024/' target='_blank'>
+              <button className="text-black px-6 py-3 bg-white rounded-lg">
+                Register Now
+              </button>
+            </a>
+          </div>
+        </div>
       </div>
     </div>
-    
-    <div className="relative w-full md:w-1/2 p-2 group">
-      <img
-        src="/images/MajorEvents/NukkadNatak.png"
-        alt="Proscenium"
-        className="w-full h-[250px] sm:h-[300px] md:h-[400px] lg:h-[450px] object-cover rounded-lg shadow-lg transition-transform transform border-yellow-400 border-4 border-double group-hover:scale-105"
-      />
-      <div
-        className="absolute inset-[-5px] bg-black bg-opacity-80 opacity-0 group-hover:opacity-100 transition-opacity flex justify-center items-center rounded-lg"
-      >
-        <a href='https://paym.chitkara.edu.in/rangrezz-2024/' target='_blank'>
-        <button className="text-black px-6 py-3 bg-white rounded-lg">
-          Register Now
-        </button>
-        </a>
-      </div>
-    </div>
-  </div>
 
   <hr className="w-[60%] border-dotted border-4 mx-auto border-t-2 border-[#ffebc2]" />
 
@@ -85,6 +86,5 @@ export default function EventCards2() {
       </div>
 </div>
 
-    </div>
   );
 }
