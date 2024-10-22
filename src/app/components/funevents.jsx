@@ -11,7 +11,7 @@ export default function EventCards() {
     { id: 2, title: 'BGMI', description: 'Description for Event 2', img: '/images/Fun/BGMI.png' },
     { id: 3, title: 'Jenga', description: 'Description for Event 3', img: '/images/Fun/jenga.png' },
     { id: 4, title: 'Tug Of War', description: 'Description for Event 4', img: '/images/Fun/tugofwar.png' },
-    { id: 5, title: 'Zorb Ball', description: 'Description for Event 5', img: '/images/Fun-Events/zorbball.png' },
+    { id: 5, title: 'Zorb Ball', description: 'Description for Event 5', img: '/images/Fun/zorbball.png' },
     { id: 6, title: 'Valorant', description: 'Description for Event 6', img: '/images/Fun/valorant.png' },
     { id: 7, title: 'FIFA', description: 'Description for Event 6', img: '/images/Fun/FIFA.png' },
   ];
