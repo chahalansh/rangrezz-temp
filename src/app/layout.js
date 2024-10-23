@@ -24,7 +24,7 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <nav className="absolute z-[30] w-full bg-transparent p-4">
+        <nav className="sticky top-0 z-[30] w-full p-4 bg-black shadow-sm shadow-white">
           <div className="container mx-auto flex flex-wrap justify-between items-center">
             {/* Logo and Branding Section */}
             <span className="flex flex-row items-center w-full md:w-[20%] justify-start !sm:mt-2 !md:mt-4 !lg:mt-4 !xl:mt-4">
@@ -68,12 +68,23 @@ export default function RootLayout({ children }) {
                 <HamburgerMenu />
               </div>
               {/* Navigation links for larger screens */}
-              <div className="navlinks hidden lg:flex flex-row justify-evenly gap-5 mr-6 mt-4 cursor-pointer text-lg text-white">
-                <a href="">Home</a>
-                <a href="#about">About</a>
-                <a href="#major">Major Events</a>
-                <a href="#funevents">Fun Events</a>
-                <a href="#contact">Contact Us</a>
+              <div className="navlinks hidden lg:flex flex-row justify-evenly gap-5 mr-6 mt-4 cursor-pointer text-lg text-yellow-400">
+              <a href="" className="transition ease-in-out duration-300 transform hover:scale-110">
+                Home
+              </a>
+              <a href="#about" className="transition ease-in-out duration-300 transform hover:scale-110">
+                About
+              </a>
+              <a href="#major" className="transition ease-in-out duration-300 transform hover:scale-110">
+                Major Events
+              </a>
+              <a href="#funevents" className="transition ease-in-out duration-300 transform hover:scale-110">
+                Fun Events
+              </a>
+              <a href="#contact" className="transition ease-in-out duration-300 transform hover:scale-110">
+                Contact Us
+              </a>
+
                 {/* <a className="bg-yellow-400 py-1 px-3 rounded-xl text-black">
                   Download RuleBook
                 </a> */}
