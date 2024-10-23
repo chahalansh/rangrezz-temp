@@ -71,7 +71,7 @@ export default function Hero() {
 
     return (
         <>
-            <div className="bg-black min-h-screen w-screen flex justify-center items-center">
+            <div className="bg-black min-h-screen min-w-screen flex justify-center items-center">
                 {/* Spotlight Effect - Visible Only on Larger Screens */}
                 {!isMobile && (
                     <div
