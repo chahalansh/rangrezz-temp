@@ -15,8 +15,8 @@ export default function EventCards2() {
 
   return (
     <div className="bg-black min-h-screen py-16 relative" id='major'>
-    <h1 className="heading text-center text-[2.5rem] md:text-[4rem] lg:text-[5rem] text-[#ffebc2] font-serif">Major Events</h1>
-    <hr className="w-[30%] mx-auto border-t-2 border-[#ffebc2] mt-[-17px]" />
+    <h1 className="heading text-center text-[3rem] md:text-[5rem] lg:text-[6rem] text-[#FFD700] font-serif">Zikr-E-Hunar</h1>
+    {/* <hr className="w-[30%] mx-auto border-t-2 border-[#ffebc2] mt-[-17px]" /> */}
     <div className="flex flex-col items-center gap-8 md:gap-12 mt-[4rem]">
       {/* Image Row */}
       <div className="flex flex-col md:flex-row justify-center items-center gap-8 md:gap-20">
@@ -56,7 +56,7 @@ export default function EventCards2() {
       </div>
     </div>
 
-  <hr className="w-[60%] border-dotted border-4 mx-auto border-t-2 border-[#ffebc2]" />
+  {/* <hr className="w-[60%] border-dotted border-4 mx-auto border-t-2 border-[#ffebc2]" /> */}
 
   {/* Card Section */}
   <div className="flex flex-row flex-wrap gap-1 justify-center items-center lg:px-[15rem] mt-[4rem]">

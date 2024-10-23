@@ -26,6 +26,16 @@
   src: url(./fonts/Poppins-Regular.ttf);
 }
 
+@font-face{
+  font-family: Feur;
+  src: url(./fonts/FleurDeLeah-Regular.ttf);
+}
+
+@font-face {
+  font-family: tangerine;
+  src: url(./fonts/Tangerine-Bold.ttf);
+}
+
 .glassmorphism {
   background: rgba(0, 0, 0, 0.6); /* Adjust opacity as needed */
   backdrop-filter: blur(10px); /* Adjust blur strength as needed */
@@ -44,7 +54,7 @@ body{
   font-family: Poppins;
 }
 .heading {
-  font-family: agly;
+  font-family: tangerine;
 }
 
 .title {
