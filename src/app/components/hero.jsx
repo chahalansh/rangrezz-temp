@@ -71,7 +71,7 @@ export default function Hero() {
 
     return (
         <>
-            <div className="bg-black min-h-screen min-w-screen flex justify-center items-center">
+            <div className="bg-black min-h-screen min-w-screen flex justify-center items-center -mt-[4rem]">
                 {/* Spotlight Effect - Visible Only on Larger Screens */}
                 {!isMobile && (
                     <div
@@ -112,7 +112,7 @@ export default function Hero() {
                     <a href='https://paym.chitkara.edu.in/rangrezz-2024/' target='_blank' >
                         <img
                             src="/images/register.png"
-                            className="w-[7rem] sm:w-[9rem] md:w-[10rem] lg:w-[12rem] xl:w-[14rem] z-[20000] hover:cursor-pointer"
+                            className="w-[7rem] sm:w-[9rem] md:w-[10rem] lg:w-[12rem] xl:w-[14rem] z-[20000] transition duration-300 hover:cursor-pointer hover:scale-110 "
                             alt="register"
                             rel="noopener noreferrer"
                         />

@@ -24,7 +24,7 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <nav className="sticky top-0 z-[30] w-full p-4 bg-black shadow-sm shadow-white">
+        <nav className="sticky top-0 z-[30] w-full p-4 bg-black shadow-md shadow-yellow-400">
           <div className="container mx-auto flex flex-wrap justify-between items-center">
             {/* Logo and Branding Section */}
             <span className="flex flex-row items-center w-full md:w-[20%] justify-start !sm:mt-2 !md:mt-4 !lg:mt-4 !xl:mt-4">

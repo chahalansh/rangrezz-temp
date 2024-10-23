@@ -16,8 +16,14 @@ export default function EventCards() {
   ];
 
   return (
-    <div className="bg-black min-h-screen py-16" id="funevents">
-      <h1 className="heading text-center text-[3rem] md:text-[5rem] lg:text-[6rem] text-[#FFD700] font-serif">Zikr-E-Masti</h1>
+    <div
+    className="min-h-screen py-16 relative bg-cover bg-center"
+    id="major"
+    style={{ backgroundImage: "url('/images/funbg.png')", backgroundAttachment: "fixed" }}
+  >
+    <div className="absolute inset-0 bg-black opacity-75"></div>
+    <div className="z-[10] relative">
+    <h1 className="heading text-center text-[4rem] md:text-[5rem] lg:text-[6rem] text-[#FFD700] font-serif">Zikr-E-Masti</h1>
       {/* <hr className="w-[30%] mx-auto border-t-2 border-[#ffebc2] mt-[-17px]" /> */}
 
       {/* Grid Layout for cards */}
@@ -25,7 +31,7 @@ export default function EventCards() {
         {cardData.map((card) => (
           <div
             key={card.id}
-            className="relative group cursor-pointer mb-[2rem] p-2 max-w-[300px] mx-auto border-2 border-slate-500 rounded-lg"
+            className="relative group cursor-pointer mb-[2rem] p-1 max-w-[300px] mx-auto rounded-lg "
             onMouseEnter={() => setHoveredCard(card.id)}
             onMouseLeave={() => setHoveredCard(null)}
           >
@@ -45,6 +51,7 @@ export default function EventCards() {
             </div>
           </div>
         ))}
+      </div>
       </div>
     </div>
   );

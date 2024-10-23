@@ -82,6 +82,7 @@ function AboutUs() {
   return (
     <>
       {/* Animation section for larger screens */}
+      <div className='relative'>
       <div id='about' className="about hidden lg:block xl:block">
         <div className="aboutus h-[300vh] relative">
           <div className="sticky top-0 bg-black text-white h-screen">
@@ -110,6 +111,7 @@ function AboutUs() {
       {/* Scroll indicator for smaller screens */}
       <div className="md:hidden lg:hidden xl:hidden sm:block flex justify-center items-center bg-black py-10 overflow-hidden w-screen">
         <img src="/images/scroll.png" alt="Scroll Indicator" />
+      </div>
       </div>
     </>
   );

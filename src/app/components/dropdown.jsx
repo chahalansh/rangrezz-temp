@@ -29,12 +29,12 @@ const Dropdown = () => {
 
 
       {isOpen && (
-        <div className="absolute right-0 z-10 mt-2 w-48 rounded-md shadow-lg bg-white ring-1 ring-black ring-opacity-5">
+        <div className="absolute right-0 z-10 mt-2 w-48 rounded-md shadow-lg bg-yellow-400 ring-1 ring-black ring-opacity-5">
           <div className="py-1" role="menu" aria-orientation="vertical" aria-labelledby="Download">
             <a
               href="https://drive.google.com/file/d/1rLlllXFmcTey-KGwvaPNNy4Ah6r0WZY3/view" // Replace with your actual URL
               onClick={() => handleOptionClick('RuleBook')}
-              className="block px-4 py-2 text-sm text-black hover:bg-yellow-100"
+              className="block px-4 py-2 text-sm text-black hover:bg-yellow-100 opacity-100 font-bold"
               target='_blank'              
             >
               Brochure
@@ -42,7 +42,7 @@ const Dropdown = () => {
             <a
               href="" // Replace with your actual URL
               onClick={() => handleOptionClick('Brochure')}
-              className="block px-4 py-2 text-sm text-black hover:bg-yellow-100"
+              className="block px-4 py-2 text-sm text-black hover:bg-yellow-100 font-bold"
 
             >
               RuleBook

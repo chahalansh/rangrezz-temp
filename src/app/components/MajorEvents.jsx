@@ -14,9 +14,14 @@ export default function EventCards2() {
   ];
 
   return (
-    <div className="bg-black min-h-screen py-16 relative" id='major'>
-    <h1 className="heading text-center text-[3rem] md:text-[5rem] lg:text-[6rem] text-[#FFD700] font-serif">Zikr-E-Hunar</h1>
-    {/* <hr className="w-[30%] mx-auto border-t-2 border-[#ffebc2] mt-[-17px]" /> */}
+    <div
+  className="py-16 relative bg-cover bg-center"
+  id="major"
+  style={{ backgroundImage: "url('/images/stage.png')", backgroundAttachment: "fixed" }}
+>
+<div className="absolute inset-0 bg-black opacity-75"></div>
+  <div className="z-[10] relative">
+    <h1 className="heading text-center text-[4rem] md:text-[5rem] lg:text-[6rem] text-[#FFD700] font-serif">Zikr-E-Hunar</h1>
     <div className="flex flex-col items-center gap-8 md:gap-12 mt-[4rem]">
       {/* Image Row */}
       <div className="flex flex-col md:flex-row justify-center items-center gap-8 md:gap-20">
@@ -26,64 +31,53 @@ export default function EventCards2() {
             alt="Proscenium"
             className="w-full h-[450px] sm:h-[350px] md:h-[400px] lg:h-[450px] object-cover rounded-lg shadow-lg transition-transform transform border-yellow-400 border-4 border-double group-hover:scale-105"
           />
-          <div
-            className="absolute inset-[-6px] bg-black bg-opacity-80 opacity-0 group-hover:opacity-100 transition-opacity flex justify-center items-center rounded-lg"
-          >
-            <a href='https://paym.chitkara.edu.in/rangrezz-2024/' target='_blank'>
-              <button className="text-black px-6 py-3 bg-white rounded-lg">
-                Register Now
-              </button>
+          <div className="absolute inset-[-6px] bg-black bg-opacity-80 opacity-0 group-hover:opacity-100 transition-opacity flex justify-center items-center rounded-lg">
+            <a href="https://paym.chitkara.edu.in/rangrezz-2024/" target="_blank">
+              <button className="text-black px-6 py-3 bg-white rounded-lg">Register Now</button>
             </a>
           </div>
         </div>
-        
+
         <div className="relative w-full md:w-1/2 p-2 group">
           <img
             src="/images/MajorEvents/NukkadNatak.png"
             alt="Proscenium"
             className="w-full h-[450px] sm:h-[350px] md:h-[400px] lg:h-[450px] object-cover rounded-lg shadow-lg transition-transform transform border-yellow-400 border-4 border-double group-hover:scale-105"
           />
-          <div
-            className="absolute inset-[-5px] bg-black bg-opacity-80 opacity-0 group-hover:opacity-100 transition-opacity flex justify-center items-center rounded-lg"
-          >
-            <a href='https://paym.chitkara.edu.in/rangrezz-2024/' target='_blank'>
-              <button className="text-black px-6 py-3 bg-white rounded-lg">
-                Register Now
-              </button>
+          <div className="absolute inset-[-5px] bg-black bg-opacity-80 opacity-0 group-hover:opacity-100 transition-opacity flex justify-center items-center rounded-lg">
+            <a href="https://paym.chitkara.edu.in/rangrezz-2024/" target="_blank">
+              <button className="text-black px-6 py-3 bg-white rounded-lg">Register Now</button>
             </a>
           </div>
         </div>
       </div>
     </div>
 
-  {/* <hr className="w-[60%] border-dotted border-4 mx-auto border-t-2 border-[#ffebc2]" /> */}
-
-  {/* Card Section */}
-  <div className="flex flex-row flex-wrap gap-1 justify-center items-center lg:px-[15rem] mt-[4rem]">
-        {cardData.map((card) => (
-          <div
-            key={card.id}
-            className="relative group cursor-pointer mb-[2rem] p-2 max-w-[300px] mx-auto border-2 border-slate-500 rounded-lg"
-            onMouseEnter={() => setHoveredCard(card.id)}
-            onMouseLeave={() => setHoveredCard(null)}
-          >
-            <div className="relative w-full aspect-[3/4]">
-              <img
-                src={card.img}
-                alt={card.title}
-                className="w-full h-full object-cover rounded-lg shadow-lg transition-transform transform group-hover:scale-105"
-              />
-              <div className="absolute inset-[-10px] bg-black bg-opacity-80 opacity-0 group-hover:opacity-100 transition-opacity flex justify-center items-center rounded-lg">
-              <a href='https://paym.chitkara.edu.in/rangrezz-2024/' target='_blank' rel="noopener noreferrer">
-                <button className="text-black px-6 py-3 bg-white rounded-lg">
-                  Register Now
-                </button>
-                </a>
-              </div>
+    {/* Card Section */}
+    <div className="flex flex-row flex-wrap gap-1 justify-center items-center lg:px-[15rem] mt-[4rem]">
+      {cardData.map((card) => (
+        <div
+          key={card.id}
+          className="relative group cursor-pointer mb-[2rem] p-2 max-w-[300px] mx-auto border-2 border-yellow-400 rounded-lg"
+          onMouseEnter={() => setHoveredCard(card.id)}
+          onMouseLeave={() => setHoveredCard(null)}
+        >
+          <div className="relative w-full aspect-[3/4]">
+            <img
+              src={card.img}
+              alt={card.title}
+              className="w-full h-full object-cover rounded-lg shadow-lg transition-transform transform group-hover:scale-105"
+            />
+            <div className="absolute inset-[-10px] bg-black bg-opacity-80 opacity-0 group-hover:opacity-100 transition-opacity flex justify-center items-center rounded-lg">
+              <a href="https://paym.chitkara.edu.in/rangrezz-2024/" target="_blank" rel="noopener noreferrer">
+                <button className="text-black px-6 py-3 bg-white rounded-lg">Register Now</button>
+              </a>
             </div>
           </div>
-        ))}
-      </div>
+        </div>
+      ))}
+    </div>
+  </div>
 </div>
 
   );
