@@ -40,12 +40,12 @@ const HamburgerMenu = () => {
 
             {/* Menu Panel */}
             <div className={classNames(
-    'fixed top-0 right-0 h-full bg-black bg-opacity-60 backdrop-blur-lg transition-transform transform z-10 opacity-70',
+    'fixed top-0 right-0 h-full bg-black backdrop-blur-lg transition-transform transform z-10 opacity-70',
     { 'translate-x-0': isOpen, 'translate-x-full': !isOpen }
 )} style={{ width: '75%', maxWidth: '300px' }}>
     <nav className="flex flex-col items-center justify-center h-full space-y-6">
-        <a href="#major" className="text-white text-xl" onClick={toggleMenu}>Major Events</a>
-        <a href="#funevents" className="text-white text-xl" onClick={toggleMenu}>Fun Events</a>
+        <a href="#major" className="text-white text-xl" onClick={toggleMenu}>Zikr-E-Hunar</a>
+        <a href="#funevents" className="text-white text-xl" onClick={toggleMenu}>Zikr-E-Masti</a>
         <a href="#about" className="text-white text-xl" onClick={toggleMenu}>
             About Us
         </a>

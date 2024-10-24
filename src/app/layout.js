@@ -31,9 +31,9 @@ export default function RootLayout({ children }) {
             {/* Left Logo Section */}
             <div className="flex items-center w-[20%] sm:w-auto">
               <img
-                src="/icons/chitkara.png"
+                src="/images/logos/rangrezz-virtical.png"
                 alt="Chitkara Logo"
-                className="h-[1.5rem] sm:h-4 md:h-4 lg:h-10"
+                className="h-[2rem] sm:h-5 md:h-5 lg:h-11 "
               />
             </div>
 
@@ -77,7 +77,7 @@ export default function RootLayout({ children }) {
             {/* Right Logo Section for large screens, Left for small screens */}
             <div className="flex items-center w-[20%] sm:w-auto">
               <img
-                src="/images/logos/rangrezz-virtical.png"
+                src="/icons/chitkara.png"
                 alt="Rangrezz Logo"
                 className="h-6 sm:h-8 md:h-10 lg:h-12 lg:w-36"
               />

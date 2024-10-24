@@ -12,6 +12,14 @@ export default function EventCards2() {
     { id: 4, title: 'Open Mic', description: 'Description for Event 5', img: '/images/MajorEvents/openmic.png' },
     { id: 5, title: 'Stand Up', description: 'Description for Event 7', img: '/images/MajorEvents/StandUpComedy.png' },
   ];
+  const cardData2 = [
+    { id: 1, title: 'BGMI', description: 'Description for Event 2', img: '/images/Fun/BGMI.png' },
+    { id: 2, title: 'Valorant', description: 'Description for Event 3', img: '/images/Fun/valorant.png' },
+    { id: 3, title: 'Tug Of War', description: 'Description for Event 4', img: '/images/Fun/tugofwar.png' },
+    { id: 4, title: 'Zorb Ball', description: 'Description for Event 5', img: '/images/Fun/zorbball.png' },
+    { id: 5, title: 'Jenga', description: 'Description for Event 6', img: '/images/Fun/jenga.png' },
+    
+  ];
 
   return (
     <div
@@ -84,7 +92,7 @@ export default function EventCards2() {
 
       {/* Grid Layout for cards */}
       <div className="flex flex-row flex-wrap gap-1 justify-center items-center lg:px-[15rem] mt-[4rem]">
-        {cardData.map((card) => (
+        {cardData2.map((card) => (
           <div
             key={card.id}
             className="relative group cursor-pointer mb-[2rem] p-1 max-w-[300px] mx-auto rounded-lg "
