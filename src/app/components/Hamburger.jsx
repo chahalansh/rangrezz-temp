@@ -40,22 +40,25 @@ const HamburgerMenu = () => {
 
             {/* Menu Panel */}
             <div className={classNames(
-    'fixed top-0 right-0 h-full bg-black bg-opacity-60 backdrop-blur-lg transition-transform transform z-10 opacity-70',
+    'fixed top-0 right-0 h-full bg-black backdrop-blur-lg transition-transform transform z-10 opacity-70',
     { 'translate-x-0': isOpen, 'translate-x-full': !isOpen }
 )} style={{ width: '75%', maxWidth: '300px' }}>
     <nav className="flex flex-col items-center justify-center h-full space-y-6">
-        <a href="#major" className="text-white text-xl" onClick={toggleMenu}>Major Events</a>
-        <a href="#funevents" className="text-white text-xl" onClick={toggleMenu}>Fun Events</a>
+        <a href="#major" className="text-white text-xl" onClick={toggleMenu}>Zikr-E-Hunar</a>
+        <a href="#funevents" className="text-white text-xl" onClick={toggleMenu}>Zikr-E-Masti</a>
         <a href="#about" className="text-white text-xl" onClick={toggleMenu}>
             About Us
         </a>
         <a href="#contact" className="text-white text-xl" onClick={toggleMenu}>Contact</a>
         <a className="bg-yellow-400 py-1 px-3 rounded-xl text-black"
-            href="https://drive.google.com/file/d/1rLlllXFmcTey-KGwvaPNNy4Ah6r0WZY3/view"
+            href="https://drive.google.com/file/d/1xskpq9oP_qQJJ0HQzy4M0s02ewHQb946/view?usp=sharing"
             target='_blank' rel="noopener noreferrer">
             Download Brochure
         </a>
-        <a className="bg-yellow-400 py-1 px-3 rounded-xl text-black">
+        <a className="bg-yellow-400 py-1 px-3 rounded-xl text-black"
+        href='https://drive.google.com/file/d/1Oj1OxXx6ccZM_z251WBZEK2vBCM0aW84/view?usp=sharing'
+        target='_blank'
+        rel='noopener noreferrer'>
             Download RuleBook
         </a>
     </nav>

@@ -71,7 +71,7 @@ export default function Hero() {
 
     return (
         <>
-            <div className="bg-black min-h-screen min-w-screen flex justify-center items-center">
+            <div className="bg-black min-h-screen min-w-screen flex justify-center items-center -mt-[4rem]">
                 {/* Spotlight Effect - Visible Only on Larger Screens */}
                 {!isMobile && (
                     <div
@@ -86,8 +86,7 @@ export default function Hero() {
                 {/* Dark Gradient Overlay - Visible Only on Mobile */}
                 {isMobile && (
                     <>
-                        <div className="absolute inset-0 bg-gradient-to-b from-black to-transparent opacity-75 rounded-xl z-[1]"></div>
-                        <div className="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-75 rounded-xl z-[1]"></div>
+                        <div className="absolute inset-0 bg-black opacity-75 rounded-xl z-[1] mt-3"></div>
                     </>
                 )}
 
@@ -111,8 +110,8 @@ export default function Hero() {
                     </span>
                     <a href='https://paym.chitkara.edu.in/rangrezz-2024/' target='_blank' >
                         <img
-                            src="/images/register.png"
-                            className="w-[7rem] sm:w-[9rem] md:w-[10rem] lg:w-[12rem] xl:w-[14rem] z-[20000] hover:cursor-pointer"
+                            src="/images/register2.PNG"
+                            className="w-[9rem] sm:w-[11rem] md:w-[12rem] lg:w-[14rem] xl:w-[16rem] z-[20000] transition duration-300 hover:cursor-pointer hover:scale-110 "
                             alt="register"
                             rel="noopener noreferrer"
                         />
