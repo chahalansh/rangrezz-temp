@@ -37,7 +37,7 @@ export default function RootLayout({ children }) {
 
             {/* Center Navigation Links */}
             <div className="flex-1 flex justify-center hidden lg:block">
-              <div className="navlinks flex flex-row justify-evenly gap-5 text-lg text-yellow-400">
+              <div className="navlinks flex flex-row justify-evenly gap-5 text-lg text-white">
                 <a
                   href=""
                   className="transition ease-in-out duration-300 transform hover:scale-110"

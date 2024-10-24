@@ -70,7 +70,7 @@ export default function Map() {
 
   <div>
     <strong className="text-xl">Email:</strong>
-    <span className="text-white ml-2">rangrezz@chitkara.edu.in</span>
+    <span className="text-white ml-2 text-wrap break-words">rangrezz@chitkara.edu.in</span>
   </div>
 </div>
 
