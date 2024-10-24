@@ -68,7 +68,7 @@ export default function RootLayout({ children }) {
                 <HamburgerMenu />
               </div>
               {/* Navigation links for larger screens */}
-              <div className="navlinks hidden lg:flex flex-row justify-evenly gap-5 mr-6 mt-4 cursor-pointer text-lg text-yellow-400">
+              <div className="navlinks hidden lg:flex flex-row justify-evenly gap-5 mr-6 cursor-pointer text-lg text-white">
               <a href="" className="transition ease-in-out duration-300 transform hover:scale-110">
                 Home
               </a>

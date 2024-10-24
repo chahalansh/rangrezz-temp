@@ -51,11 +51,14 @@ const HamburgerMenu = () => {
         </a>
         <a href="#contact" className="text-white text-xl" onClick={toggleMenu}>Contact</a>
         <a className="bg-yellow-400 py-1 px-3 rounded-xl text-black"
-            href="https://drive.google.com/file/d/1rLlllXFmcTey-KGwvaPNNy4Ah6r0WZY3/view"
+            href="https://drive.google.com/file/d/1xskpq9oP_qQJJ0HQzy4M0s02ewHQb946/view?usp=sharing"
             target='_blank' rel="noopener noreferrer">
             Download Brochure
         </a>
-        <a className="bg-yellow-400 py-1 px-3 rounded-xl text-black">
+        <a className="bg-yellow-400 py-1 px-3 rounded-xl text-black"
+        href='https://drive.google.com/file/d/1Oj1OxXx6ccZM_z251WBZEK2vBCM0aW84/view?usp=sharing'
+        target='_blank'
+        rel='noopener noreferrer'>
             Download RuleBook
         </a>
     </nav>
