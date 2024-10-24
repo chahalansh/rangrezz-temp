@@ -61,7 +61,7 @@ export default function Map() {
   <div className="mb-4">
   <h2 className="text-xl font-semibold mb-2 underline">Faculty Coordinator</h2>
   <strong className="text-lg">Dr. Neelam Verma</strong>
-  <p children={"(Organising Chairperson), Dean Office of Student Affairs"}></p>
+  <p >Organising Chairperson, Dean Office of Student Affairs</p>
   <br/>
     <strong className="text-lg">Dr. Saksham Sahni:</strong>
     <br/>
