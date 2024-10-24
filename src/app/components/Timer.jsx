@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 
 export default function Timer() {
-  const [expiryTime, setExpiryTime] = useState("29 Nov 2024 12:00:00");
+  const [expiryTime, setExpiryTime] = useState("29 Nov 2024 24:00:00");
   const [countdownTime, setCountdownTime] = useState({
     countdownDays: "",
     countdownHours: "",
