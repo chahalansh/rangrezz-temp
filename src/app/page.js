@@ -6,6 +6,7 @@ import Footer from './components/Footer';
 import Map from './components/Map';
 import Head from 'next/head';
 import ScrollToTop from './components/ScrollToTop';
+import Socials from './components/Socials';
 
 export default function Home() {
   return (
@@ -29,7 +30,8 @@ export default function Home() {
       {/* <EventCards/> */}
       <Map />
       <Footer />
-      <ScrollToTop />
+      <ScrollToTop /> 
+      <Socials />
     </>
   );
 }
