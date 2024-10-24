@@ -1,6 +1,5 @@
 import Hero from './components/hero';
 import Aboutus from './components/aboutus';
-import EventCards from './components/funevents';
 import EventCards2 from './components/MajorEvents';
 import Footer from './components/Footer';
 import Map from './components/Map';
