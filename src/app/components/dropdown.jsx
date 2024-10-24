@@ -20,9 +20,9 @@ const Dropdown = () => {
     <div>
       <button
         onClick={toggleDropdown}
-        className="bg-yellow-400 px-4 rounded-lg text-black hover:bg-yellow-500 flex items-center"
+        className="bg-yellow-400 px-4 rounded-lg text-black hover:bg-yellow-500 flex items-center -mt-1"
       >
-        <span>Download Docs</span>
+        <span>Download</span>
         <ChevronDownIcon className="w-4 h-4 ml-2" /> {/* Add margin-left for spacing */}
       </button>
     </div>
@@ -32,7 +32,7 @@ const Dropdown = () => {
         <div className="absolute right-0 z-10 mt-2 w-48 rounded-md shadow-lg bg-yellow-400 ring-1 ring-black ring-opacity-5">
           <div className="py-1" role="menu" aria-orientation="vertical" aria-labelledby="Download">
             <a
-              href="https://drive.google.com/file/d/1rLlllXFmcTey-KGwvaPNNy4Ah6r0WZY3/view" // Replace with your actual URL
+              href="https://drive.google.com/file/d/1xskpq9oP_qQJJ0HQzy4M0s02ewHQb946/view" // Replace with your actual URL
               onClick={() => handleOptionClick('RuleBook')}
               className="block px-4 py-2 text-sm text-black hover:bg-yellow-100 opacity-100 font-bold"
               target='_blank'              
@@ -40,10 +40,10 @@ const Dropdown = () => {
               Brochure
             </a>
             <a
-              href="" // Replace with your actual URL
+              href="https://drive.google.com/file/d/1Oj1OxXx6ccZM_z251WBZEK2vBCM0aW84/view?usp=sharing" 
               onClick={() => handleOptionClick('Brochure')}
               className="block px-4 py-2 text-sm text-black hover:bg-yellow-100 font-bold"
-
+              target='_blank'
             >
               RuleBook
             </a>

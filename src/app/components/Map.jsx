@@ -27,7 +27,7 @@ export default function Map() {
 
   return (
     <section id='contact'className="flex flex-col flex-wrap md:flex-row justify-center items-center p-6 md:p-12 bg-black text-white space-y-6 md:space-y-0 gap-3">
-      <div className="w-full md:w-1/2 h-[28rem] ">
+      <div className="w-full md:w-1/2 h-[35rem] ">
         <iframe
           src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3437.1749718000124!2d76.65720287524752!3d30.516091096070944!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390fc32344a6e2d7%3A0x81b346dee91799ca!2sChitkara%20University!5e0!3m2!1sen!2sin!4v1729224335912!5m2!1sen!2sin"
           className="w-full h-full rounded-lg shadow-md"
@@ -46,21 +46,23 @@ export default function Map() {
       India
     </p>
     <div className="mt-4 text-lg">
-  <h2 className="text-2xl font-semibold mb-2">Fest Head</h2>
+  <h2 className="text-xl font-semibold mb-2 underline">Fest Head</h2>
 
   <div className="mb-4">
-    <strong className="text-xl">Samridhi:</strong>
+    <strong className="text-lg">Samridhi:</strong>
     <span className="text-white ml-2">+91 8872535528</span>
   </div>
 
   <div className="mb-4">
-    <strong className="text-xl">Aadarsh:</strong>
+    <strong className="text-lg">Aadarsh:</strong>
     <span className="text-white ml-2">+91 7050132006</span>
   </div>
 
   <div className="mb-4">
-  <h2 className="text-2xl font-semibold mb-2">Faculty Coordinator</h2>
-    <strong className="text-xl">Dr. Saksham Sahni:</strong>
+  <h2 className="text-xl font-semibold mb-2 underline">Faculty Coordinator</h2>
+  <strong className="text-lg">Dr. Neelam Verma</strong>
+  <p children={"(Organising Chairperson), Dean Office of Student Affairs"}></p>
+    <strong className="text-lg">Dr. Saksham Sahni:</strong>
     <br/>
     <span className="text-white ml-2">+91 7221050003</span>
   </div>

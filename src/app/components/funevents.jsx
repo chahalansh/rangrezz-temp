@@ -16,12 +16,13 @@ export default function EventCards() {
   ];
 
   return (
+    <div className='min-h-screen relative '>
     <div
-    className="min-h-screen py-16 relative bg-cover bg-center"
+    className="bg-cover transform"
     id="major"
-    style={{ backgroundImage: "url('/images/funbg.png')", backgroundAttachment: "fixed" }}
+    style={{ backgroundImage: "url('/images/black-upside.png')", backgroundAttachment: "fixed"  }}
   >
-    <div className="absolute inset-0 bg-black opacity-75"></div>
+    {/* <div className="absolute inset-0 bg-black opacity-75"></div>  */}
     <div className="z-[10] relative">
     <h1 className="heading text-center text-[4rem] md:text-[5rem] lg:text-[6rem] text-[#FFD700] font-serif">Zikr-E-Masti</h1>
       {/* <hr className="w-[30%] mx-auto border-t-2 border-[#ffebc2] mt-[-17px]" /> */}
@@ -53,6 +54,7 @@ export default function EventCards() {
         ))}
       </div>
       </div>
+    </div>
     </div>
   );
 }

@@ -21,11 +21,11 @@ export default function Home() {
         <meta property="og:type" content="website" />
       </Head>
     <Hero/>
-    <div cl>
+    <div>
     <Aboutus/>
     </div>
-    <EventCards2/>
-    <EventCards/>
+      <EventCards2/>
+   {/* <EventCards/> */}
     <Map />
     <Footer/>
    </>
