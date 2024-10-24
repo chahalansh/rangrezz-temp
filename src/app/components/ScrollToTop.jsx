@@ -29,7 +29,7 @@ export default function ScrollToTop() {
         {scrollTopVisible && (
             <button
                 onClick={scrollToTop}
-                className="fixed bottom-10 left-4 z-50 bg-yellow-400 text-white p-3 rounded-full h-[3rem] w-[3rem] shadow-lg hover:bg-yellow-400 transition-all"
+                className="fixed bottom-4 left-4 z-50 bg-yellow-400 text-white p-3 rounded-full h-[3rem] w-[3rem] shadow-lg hover:bg-yellow-400 transition-all"
             >
                 ↑
             </button>
