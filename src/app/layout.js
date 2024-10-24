@@ -45,7 +45,7 @@ export default function RootLayout({ children }) {
                   Home
                 </a>
                 <a
-                  href="#about"
+                  href="#about"      
                   className="transition ease-in-out duration-300 transform hover:scale-110"
                 >
                   About
