@@ -28,7 +28,7 @@ export default function EventCards2() {
       <div
         className=" relative bg-cover bg-center"
         id="major"
-        style={{ backgroundImage: "url('/images/black.png')", backgroundAttachment: "fixed" }}
+        style={{ backgroundImage: "url('/images/black.png')", backgroundAttachment: "fixed", backgroundSize: "Cover" }}
       >
         {/* <div className="absolute inset-0 bg-black opacity-75"></div> */}
         <div className="z-[10] relative">
