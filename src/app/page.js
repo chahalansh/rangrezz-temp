@@ -27,12 +27,9 @@ export default function Home() {
         <Aboutus />
       </div>
       <EventCards2 />
-      {/* <EventCards/> */}
-      
+      {/* <EventCards/> */}     
       <Map />
-      <CardSlider/>
       <Footer />
-
       <ScrollToTop /> 
       <Socials />
     </>
