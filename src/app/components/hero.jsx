@@ -79,7 +79,7 @@ export default function Hero() {
                             backgroundImage:
                                 'radial-gradient(circle, transparent 160px, rgba(0, 0, 0, 0.85) 200px)',
                         }}
-                        className="spotlight absolute h-[100%] w-[100%] z-10 opacity-100"
+                        className="spotlight absolute h-[105vh] w-[100%] z-10 opacity-100"
                     ></div>
                 )}
 
