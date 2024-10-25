@@ -27,12 +27,21 @@ export default function RootLayout({ children }) {
         <nav className="sticky top-0 z-[30] w-full p-4 bg-black shadow-md shadow-yellow-400">
           <div className="container mx-auto flex flex-wrap items-center justify-between">
             {/* Left Logo Section */}
-            <div className="flex items-center w-[20%] sm:w-auto">
+            <div className="flex items-center w-[50%] sm:w-auto">
+            <div className="flex items-center md:hidden lg:hidden w-[30%] sm:w-auto">
+              <img
+                src="/images/logos/chitkara.png"
+                alt="Rangrezz Logo"
+                className="h-6 sm:h-8 md:h-10 lg:h-12 lg:w-36"
+              />
+            </div>
+            <div className="flex items-center w-[60%] sm:w-auto">
               <img
                 src="/images/logos/rangrezz-virtical.png"
                 alt="Chitkara Logo"
                 className="h-[2rem] sm:h-5 md:h-5 lg:h-11 "
               />
+            </div>
             </div>
 
             {/* Center Navigation Links */}
@@ -73,7 +82,7 @@ export default function RootLayout({ children }) {
             </div>
 
             {/* Right Logo Section for large screens, Left for small screens */}
-            <div className="flex items-center w-[20%] sm:w-auto">
+            <div className="md:flex lg:flex items-center hidden w-[30%] sm:w-auto">
               <img
                 src="/icons/chitkara.png"
                 alt="Rangrezz Logo"
