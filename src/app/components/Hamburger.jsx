@@ -40,7 +40,7 @@ const HamburgerMenu = () => {
 
             {/* Menu Panel */}
             <div className={classNames(
-    'fixed top-0 right-0 h-full bg-black backdrop-blur-lg transition-transform transform z-10 opacity-70',
+    'fixed top-0 right-0 h-full bg-black backdrop-blur-lg transition-transform transform z-10 opacity-100',
     { 'translate-x-0': isOpen, 'translate-x-full': !isOpen }
 )} style={{ width: '75%', maxWidth: '300px' }}>
     <nav className="flex flex-col items-center justify-center h-full space-y-6">
