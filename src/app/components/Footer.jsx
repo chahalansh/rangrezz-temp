@@ -16,8 +16,12 @@ export default function Footer() {
                     </a>
                 </div>
                 <div className="flex justify-center gap-4 text-white text-sm">
-                    <p>Privacy Policy</p>
+                    <a href='https://www.termsfeed.com/live/857c4a2c-d01f-4a7e-b7e1-66542903fb64' target='_blank' rel='noopener noreferrer'>
+                        <p>Privacy Policy</p>
+                    </a>
+                    <a href='https://www.termsfeed.com/live/c6b3906f-202d-4f7e-ba0f-c0b74b85b36c' target='_blank' rel='noopener noreferrer'>
                     <p>Terms of Service</p>
+                    </a>
                 </div>
             </div>
         </footer>
