@@ -27,7 +27,7 @@ export default function RootLayout({ children }) {
         <nav className="sticky top-0 z-[30] w-full p-4 bg-black shadow-md shadow-yellow-400">
           <div className="container mx-auto flex flex-wrap items-center justify-between">
             {/* Left Logo Section */}
-            <div className="flex items-center w-[20%] sm:w-auto">
+            <div className="flex items-center w-[20%] sm:w-auto ">
               <img
                 src="/images/logos/rangrezz-virtical.png"
                 alt="Chitkara Logo"
