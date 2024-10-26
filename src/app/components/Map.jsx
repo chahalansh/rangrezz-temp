@@ -66,7 +66,7 @@ export default function Map() {
           <div className="mb-4">
             <strong className="text-lg">Dr. Saksham Sahni:</strong>
             <br />
-            <span className="text-white ml-2 mb-4">+91 7221050003</span>
+            <span className="text-white mb-4">+91 7221050003</span>
           </div>
           <div>
             <strong className="text-xl">Email:</strong>
