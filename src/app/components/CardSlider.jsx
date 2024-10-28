@@ -9,7 +9,7 @@ const cardData = [
     { id: 5, title: 'Stand Up', description: 'Description for Event 7', img: '/images/MajorEvents/StandUpComedy.png' },
   ];
 
-function CardSlider(){
+function CardSlider(){      
     return(
         <>
         <div className="">
