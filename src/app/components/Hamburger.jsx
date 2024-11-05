@@ -45,7 +45,7 @@ const HamburgerMenu = () => {
 )} style={{ width: '75%', maxWidth: '300px' }}>
     <nav className="flex flex-col items-center justify-center h-full space-y-6">
         <a href="#major" className="text-white text-xl" onClick={toggleMenu}>Zikr-E-Hunar</a>
-        <a href="#funevents" className="text-white text-xl" onClick={toggleMenu}>Zikr-E-Masti</a>
+        <a href="#fun" className="text-white text-xl" onClick={toggleMenu}>Zikr-E-Masti</a>
         <a href="#about" className="text-white text-xl" onClick={toggleMenu}>
             About Us
         </a>

@@ -66,7 +66,7 @@ export default function RootLayout({ children }) {
                   Zikr-E-Hunar
                 </a>
                 <a
-                  href="#funevents"
+                  href="#fun"
                   className="transition ease-in-out duration-300 transform hover:scale-110"
                 >
                   Zikr-E-Masti
