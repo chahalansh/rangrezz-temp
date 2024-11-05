@@ -14,6 +14,9 @@ export default function Footer() {
                     <a href="https://www.facebook.com/rangrezz.ntf/" target="_blank" rel="noopener noreferrer" className="text-white hover:text-gray-300">
                         <img src='/icons/icons8-facebook.svg' className="w-12 invert hover:-translate-y-2 transition duration-100" alt="Instagram" />
                     </a>
+                    <a href="https://www.x.com/rangrezz_ntf/" target="_blank" rel="noopener noreferrer" className="pt-2 text-white hover:text-gray-300">
+                        <img src='/icons/x.png' className="w-[35px] invert hover:-translate-y-2 transition duration-100" alt="Instagram" />
+                    </a>
                 </div>
                 <div className="flex justify-center gap-4 text-white text-sm">
                     <a href='https://www.termsfeed.com/live/857c4a2c-d01f-4a7e-b7e1-66542903fb64' target='_blank' rel='noopener noreferrer'>

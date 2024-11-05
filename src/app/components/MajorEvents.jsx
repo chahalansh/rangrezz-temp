@@ -89,7 +89,7 @@ export default function EventCards2() {
             ))}
           </div>
         </div>
-        <div className="z-[10] relative mt-10">
+        <div id="fun" className="z-[10] relative mt-10">
           <h1 className="heading text-center text-[4rem] md:text-[5rem] lg:text-[6rem] text-[#FFD700] font-serif">Zikr-E-Masti</h1>
           {/* <hr className="w-[30%] mx-auto border-t-2 border-[#ffebc2] mt-[-17px]" /> */}
 

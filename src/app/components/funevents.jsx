@@ -19,7 +19,6 @@ export default function EventCards() {
     <div className='min-h-screen relative '>
     <div
     className="bg-cover transform"
-    id="major"
     style={{ backgroundImage: "url('/images/black-upside.png')", backgroundAttachment: "fixed"  }}
   >
     {/* <div className="absolute inset-0 bg-black opacity-75"></div>  */}
