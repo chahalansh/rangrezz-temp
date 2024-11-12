@@ -8,11 +8,11 @@ export default function EventCards2() {
   const [hoveredCard, setHoveredCard] = useState(null);
 
   const cardData = [
-    { id: 1, title: 'Fringe Theatre', description: 'Description for Event 1', img: '/images/MajorEvents/FringeTheatre.png' },
+    { id: 1, title: 'Fringe Theatre', description: 'Description for Event 1', img: '/images/MajorEvents/fringe.png' },
     { id: 2, title: 'Improv', description: 'Description for Event 2', img: '/images/MajorEvents/improv.png' },
     { id: 3, title: 'Monologue', description: 'Description for Event 3', img: '/images/MajorEvents/monologue.png' },
-    { id: 4, title: 'Open Mic', description: 'Description for Event 5', img: '/images/MajorEvents/openmic.png' },
-    { id: 5, title: 'Stand Up', description: 'Description for Event 7', img: '/images/MajorEvents/StandUpComedy.png' },
+    { id: 4, title: 'Open Mic', description: 'Description for Event 5', img: '/images/MajorEvents/openmike.png' },
+    { id: 5, title: 'Stand Up', description: 'Description for Event 7', img: '/images/MajorEvents/standup.png' },
   ];
   const cardData2 = [
     { id: 1, title: 'BGMI', description: 'Description for Event 2', img: '/images/Fun/BGMI.png' },
@@ -38,7 +38,7 @@ export default function EventCards2() {
             <div className="flex flex-col md:flex-row justify-center items-center gap-8 md:gap-20">
               <div className="relative w-full md:w-1/2 p-2 group">
                 <img
-                  src="/images/MajorEvents/proscenium.png"
+                  src="/images/MajorEvents/procenium.png"
                   alt="Proscenium"
                   className="w-full h-[450px] sm:h-[350px] md:h-[400px] lg:h-[450px] object-cover rounded-lg shadow-lg transition-transform transform border-yellow-400 border-4 border-double group-hover:scale-105"
                 />
