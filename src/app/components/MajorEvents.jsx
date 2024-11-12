@@ -26,7 +26,7 @@ export default function EventCards2() {
   return (
     <>
       <div
-        className=" relative bg-cover bg-center"
+        className=" pt-16 relative bg-cover bg-center"
         id="major"
         style={{ backgroundImage: "url('/images/black.png')", backgroundAttachment: "fixed",}}
       >
@@ -89,7 +89,7 @@ export default function EventCards2() {
             ))}
           </div>
         </div>
-        <div id="fun" className="z-[10] relative mt-10">
+        <div id="fun" className="pt-16 z-[10] relative mt-10">
           <h1 className="heading text-center text-[4rem] md:text-[5rem] lg:text-[6rem] text-[#FFD700] font-serif">Zikr-E-Masti</h1>
           {/* <hr className="w-[30%] mx-auto border-t-2 border-[#ffebc2] mt-[-17px]" /> */}
 
