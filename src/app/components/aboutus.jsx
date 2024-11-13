@@ -80,7 +80,7 @@ function AboutUs() {
           <div className="sticky top-0 bg-black text-white h-screen">
             <div className="flex overflow-hidden items-center justify-center mb-46">
               <img
-                src="./images/hand2.png"
+                src="https://utfs.io/f/oYdzg8Aqe3RyZrA9XNqTQUE1Jc76h9vkFLzwjXYxIP3dfbNO"
                 alt="Hand Animation"
                 style={{
                   transform: `translateX(${handPosition * 0.8}px) translateY(${micPosition * 0.2}px) rotate(${rotation * 0.3 - 10}deg) scale(${zoom - 0.2})`,
@@ -88,7 +88,7 @@ function AboutUs() {
                 className="hand z-10 pr-40 -mt-20 mr-7"
               />
               <img
-                src="./images/mic2.png"
+                src="https://utfs.io/f/oYdzg8Aqe3RyJLTULYtPWYGsihpBoc47HUzSVE0yJf1vRunw"
                 alt="Microphone Animation"
                 style={{
                   transform: `translateX(${-micPosition * 0.2}px) translateY(${micPosition * 0.2}px)`,
