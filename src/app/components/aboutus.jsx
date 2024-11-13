@@ -93,7 +93,7 @@ function AboutUs() {
                 style={{
                   transform: `translateX(${-micPosition * 0.2}px) translateY(${micPosition * 0.2}px)`,
                 }}
-                className="mic -z-50 h-[75rem] -mt-36 mr-60 "
+                className="mic -z-50 h-[75rem] -mt-32 mr-60 "
               />
             </div>
           </div>
