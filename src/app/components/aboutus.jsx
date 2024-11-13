@@ -85,7 +85,7 @@ function AboutUs() {
                 style={{
                   transform: `translateX(${handPosition * 0.8}px) translateY(${micPosition * 0.2}px) rotate(${rotation * 0.3 - 10}deg) scale(${zoom - 0.2})`,
                 }}
-                className="hand z-10 pr-40 -mt-20 mr-7"
+                className="hand z-10 -mt-40 -mr-56"
               />
               <img
                 src="https://utfs.io/f/oYdzg8Aqe3RyJLTULYtPWYGsihpBoc47HUzSVE0yJf1vRunw"
