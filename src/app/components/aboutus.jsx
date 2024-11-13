@@ -31,7 +31,6 @@ function AboutUs() {
   const [micPosition, setMicPosition] = useState(0);
   const [rotation, setRotation] = useState(0);
   const [zoom, setZoom] = useState(1);
-  const [visible, setVisible] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -46,11 +45,6 @@ function AboutUs() {
         setHandPosition(scrollPosition * 0.35);
         setMicPosition(scrollPosition * 0.35);
       }
-
-      // Show content if scroll position exceeds 3 times the threshold
-      if (scrollPosition > 3 * threshold) {
-        setVisible(true);
-      }
     };
 
     // Add scroll event listener only on larger screens
@@ -58,12 +52,10 @@ function AboutUs() {
       if (window.innerWidth > 768) {
         window.addEventListener('scroll', handleScroll);
       } else {
-        // Reset states when resizing to smaller screens
         setHandPosition(0);
         setMicPosition(0);
         setRotation(0);
         setZoom(1);
-        setVisible(false);
       }
     };
 
@@ -84,24 +76,24 @@ function AboutUs() {
       {/* Animation section for larger screens */}
       <div className='relative'>
       <div id='about' className="about hidden lg:block xl:block">
-        <div className="aboutus h-[250vh] relative">
+        <div className="aboutus h-[250vh] relative">  
           <div className="sticky top-0 bg-black text-white h-screen">
-            <div className="flex overflow-hidden items-center justify-center pt-20">
+            <div className="flex overflow-hidden items-center justify-center mb-46">
               <img
-                src="./images/hand.png"
+                src="./images/hand2.png"
                 alt="Hand Animation"
                 style={{
                   transform: `translateX(${handPosition * 0.8}px) translateY(${micPosition * 0.2}px) rotate(${rotation * 0.3 - 10}deg) scale(${zoom - 0.2})`,
                 }}
-                className="hand z-10 pr-40"
+                className="hand z-10 pr-40 -mt-20 mr-7"
               />
               <img
-                src="./images/mic.png"
+                src="./images/mic2.png"
                 alt="Microphone Animation"
                 style={{
                   transform: `translateX(${-micPosition * 0.2}px) translateY(${micPosition * 0.2}px)`,
                 }}
-                className="mic -z-50"
+                className="mic -z-50 h-[75rem] -mt-36 mr-60 "
               />
             </div>
           </div>
