@@ -55,7 +55,7 @@ export default function GalleryOne() {
                     initial={{ opacity: 0 }}
                     animate={controls}
                 >
-                    Rangrezz'18
+                    Rangrezz&apos;18
                 </motion.h1>
             </section>
 
