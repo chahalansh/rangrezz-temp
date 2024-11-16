@@ -138,7 +138,7 @@ const Team = () => {
       Name: "Tejas Bansal",
       Position: "Strategy Manager",
       image: "/images/Team/Tejas.png",
-      linkedin: "",
+      linkedin: "https://www.linkedin.com/in/tejas-bansal-2a234726b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
       instagram: "",
     },
     {
@@ -296,7 +296,7 @@ const Team = () => {
     {
       id: 1,
       Name: "Khayat Sharma",
-      Position: "Hospitality Head",
+      Position: "Inaugral Head",
       image: "/images/Team/profile.png",
       linkedin: "",
       instagram: "",
@@ -304,8 +304,8 @@ const Team = () => {
     {
       id: 2,
       Name: "Khushi",
-      Position: "Hospitality Head",
-      image: "/images/Team/profile.png",
+      Position: "Inaugral Head",
+      image: "/images/Team/khushi.png",
       linkedin: "",
       instagram: "",
     },
