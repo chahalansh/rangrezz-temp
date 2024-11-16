@@ -384,18 +384,6 @@ const Team = () => {
                       class="text-gray-900 hover:text-gray-900 dark:hover:text-white dark:text-gray-300"
                     ></a>
                   </li>
-                  <li>
-                    <a
-                      href="#"
-                      class="text-[#ea4c89] hover:text-gray-900 dark:hover:text-white"
-                    >
-                      <img
-                        src="/icons/instgram.svg"
-                        alt=""
-                        className="h-6 w-6"
-                      />
-                    </a>
-                  </li>
                 </ul>
               </span>
             </div>
