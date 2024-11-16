@@ -1,7 +1,11 @@
+// 'use client';
+
 import localFont from "next/font/local";
 import "./globals.css";
 import HamburgerMenu from "./components/Hamburger";
 import Dropdown from "./components/dropdown";
+// import { useRouter } from "next/router";
+
 const geistSans = localFont({
   src: "./fonts/GeistVF.woff",
   variable: "--font-geist-sans",
@@ -13,12 +17,9 @@ const geistMono = localFont({
   weight: "100 900",
 });
 
-export const metadata = {
-  title: "Rangrezz",
-  description: "Zikr: The Language of Memories, The Stage of Expressions",
-};
 
 export default function RootLayout({ children }) {
+  // const router = useRouter();
   return (
     <html lang="en">
       <body
@@ -48,25 +49,25 @@ export default function RootLayout({ children }) {
             <div className="flex-1 flex justify-center hidden lg:block">
               <div className="navlinks flex flex-row justify-center gap-[2rem] text-lg text-white">
                 <a
-                  href=""
+                  href="/"
                   className="transition ease-in-out duration-300 transform hover:scale-110"
                 >
                   Home
                 </a>
                 <a
-                  href="#about"      
+                  href="/#about"      
                   className="transition ease-in-out duration-300 transform hover:scale-110"
                 >
                   About     
                 </a>
                 <a
-                  href="#major"
+                  href="/#major"
                   className="transition ease-in-out duration-300 transform hover:scale-110"
                 >
                   Zikr-E-Hunar
                 </a>
                 <a
-                  href="#fun"
+                  href="/#fun"
                   className="transition ease-in-out duration-300 transform hover:scale-110"
                 >
                   Zikr-E-Masti
@@ -78,7 +79,7 @@ export default function RootLayout({ children }) {
                   Our Team
                 </a>
                 <a
-                  href="#contact"
+                  href="/#contact"
                   className="transition ease-in-out duration-300 transform hover:scale-110"
                 >
                   Contact Us

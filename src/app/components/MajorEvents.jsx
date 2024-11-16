@@ -1,38 +1,163 @@
-'use client';
+"use client";
 
-import React, { useState } from 'react';
-import Image from 'next/image';
-import { useEffect } from 'react';
+import React, { useState } from "react";
+import Image from "next/image";
+import { useEffect, useRef } from "react";
+import Slider from "react-slick";
+import "slick-carousel/slick/slick.css";
+import "slick-carousel/slick/slick-theme.css";
 
 export default function EventCards2() {
   const [hoveredCard, setHoveredCard] = useState(null);
+  const sliderRef = useRef(null);
 
   const cardData = [
-    { id: 1, title: 'Fringe Theatre', description: 'Description for Event 1', img: '/images/MajorEvents/fringe.png' },
-    { id: 2, title: 'Improv', description: 'Description for Event 2', img: '/images/MajorEvents/improv.png' },
-    { id: 3, title: 'Monologue', description: 'Description for Event 3', img: '/images/MajorEvents/monologue.png' },
-    { id: 4, title: 'Open Mic', description: 'Description for Event 5', img: '/images/MajorEvents/openmike.png' },
-    { id: 5, title: 'Stand Up', description: 'Description for Event 7', img: '/images/MajorEvents/standup.png' },
+    {
+      id: 1,
+      title: "Fringe Theatre",
+      description: "Description for Event 1",
+      img: "/images/MajorEvents/fringe.png",
+    },
+    {
+      id: 2,
+      title: "Improv",
+      description: "Description for Event 2",
+      img: "/images/MajorEvents/improv.png",
+    },
+    {
+      id: 3,
+      title: "Monologue",
+      description: "Description for Event 3",
+      img: "/images/MajorEvents/monologue.png",
+    },
+    {
+      id: 4,
+      title: "Open Mic",
+      description: "Description for Event 5",
+      img: "/images/MajorEvents/openmike.png",
+    },
+    {
+      id: 5,
+      title: "Stand Up",
+      description: "Description for Event 7",
+      img: "/images/MajorEvents/standup.png",
+    },
   ];
   const cardData2 = [
-    { id: 1, title: 'BGMI', description: 'Description for Event 2', img: '/images/Fun/BGMI.png' },
-    { id: 2, title: 'Valorant', description: 'Description for Event 3', img: '/images/Fun/valorant.png' },
-    { id: 3, title: 'Tug Of War', description: 'Description for Event 4', img: '/images/Fun/tugofwar.png' },
-    { id: 4, title: 'Zorb Ball', description: 'Description for Event 5', img: '/images/Fun/zorbball.png' },
-    { id: 5, title: 'Jenga', description: 'Description for Event 6', img: '/images/Fun/jenga.png' },
-
+    {
+      id: 1,
+      title: "BGMI",
+      description: "Description for Event 2",
+      img: "/images/Fun/BGMI.png",
+    },
+    {
+      id: 2,
+      title: "Valorant",
+      description: "Description for Event 3",
+      img: "/images/Fun/valorant.png",
+    },
+    {
+      id: 3,
+      title: "Tug Of War",
+      description: "Description for Event 4",
+      img: "/images/Fun/tugofwar.png",
+    },
+    {
+      id: 4,
+      title: "Zorb Ball",
+      description: "Description for Event 5",
+      img: "/images/Fun/zorbball.png",
+    },
+    {
+      id: 5,
+      title: "Jenga",
+      description: "Description for Event 6",
+      img: "/images/Fun/jenga.png",
+    },
   ];
+  const cardData3 = [
+    {
+      id: 1,
+      img: "https://utfs.io/f/oYdzg8Aqe3RyqKqJPZvEpzYdG3jAg5skSZycBKlt7DFRQN0P",
+    },
+    {
+      id: 2,
+      img: "https://utfs.io/f/oYdzg8Aqe3Ry7dVE42oPMr4R8XFULokDBEq2Aw1sHTS0Z7ed",
+    },
+    {
+      id: 4,
+      img: "https://utfs.io/f/oYdzg8Aqe3RyJ3r8OJtPWYGsihpBoc47HUzSVE0yJf1vRunw",
+    },
+    {
+      id: 5,
+      img: "https://utfs.io/f/oYdzg8Aqe3RyUR4b8ojvfOqsrn7cwNRKbo2PxuI0XGJ9aS1e",
+    },
+    {
+      id: 3,
+      img: "https://utfs.io/f/oYdzg8Aqe3RyUP7p1zDjvfOqsrn7cwNRKbo2PxuI0XGJ9aS1",
+    },
+    {
+      id: 6,
+      img: "https://utfs.io/f/oYdzg8Aqe3Ry4hEcrt5N1zLOGHkg4r7s6aK0WUhjy2qZfocV",
+    },
+    {
+      id: 7,
+      img: "https://utfs.io/f/oYdzg8Aqe3Ry9EDKEQOTO7JyZ1wpDojF3EBMeWbYctgAzIPi",
+    },
+    {
+      id: 8,
+      img: "https://utfs.io/f/oYdzg8Aqe3Ry48nIvn5N1zLOGHkg4r7s6aK0WUhjy2qZfocV",
+    },
+    {
+      id: 9,
+      img: "https://utfs.io/f/oYdzg8Aqe3Ry239m3oKpfYuans7RxkjeMqz345DLTt16omgG",
+    },
+  ];
+
+  const settings = {
+    autoplay: true,
+    arrows: true,
+    dotsClass: "slick-dots",
+    dots: true,
+    infinite: true,
+    autoplaySpeed: 3000,
+    slidesToShow: 3,
+    slidesToScroll: 1,
+    centerMode: true,
+    focusOnSelect: true,
+    responsive: [
+      {
+        breakpoint: 1024,
+        settings: {
+          slidesToShow: 2,
+          slidesToScroll: 1,
+        },
+      },
+      {
+        breakpoint: 600,
+        settings: {
+          slidesToShow: 1,
+          slidesToScroll: 1,
+        },
+      },
+    ],
+  };
 
   return (
     <>
       <div
         className=" pt-16 relative bg-cover bg-center"
         id="major"
-        style={{ backgroundImage: "url('/images/black.png')", backgroundAttachment: "fixed",}}
+        style={{
+          backgroundImage: "url('/images/black.png')",
+          backgroundAttachment: "fixed",
+        }}
       >
         {/* <div className="absolute inset-0 bg-black opacity-75"></div> */}
         <div className="z-[10] relative">
-          <h1 className="heading text-center text-[4rem] md:text-[5rem] lg:text-[6rem] text-[#FFD700] font-serif">Zikr-E-Hunar</h1>
+          <h1 className="heading text-center text-[4rem] md:text-[5rem] lg:text-[6rem] text-[#FFD700] font-serif">
+            Zikr-E-Hunar
+          </h1>
           <div className="flex flex-col items-center gap-8 md:gap-12 mt-[4rem]">
             {/* Image Row */}
             <div className="flex flex-col md:flex-row justify-center items-center gap-8 md:gap-20">
@@ -43,8 +168,13 @@ export default function EventCards2() {
                   className="w-full h-[450px] sm:h-[350px] md:h-[400px] lg:h-[450px] object-cover rounded-lg shadow-lg transition-transform transform border-yellow-400 border-4 border-double group-hover:scale-105"
                 />
                 <div className="absolute inset-[-6px] bg-black bg-opacity-80 opacity-0 group-hover:opacity-100 transition-opacity flex justify-center items-center rounded-lg">
-                  <a href="https://paym.chitkara.edu.in/rangrezz-2024/" target="_blank">
-                    <button className="text-black px-6 py-3 bg-white rounded-lg">Register Now</button>
+                  <a
+                    href="https://paym.chitkara.edu.in/rangrezz-2024/"
+                    target="_blank"
+                  >
+                    <button className="text-black px-6 py-3 bg-white rounded-lg">
+                      Register Now
+                    </button>
                   </a>
                 </div>
               </div>
@@ -56,8 +186,13 @@ export default function EventCards2() {
                   className="w-full h-[450px] sm:h-[350px] md:h-[400px] lg:h-[450px] object-cover rounded-lg shadow-lg transition-transform transform border-yellow-400 border-4 border-double group-hover:scale-105"
                 />
                 <div className="absolute inset-[-5px] bg-black bg-opacity-80 opacity-0 group-hover:opacity-100 transition-opacity flex justify-center items-center rounded-lg">
-                  <a href="https://paym.chitkara.edu.in/rangrezz-2024/" target="_blank">
-                    <button className="text-black px-6 py-3 bg-white rounded-lg">Register Now</button>
+                  <a
+                    href="https://paym.chitkara.edu.in/rangrezz-2024/"
+                    target="_blank"
+                  >
+                    <button className="text-black px-6 py-3 bg-white rounded-lg">
+                      Register Now
+                    </button>
                   </a>
                 </div>
               </div>
@@ -80,8 +215,14 @@ export default function EventCards2() {
                     className="w-full h-full object-cover rounded-lg shadow-lg transition-transform transform group-hover:scale-105"
                   />
                   <div className="absolute inset-[-10px] bg-black bg-opacity-80 opacity-0 group-hover:opacity-100 transition-opacity flex justify-center items-center rounded-lg">
-                    <a href="https://paym.chitkara.edu.in/rangrezz-2024/" target="_blank" rel="noopener noreferrer">
-                      <button className="text-black px-6 py-3 bg-white rounded-lg">Register Now</button>
+                    <a
+                      href="https://paym.chitkara.edu.in/rangrezz-2024/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <button className="text-black px-6 py-3 bg-white rounded-lg">
+                        Register Now
+                      </button>
                     </a>
                   </div>
                 </div>
@@ -90,7 +231,9 @@ export default function EventCards2() {
           </div>
         </div>
         <div id="fun" className="pt-16 z-[10] relative mt-10">
-          <h1 className="heading text-center text-[4rem] md:text-[5rem] lg:text-[6rem] text-[#FFD700] font-serif">Zikr-E-Masti</h1>
+          <h1 className="heading text-center text-[4rem] md:text-[5rem] lg:text-[6rem] text-[#FFD700] font-serif">
+            Zikr-E-Masti
+          </h1>
           {/* <hr className="w-[30%] mx-auto border-t-2 border-[#ffebc2] mt-[-17px]" /> */}
 
           {/* Grid Layout for cards */}
@@ -109,7 +252,11 @@ export default function EventCards2() {
                     className="w-full h-full object-cover rounded-lg shadow-lg transition-transform transform group-hover:scale-105"
                   />
                   <div className="absolute inset-[-10px] bg-black bg-opacity-80 opacity-0 group-hover:opacity-100 transition-opacity flex justify-center items-center rounded-lg">
-                    <a href='https://paym.chitkara.edu.in/rangrezz-2024/' target='_blank' rel="noopener noreferrer">
+                    <a
+                      href="https://paym.chitkara.edu.in/rangrezz-2024/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
                       <button className="text-black px-6 py-3 bg-white rounded-lg">
                         Register Now
                       </button>
@@ -120,8 +267,7 @@ export default function EventCards2() {
             ))}
           </div>
         </div>
-      </div>
+        </div>
     </>
-
   );
 }

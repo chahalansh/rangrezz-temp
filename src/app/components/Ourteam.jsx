@@ -363,7 +363,7 @@ const Team = () => {
                 <h3 class="mb-1 text-4xl font-bold tracking-tight text-gray-900 dark:text-white">
                   <a href="#">Dr. Neelam Verma</a>
                 </h3>
-                <p className="text-2xl">Dean, OSA</p>
+                <p className="text-2xl">Organising Chairperson</p>
                 {/* <p className="text-xl">Quote here</p> */}
                 <ul class="flex justify-center mt-4 space-x-4">
                   <li>
@@ -398,52 +398,6 @@ const Team = () => {
                   </li>
                 </ul>
               </span>
-            </div>
-            <div class="text-center text-gray-500 dark:text-gray-400 mt-14 flex flex-row items-center justify-center gap-9 flex-wrap">
-              <span className="flex flex-col items-center justify-center">
-                <h3 class="mb-1 text-4xl font-bold tracking-tight text-gray-900 dark:text-white">
-                  <a href="#">Dr. Saksham Sahni</a>
-                </h3>
-                <p className="text-2xl">Faculty Coordinator</p>
-                {/* <p className="text-xl">Quote here</p> */}
-                <ul class="flex justify-center mt-4 space-x-4">
-                  <li>
-                    <a
-                      href="#"
-                      class="text-[#39569c] hover:text-gray-900 dark:hover:text-white"
-                    >
-                      <img
-                        src="/icons/linkedin.svg"
-                        alt=""
-                        className="w-5 h-5 hover:text-gray-900 dark:hover:text-white"
-                      />
-                    </a>
-                  </li>
-                  <li>
-                    <a
-                      href="#"
-                      class="text-gray-900 hover:text-gray-900 dark:hover:text-white dark:text-gray-300"
-                    ></a>
-                  </li>
-                  <li>
-                    <a
-                      href="#"
-                      class="text-[#ea4c89] hover:text-gray-900 dark:hover:text-white"
-                    >
-                      <img
-                        src="/icons/instgram.svg"
-                        alt=""
-                        className="h-6 w-6"
-                      />
-                    </a>
-                  </li>
-                </ul>
-              </span>
-              <img
-                className="mb-4 w-[17rem] h-[17rem] sm:w-[22rem] sm:h-[22rem] md:w-[27rem] md:h-[27rem] lg:w-[32rem] lg:h-[32rem] rounded-full object-cover"
-                src="/images/Team/profile.png"
-                alt="Bonnie Avatar"
-              />
             </div>
           </div>
           <div className="fest-heads flex flex-row justify-center items-center gap-20 mt-14 flex-wrap">
