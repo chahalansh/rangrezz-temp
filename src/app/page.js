@@ -7,7 +7,8 @@ import Head from 'next/head';
 import ScrollToTop from './components/ScrollToTop';
 import Socials from './components/Socials';
 import CardSlider from './components/CardSlider';
-
+import EventCards from './components/funevents';
+import Team from './components/Ourteam';
 export default function Home() {
   return (
     <>
@@ -51,6 +52,7 @@ export default function Home() {
       <Footer />
       <ScrollToTop />
       <Socials />
+      {/* <Team/> */}
     </>
   );
 }

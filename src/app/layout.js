@@ -1,7 +1,11 @@
+// 'use client';
+
 import localFont from "next/font/local";
 import "./globals.css";
 import HamburgerMenu from "./components/Hamburger";
 import Dropdown from "./components/dropdown";
+// import { useRouter } from "next/router";
+
 const geistSans = localFont({
   src: "./fonts/GeistVF.woff",
   variable: "--font-geist-sans",
@@ -13,12 +17,9 @@ const geistMono = localFont({
   weight: "100 900",
 });
 
-export const metadata = {
-  title: "Rangrezz",
-  description: "Zikr: The Language of Memories, The Stage of Expressions",
-};
 
 export default function RootLayout({ children }) {
+  // const router = useRouter();
   return (
     <html lang="en">
       <body
@@ -54,19 +55,19 @@ export default function RootLayout({ children }) {
                   Home
                 </a>
                 <a
-                  href="#about"      
+                  href="/#about"      
                   className="transition ease-in-out duration-300 transform hover:scale-110"
                 >
                   About     
                 </a>
                 <a
-                  href="#major"
+                  href="/#major"
                   className="transition ease-in-out duration-300 transform hover:scale-110"
                 >
                   Zikr-E-Hunar
                 </a>
                 <a
-                  href="#fun"
+                  href="/#fun"
                   className="transition ease-in-out duration-300 transform hover:scale-110"
                 >
                   Zikr-E-Masti
@@ -78,7 +79,13 @@ export default function RootLayout({ children }) {
                   Zikr-E-Yaadein
                 </a>
                 <a
-                  href="#contact"
+                  href="/team"
+                  className="transition ease-in-out duration-300 transform hover:scale-110"
+                >
+                  Our Team
+                </a>
+                <a
+                  href="/#contact"
                   className="transition ease-in-out duration-300 transform hover:scale-110"
                 >
                   Contact Us
