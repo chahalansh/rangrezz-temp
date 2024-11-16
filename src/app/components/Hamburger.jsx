@@ -1,4 +1,5 @@
 'use client';
+
 import React, { useState } from 'react';
 import classNames from 'classnames';
 
@@ -50,6 +51,7 @@ const HamburgerMenu = () => {
         <a href="/#about" className="text-white text-xl" onClick={toggleMenu}>
             About Us
         </a>
+        <a href="/gallery" className="text-white text-xl" onClick={toggleMenu}>Gallery</a>
         <a href="/team" className="text-white text-xl" onClick={toggleMenu}>Our Team</a>
         
         <a href="/#contact" className="text-white text-xl" onClick={toggleMenu}>Contact</a>
