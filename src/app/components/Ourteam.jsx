@@ -165,7 +165,7 @@ const Team = () => {
       id: 7,
       Name: "Llywellyn Sana",
       Position: "Technical Head",
-      image: "/images/Team/Sana.png",
+      image: "https://utfs.io/f/oYdzg8Aqe3RyJ8B2sWtPWYGsihpBoc47HUzSVE0yJf1vRunw",
       linkedin: "",
       instagram: "",
     },
