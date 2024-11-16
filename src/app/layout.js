@@ -48,7 +48,7 @@ export default function RootLayout({ children }) {
             <div className="flex-1 flex justify-center hidden lg:block">
               <div className="navlinks flex flex-row justify-center gap-[2rem] text-lg text-white">
                 <a
-                  href=""
+                  href="/"
                   className="transition ease-in-out duration-300 transform hover:scale-110"
                 >
                   Home
@@ -70,6 +70,12 @@ export default function RootLayout({ children }) {
                   className="transition ease-in-out duration-300 transform hover:scale-110"
                 >
                   Zikr-E-Masti
+                </a>
+                <a
+                  href="/gallery"
+                  className="transition ease-in-out duration-300 transform hover:scale-110"
+                >
+                  Zikr-E-Yaadein
                 </a>
                 <a
                   href="#contact"
