@@ -72,6 +72,12 @@ export default function RootLayout({ children }) {
                   Zikr-E-Masti
                 </a>
                 <a
+                  href="/team"
+                  className="transition ease-in-out duration-300 transform hover:scale-110"
+                >
+                  Our Team
+                </a>
+                <a
                   href="#contact"
                   className="transition ease-in-out duration-300 transform hover:scale-110"
                 >

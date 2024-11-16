@@ -49,6 +49,8 @@ const HamburgerMenu = () => {
         <a href="#about" className="text-white text-xl" onClick={toggleMenu}>
             About Us
         </a>
+        <a href="/team" className="text-white text-xl" onClick={toggleMenu}>Our Team</a>
+        
         <a href="#contact" className="text-white text-xl" onClick={toggleMenu}>Contact</a>
         <a className="bg-yellow-400 py-1 px-3 rounded-xl text-black"
             href="https://drive.google.com/file/d/1W7FzqSqu2-3P6XFZugVKQ11lpcpYHny0/view?usp=drivesdk"
