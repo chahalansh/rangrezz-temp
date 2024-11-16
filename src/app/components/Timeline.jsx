@@ -2,10 +2,10 @@ import React from "react";
 import Link from "next/link";
 
 const timelineData = [
-    { year: "Rangrezz'16", content: "Let's take you to the vibrant journey of Rangrezz 2016 National theatre fest.", link: "/gallery/2016" },
-    { year: "Rangrezz'17", content: "Experience the captivating highlights of Rangrezz 2017, a grand celebration of theatre arts.", link: "/gallery/2017" },
-    { year: "Rangrezz'18", content: "Relive the unforgettable moments of Rangrezz 2018, a showcase of exceptional theatrical talent.", link: "/gallery/2018" },
-    { year: "Rangrezz'19", content: "Join us in reminiscing Rangrezz 2019, a spectacular finale to an era of dramatic brilliance.", link: "/gallery/2019" },
+    { year: "Rangrezz'16 →", content: "Let's take you to the vibrant journey of Rangrezz 2016 National theatre fest.", link: "/gallery/2016" },
+    { year: "Rangrezz'17 →", content: "Experience the captivating highlights of Rangrezz 2017, a grand celebration of theatre arts.", link: "/gallery/2017" },
+    { year: "Rangrezz'18 →", content: "Relive the unforgettable moments of Rangrezz 2018, a showcase of exceptional theatrical talent.", link: "/gallery/2018" },
+    { year: "Rangrezz'19 →", content: "Join us in reminiscing Rangrezz 2019, a spectacular finale to an era of dramatic brilliance.", link: "/gallery/2019" },
 ];
 
 export default function Timeline() {
