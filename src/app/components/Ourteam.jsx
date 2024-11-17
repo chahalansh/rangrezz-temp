@@ -305,7 +305,7 @@ const Team = () => {
       id: 2,
       Name: "Khushi",
       Position: "Inaugral and Valedictory Head",
-      image: "/images/Team/khushi.png",
+      image: "/images/Team/Khushi.png",
       linkedin: "",
       instagram: "",
     },
