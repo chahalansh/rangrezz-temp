@@ -296,7 +296,7 @@ const Team = () => {
     {
       id: 1,
       Name: "Khayat Sharma",
-      Position: "Inaugral Head",
+      Position: "Inaugral and Valedictory Head",
       image: "/images/Team/profile.png",
       linkedin: "",
       instagram: "",
@@ -304,7 +304,7 @@ const Team = () => {
     {
       id: 2,
       Name: "Khushi",
-      Position: "Inaugral Head",
+      Position: "Inaugral and Valedictory Head",
       image: "/images/Team/khushi.png",
       linkedin: "",
       instagram: "",
