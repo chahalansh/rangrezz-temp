@@ -160,15 +160,18 @@ const Team = () => {
     },
   ];
 
-  const WebDesigners = [
+  const Sana = [
     {
       id: 7,
       Name: "Llywellyn Sana",
       Position: "Technical Head",
       image: "https://utfs.io/f/oYdzg8Aqe3RyJ8B2sWtPWYGsihpBoc47HUzSVE0yJf1vRunw",
-      linkedin: "",
-      instagram: "",
+      linkedin: "https://www.linkedin.com/in/thllywellyn",
+      instagram: "https://www.instagram.com/thllywellyn",
     },
+  ]
+
+  const WebDesigners = [
     {
       id: 11,
       Name: "Vedansh Sharma",
@@ -544,6 +547,52 @@ const Team = () => {
                         src="/icons/linkedin.svg"
                         alt=""
                         className="w-5 h-5 hover:text-gray-900 dark:hover:text-white"
+                      />
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            ))}
+          </div>
+          <div className="flex flex-row flex-wrap items-center justify-center gap-10 mt-14">
+            {Sana.map((team) => (
+              <div
+                key={team.Name}
+                className="text-center text-gray-500 dark:text-gray-400"
+              >
+                <img
+                  className="mx-auto w-[15rem] h-[15rem] rounded-full object-cover"
+                  src={team.image}
+                  alt={team.Name}
+                />
+                <h3 className="mb-1 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">
+                  <a href="#">{team.Name}</a>
+                </h3>
+                <p>{team.Position}</p>
+                <ul class="flex justify-center mt-4 space-x-4">
+                  <li>
+                    <a
+                      href={team.linkedin}
+                      target="_blank"
+                      class="text-[#39569c] hover:text-gray-900 dark:hover:text-white"
+                    >
+                      <img
+                        src="/icons/linkedin.svg"
+                        alt=""
+                        className="w-5 h-5 hover:text-gray-900 dark:hover:text-white"
+                      />
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href={team.instagram}
+                      target="_blank"
+                      class="text-[#ea4c89] hover:text-gray-900 dark:hover:text-white"
+                    >
+                      <img
+                        src="/icons/instgram.svg"
+                        alt=""
+                        className="h-6 w-6"
                       />
                     </a>
                   </li>
