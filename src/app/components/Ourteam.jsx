@@ -258,7 +258,7 @@ const Team = () => {
       id: 19,
       Name: "Anushka",
       Position: "Content Writer",
-      image: "/images/Team/profile.png",
+      image: "/images/Team/Anushka.png",
       linkedin:
         "https://www.linkedin.com/in/anushka-bhatnagar-a44bb1285?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
       instagram: "",
