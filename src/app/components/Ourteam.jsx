@@ -218,7 +218,7 @@ const Team = () => {
     },
     {
       id: 13,
-      Name: "Aganya",
+      Name: "Aagnya Kapoor",
       Position: "Media Head",
       image: "/images/Team/Aganya.png",
       linkedin: "",
@@ -437,7 +437,7 @@ const Team = () => {
                   </li>
                   <li>
                     <a
-                      href="#"
+                      href="https://www.instagram.com/hey.aadarsh/"
                       class="text-[#ea4c89] hover:text-gray-900 dark:hover:text-white"
                     >
                       <img
@@ -460,7 +460,7 @@ const Team = () => {
                 <h3 class="mb-1 text-3xl font-bold tracking-tight text-gray-900 dark:text-white">
                   <a href="#">Samridhi</a>
                 </h3>
-                <p className="text-xl">Feast Head</p>
+                <p className="text-xl">Fest Head</p>
                 {/* <p className="text-lg">Quote here</p> */}
                 <ul class="flex justify-center mt-4 space-x-4">
                   <li>
@@ -484,7 +484,7 @@ const Team = () => {
                   </li>
                   <li>
                     <a
-                      href="#"
+                      href="https://www.instagram.com/kohli.samridhi/"
                       class="text-[#ea4c89] hover:text-gray-900 dark:hover:text-white"
                     >
                       <img
