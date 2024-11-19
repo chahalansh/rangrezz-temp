@@ -75,7 +75,7 @@ const Team = () => {
     },
     {
       id: 4,
-      Name: "Aryan Nandan",
+      Name: "Aryan Nadaan",
       Position: "Discipline Head",
       image: "/images/Team/profile.png",
       linkedin: "https://www.linkedin.com/in/aryan-nadaan-b4013a2b2/",
@@ -98,7 +98,7 @@ const Team = () => {
       Name: "Samridhi",
       Position: "Graphics Head",
       image: "/images/Team/Samridhi_GD.png",
-      linkedin: "",
+      linkedin: "https://www.linkedin.com/in/samridhi-80626b2ba?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
       instagram: "",
     },
     {
@@ -106,7 +106,7 @@ const Team = () => {
       Name: "Aryan Mahajan",
       Position: "Graphics Head",
       image: "/images/Team/Aryan.png",
-      linkedin: "",
+      linkedin: "https://www.linkedin.com/in/aryan-mahajan0888",
       instagram: "",
     },
   ];
@@ -167,25 +167,25 @@ const Team = () => {
       Position: "Technical Head",
       image: "https://utfs.io/f/oYdzg8Aqe3RyJ8B2sWtPWYGsihpBoc47HUzSVE0yJf1vRunw",
       linkedin: "https://www.linkedin.com/in/thllywellyn",
-      instagram: "https://www.instagram.com/thllywellyn",
+      instagram: "",
     },
   ]
 
   const WebDesigners = [
     {
-      id: 11,
-      Name: "Vedansh Sharma",
-      Position: "Web Development",
-      image: "/images/Team/Vedansh.png",
-      linkedin: "",
-      instagram: "",
-    },
-    {
       id: 12,
       Name: "Adish Garg",
       Position: "Web Development",
       image: "/images/Team/Adish.png",
-      linkedin: "",
+      linkedin: "https://www.linkedin.com/in/adish-garg-887449250/",
+      instagram: "",
+    },
+    {
+      id: 11,
+      Name: "Vedansh Sharma",
+      Position: "Web Development",
+      image: "/images/Team/Vedansh.png",
+      linkedin: "https://www.linkedin.com/in/vedansh-sharma-7bb01a244/",
       instagram: "",
     },
   ];
