@@ -19,12 +19,6 @@ export default function EventCards2() {
       img: "/images/MajorEvents/fringe.png",
     },
     {
-      id: 2,
-      title: "Improv",
-      description: "Description for Event 2",
-      img: "/images/MajorEvents/improv.png",
-    },
-    {
       id: 3,
       title: "Monologue",
       description: "Description for Event 3",
