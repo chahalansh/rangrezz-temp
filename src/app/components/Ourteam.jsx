@@ -75,7 +75,7 @@ const Team = () => {
     },
     {
       id: 4,
-      Name: "Aryan Nandan",
+      Name: "Aryan Nadaan",
       Position: "Discipline Head",
       image: "/images/Team/profile.png",
       linkedin: "https://www.linkedin.com/in/aryan-nadaan-b4013a2b2/",
@@ -98,7 +98,7 @@ const Team = () => {
       Name: "Samridhi",
       Position: "Graphics Head",
       image: "/images/Team/Samridhi_GD.png",
-      linkedin: "",
+      linkedin: "https://www.linkedin.com/in/samridhi-80626b2ba?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
       instagram: "",
     },
     {
@@ -106,7 +106,7 @@ const Team = () => {
       Name: "Aryan Mahajan",
       Position: "Graphics Head",
       image: "/images/Team/Aryan.png",
-      linkedin: "",
+      linkedin: "https://www.linkedin.com/in/aryan-mahajan0888",
       instagram: "",
     },
   ];
@@ -134,6 +134,15 @@ const Team = () => {
 
   const StrategyManagers = [
     {
+      id: 20,
+      Name: "Shinepreet",
+      Position: "Strategy Manager",
+      image: "/images/Team/profile.png",
+      linkedin:
+        "https://www.linkedin.com/in/shinepreet-kaur-9ab11b224?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
+      instagram: "",
+    },
+    {
       id: 10,
       Name: "Tejas Bansal",
       Position: "Strategy Manager",
@@ -149,15 +158,6 @@ const Team = () => {
       linkedin: "https://www.linkedin.com/in/anshchahal/",
       instagram: "",
     },
-    {
-      id: 20,
-      Name: "Shinepreet",
-      Position: "Strategy Manager",
-      image: "/images/Team/profile.png",
-      linkedin:
-        "https://www.linkedin.com/in/shinepreet-kaur-9ab11b224?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
-      instagram: "",
-    },
   ];
 
   const Sana = [
@@ -167,38 +167,30 @@ const Team = () => {
       Position: "Technical Head",
       image: "https://utfs.io/f/oYdzg8Aqe3RyJ8B2sWtPWYGsihpBoc47HUzSVE0yJf1vRunw",
       linkedin: "https://www.linkedin.com/in/thllywellyn",
-      instagram: "https://www.instagram.com/thllywellyn",
+      instagram: "",
     },
   ]
 
   const WebDesigners = [
     {
-      id: 11,
-      Name: "Vedansh Sharma",
-      Position: "Web Development",
-      image: "/images/Team/Vedansh.png",
-      linkedin: "",
-      instagram: "",
-    },
-    {
       id: 12,
       Name: "Adish Garg",
       Position: "Web Development",
       image: "/images/Team/Adish.png",
-      linkedin: "",
+      linkedin: "https://www.linkedin.com/in/adish-garg-887449250/",
+      instagram: "",
+    },
+    {
+      id: 11,
+      Name: "Vedansh Sharma",
+      Position: "Web Development",
+      image: "/images/Team/Vedansh.png",
+      linkedin: "https://www.linkedin.com/in/vedansh-sharma-7bb01a244/",
       instagram: "",
     },
   ];
 
   const MediaHeads = [
-    {
-      id: 13,
-      Name: "Aganya",
-      Position: "Media Head",
-      image: "/images/Team/Aganya.png",
-      linkedin: "",
-      instagram: "",
-    },
     {
       id: 14,
       Name: "Arsh",
@@ -222,6 +214,14 @@ const Team = () => {
       Position: "Media Head",
       image: "/images/Team/kanan.png",
       linkedin: "https://www.linkedin.com/in/kanan-1a105a2a7?trk=contact-info",
+      instagram: "",
+    },
+    {
+      id: 13,
+      Name: "Aganya",
+      Position: "Media Head",
+      image: "/images/Team/Aganya.png",
+      linkedin: "",
       instagram: "",
     },
   ];
@@ -300,7 +300,7 @@ const Team = () => {
       id: 1,
       Name: "Khayat Sharma",
       Position: "Inaugral and Valedictory Head",
-      image: "/images/Team/profile.png",
+      image: "/images/Team/Khayat.png",
       linkedin: "",
       instagram: "",
     },
@@ -325,31 +325,42 @@ const Team = () => {
     },
     {
       id: 2,
-      Name: "Tushar",
+      Name: "Tushar Garg",
       Position: "Stage Coordinator",
       image: "/images/Team/profile.png",
     },
     {
       id: 3,
       Name: "Toran",
-      Position: "Stage Coordinator",
+      Position: "Street Coordinator",
       image: "/images/Team/profile.png",
       linkedin: "http://www.linkedin.com/in/toran-arora-0ba376291",
     },
     {
       id: 2,
       Name: "Vanshika",
-      Position: "Stage Coordinator",
+      Position: "Street Coordinator",
       image: "/images/Team/profile.png",
     },
   ];
+
+  // FH
+  // Strat
+  // SS
+  // Prom
+  // Media
+  // GD
+  // cat
+  // Tech
+  // Web
+
   return (
     <>
       <section class="bg-black">
         <div class="py-8 px-4 mx-auto max-w-screen-xl text-center lg:py-16 lg:px-6">
           <div class="mx-auto mb-8 max-w-screen-sm lg:mb-16">
             <h2 class="mb-4 text-4xl sm:text-5xl md:text-6xl lg:text-7xl tracking-tight font-bold text-gray-900 dark:text-white">
-              The faces Behind Rangrezz
+              The Faces Behind Rangrezz
             </h2>
             {/* <p class="font-light text-gray-500 text-xl sm:text-2xl md:text-3xl lg:text-4xl dark:text-gray-400">
               The faces Behind Rangrezz
@@ -522,6 +533,39 @@ const Team = () => {
           </div>
 
           <div className="flex flex-row flex-wrap items-center justify-center gap-10 mt-14">
+            {StageCoordinators.map((team) => (
+              <div
+                key={team.Name}
+                className="text-center text-gray-500 dark:text-gray-400"
+              >
+                <img
+                  className="mx-auto w-[15rem] h-[15rem] rounded-full object-cover"
+                  src={team.image}
+                  alt={team.Name}
+                />
+                <h3 className="mb-1 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">
+                  <a href="#">{team.Name}</a>
+                </h3>
+                <p>{team.Position}</p>
+                <ul class="flex justify-center mt-4 space-x-4">
+                  <li>
+                    <a
+                      href={team.linkedin}
+                      target="_blank"
+                      class="text-[#39569c] hover:text-gray-900 dark:hover:text-white"
+                    >
+                      <img
+                        src="/icons/linkedin.svg"
+                        alt=""
+                        className="w-5 h-5 hover:text-gray-900 dark:hover:text-white"
+                      />
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            ))}
+          </div>
+          <div className="flex flex-row flex-wrap items-center justify-center gap-10 mt-14">
             {PromotionHeads.map((team) => (
               <div
                 key={team.Name}
@@ -555,53 +599,7 @@ const Team = () => {
             ))}
           </div>
           <div className="flex flex-row flex-wrap items-center justify-center gap-10 mt-14">
-            {Sana.map((team) => (
-              <div
-                key={team.Name}
-                className="text-center text-gray-500 dark:text-gray-400"
-              >
-                <img
-                  className="mx-auto w-[15rem] h-[15rem] rounded-full object-cover"
-                  src={team.image}
-                  alt={team.Name}
-                />
-                <h3 className="mb-1 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">
-                  <a href="#">{team.Name}</a>
-                </h3>
-                <p>{team.Position}</p>
-                <ul class="flex justify-center mt-4 space-x-4">
-                  <li>
-                    <a
-                      href={team.linkedin}
-                      target="_blank"
-                      class="text-[#39569c] hover:text-gray-900 dark:hover:text-white"
-                    >
-                      <img
-                        src="/icons/linkedin.svg"
-                        alt=""
-                        className="w-5 h-5 hover:text-gray-900 dark:hover:text-white"
-                      />
-                    </a>
-                  </li>
-                  <li>
-                    <a
-                      href={team.instagram}
-                      target="_blank"
-                      class="text-[#ea4c89] hover:text-gray-900 dark:hover:text-white"
-                    >
-                      <img
-                        src="/icons/instgram.svg"
-                        alt=""
-                        className="h-6 w-6"
-                      />
-                    </a>
-                  </li>
-                </ul>
-              </div>
-            ))}
-          </div>
-          <div className="flex flex-row flex-wrap items-center justify-center gap-10 mt-14">
-            {WebDesigners.map((team) => (
+            {InaugralHead.map((team) => (
               <div
                 key={team.Name}
                 className="text-center text-gray-500 dark:text-gray-400"
@@ -668,6 +666,105 @@ const Team = () => {
           </div>
           <div className="flex flex-row flex-wrap items-center justify-center gap-10 mt-14">
             {GraphicsHeads.map((team) => (
+              <div
+                key={team.Name}
+                className="text-center text-gray-500 dark:text-gray-400"
+              >
+                <img
+                  className="mx-auto w-[15rem] h-[15rem] rounded-full object-cover"
+                  src={team.image}
+                  alt={team.Name}
+                />
+                <h3 className="mb-1 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">
+                  <a href="#">{team.Name}</a>
+                </h3>
+                <p>{team.Position}</p>
+                <ul class="flex justify-center mt-4 space-x-4">
+                  <li>
+                    <a
+                      href={team.linkedin}
+                      target="_blank"
+                      class="text-[#39569c] hover:text-gray-900 dark:hover:text-white"
+                    >
+                      <img
+                        src="/icons/linkedin.svg"
+                        alt=""
+                        className="w-5 h-5 hover:text-gray-900 dark:hover:text-white"
+                      />
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            ))}
+          </div>
+          <div className="flex flex-row flex-wrap items-center justify-center gap-10 mt-14">
+            {CatalogueHeads.map((team) => (
+              <div
+                key={team.Name}
+                className="text-center text-gray-500 dark:text-gray-400"
+              >
+                <img
+                  className="mx-auto w-[15rem] h-[15rem] rounded-full object-cover"
+                  src={team.image}
+                  alt={team.Name}
+                />
+                <h3 className="mb-1 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">
+                  <a href="#">{team.Name}</a>
+                </h3>
+                <p>{team.Position}</p>
+                <ul class="flex justify-center mt-4 space-x-4">
+                  <li>
+                    <a
+                      href={team.linkedin}
+                      target="_blank"
+                      class="text-[#39569c] hover:text-gray-900 dark:hover:text-white"
+                    >
+                      <img
+                        src="/icons/linkedin.svg"
+                        alt=""
+                        className="w-5 h-5 hover:text-gray-900 dark:hover:text-white"
+                      />
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            ))}
+          </div>
+          <div className="flex flex-row flex-wrap items-center justify-center gap-10 mt-14">
+            {Sana.map((team) => (
+              <div
+                key={team.Name}
+                className="text-center text-gray-500 dark:text-gray-400"
+              >
+                <img
+                  className="mx-auto w-[15rem] h-[15rem] rounded-full object-cover"
+                  src={team.image}
+                  alt={team.Name}
+                />
+                <h3 className="mb-1 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">
+                  <a href="#">{team.Name}</a>
+                </h3>
+                <p>{team.Position}</p>
+                <ul class="flex justify-center mt-4 space-x-4">
+                  <li>
+                    <a
+                      href={team.linkedin}
+                      target="_blank"
+                      class="text-[#39569c] hover:text-gray-900 dark:hover:text-white"
+                    >
+                      <img
+                        src="/icons/linkedin.svg"
+                        alt=""
+                        className="w-5 h-5 hover:text-gray-900 dark:hover:text-white"
+                      />
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            ))}
+          </div>
+          <div className="flex flex-row flex-wrap items-center justify-center gap-10 mt-14">
+            {WebDesigners.map((team) => (
               <div
                 key={team.Name}
                 className="text-center text-gray-500 dark:text-gray-400"
@@ -799,106 +896,7 @@ const Team = () => {
             ))}
           </div>
           <div className="flex flex-row flex-wrap items-center justify-center gap-10 mt-14">
-            {CatalogueHeads.map((team) => (
-              <div
-                key={team.Name}
-                className="text-center text-gray-500 dark:text-gray-400"
-              >
-                <img
-                  className="mx-auto mb-4 w-[15rem] h-[15rem] rounded-full object-cover"
-                  src={team.image}
-                  alt={team.Name}
-                />
-                <h3 className="mb-1 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">
-                  <a href="#">{team.Name}</a>
-                </h3>
-                <p>{team.Position}</p>
-                <ul class="flex justify-center mt-4 space-x-4">
-                  <li>
-                    <a
-                      href={team.linkedin}
-                      target="_blank"
-                      class="text-[#39569c] hover:text-gray-900 dark:hover:text-white"
-                    >
-                      <img
-                        src="/icons/linkedin.svg"
-                        alt=""
-                        className="w-5 h-5 hover:text-gray-900 dark:hover:text-white"
-                      />
-                    </a>
-                  </li>
-                </ul>
-              </div>
-            ))}
-          </div>
-          <div className="flex flex-row flex-wrap items-center justify-center gap-10 mt-14">
             {HospitalityHead.map((team) => (
-              <div
-                key={team.Name}
-                className="text-center text-gray-500 dark:text-gray-400"
-              >
-                <img
-                  className="mx-auto mb-4 w-[15rem] h-[15rem] rounded-full object-cover"
-                  src={team.image}
-                  alt={team.Name}
-                />
-                <h3 className="mb-1 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">
-                  <a href="#">{team.Name}</a>
-                </h3>
-                <p>{team.Position}</p>
-                <ul class="flex justify-center mt-4 space-x-4">
-                  <li>
-                    <a
-                      href={team.linkedin}
-                      target="_blank"
-                      class="text-[#39569c] hover:text-gray-900 dark:hover:text-white"
-                    >
-                      <img
-                        src="/icons/linkedin.svg"
-                        alt=""
-                        className="w-5 h-5 hover:text-gray-900 dark:hover:text-white"
-                      />
-                    </a>
-                  </li>
-                </ul>
-              </div>
-            ))}
-          </div>
-          <div className="flex flex-row flex-wrap items-center justify-center gap-10 mt-14">
-            {InaugralHead.map((team) => (
-              <div
-                key={team.Name}
-                className="text-center text-gray-500 dark:text-gray-400"
-              >
-                <img
-                  className="mx-auto mb-4 w-[15rem] h-[15rem] rounded-full object-cover"
-                  src={team.image}
-                  alt={team.Name}
-                />
-                <h3 className="mb-1 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">
-                  <a href="#">{team.Name}</a>
-                </h3>
-                <p>{team.Position}</p>
-                <ul class="flex justify-center mt-4 space-x-4">
-                  <li>
-                    <a
-                      href={team.linkedin}
-                      target="_blank"
-                      class="text-[#39569c] hover:text-gray-900 dark:hover:text-white"
-                    >
-                      <img
-                        src="/icons/linkedin.svg"
-                        alt=""
-                        className="w-5 h-5 hover:text-gray-900 dark:hover:text-white"
-                      />
-                    </a>
-                  </li>
-                </ul>
-              </div>
-            ))}
-          </div>
-          <div className="flex flex-row flex-wrap items-center justify-center gap-10 mt-14">
-            {StageCoordinators.map((team) => (
               <div
                 key={team.Name}
                 className="text-center text-gray-500 dark:text-gray-400"
