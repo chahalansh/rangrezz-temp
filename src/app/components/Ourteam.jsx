@@ -418,7 +418,7 @@ const Team = () => {
                 <ul class="flex justify-center mt-4 space-x-4">
                   <li>
                     <a
-                      href="#"
+                      href="https://www.linkedin.com/in/hiaadarsh/"
                       target="_blank"
                       class="text-[#39569c] hover:text-gray-900 dark:hover:text-white"
                     >
