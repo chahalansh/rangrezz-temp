@@ -1,25 +1,16 @@
 'use client';
 
 import React, { useState } from 'react';
-import Card from '@mui/material/Card';
-import CardActions from '@mui/material/CardActions';
-import CardContent from '@mui/material/CardContent';
-import CardMedia from '@mui/material/CardMedia';
-import Button from '@mui/material/Button';
-import Typography from '@mui/material/Typography';
-import Modal from '@mui/material/Modal';
-import Box from '@mui/material/Box';
-import Link from '@mui/material/Link';
-import Grid from '@mui/material/Grid';
 
 // Sample data array
 const data = [
     {
         id: 1,
         title: "Rangrezz",
-        description: "Zikr: The Language of Memories, The Stage of Expressions ",
-        image: "/static/images/cards/contemplative-reptile.jpg",
-        modalContent: "Chitkara University takes pride in its rich legacy and vibrant culture, inviting you to dive into the enchanting experience of Rangrezz 2024. As Indias largest theatre festival, Rangrezz serves as a platform where memories transform into powerful performances. Here, emotions take center stage, and stories come to life, creating a unique tapestry of expression. Rangrezz 2024 embraces the theme Zikr: The Language of Memories, The Stage of Expressions and embraces participants to remember, reflect, and voice their innermost thoughts.",
+        description: "Zikr: The Language of Memories, The Stage of Expressions",
+        image: "/images/gallery/2k16-4.jpg",
+        modalContent:
+            "Chitkara University takes pride in its rich legacy and vibrant culture, inviting you to dive into the enchanting experience of Rangrezz 2024. As India's largest theatre festival, Rangrezz serves as a platform where memories transform into powerful performances. Here, emotions take center stage, and stories come to life, creating a unique tapestry of expression.",
         link: "",
         linkName: "",
     },
@@ -27,17 +18,19 @@ const data = [
         id: 2,
         title: "Gecko",
         description: "A type of lizard known for its adhesive toe pads.",
-        image: "/static/images/cards/gecko.jpg",
-        modalContent: "Geckos are small, nocturnal reptiles that can climb smooth surfaces.",
-        link: "https://example.com",
+        image: "/images/gallery/2k16-3.jpg",
+        modalContent:
+            "Geckos are small, nocturnal reptiles that can climb smooth surfaces.",
+        link: "https://rangrezz.chitkara.edu.in",
         linkName: "Learn More",
     },
     {
         id: 3,
         title: "Iguana",
         description: "A large, herbivorous lizard native to Central and South America.",
-        image: "/static/images/cards/iguana.jpg",
-        modalContent: "Iguanas are popular as exotic pets but require special care and diet.",
+        image: "/images/gallery/2k16-1.jpg",
+        modalContent:
+            "Iguanas are popular as exotic pets but require special care and diet.",
         link: "",
         linkName: "",
     },
@@ -54,89 +47,85 @@ export default function Blog() {
         setOpenModalId(null);
     };
 
-    const cardStyle = {
-        width: '100%',
-        maxWidth: 345, 
-        margin: 'auto', 
-        cursor: 'pointer',
-    };
-
-    const style = {
-        position: 'absolute',
-        top: '50%',
-        left: '50%',
-        transform: 'translate(-50%, -50%)',
-        width: { xs: '90%', sm: '80%', md: '600px' }, // Responsive width for modal
-        bgcolor: 'black',
-        border: '2px solid #fff',
-        boxShadow: 24,
-        p: 4,
-        color: 'white',
-    };
-
     return (
-        <>
-            <Typography
-                component="h2"
-                variant="h2"
-                textAlign="center"
-                gutterBottom
-                className="mb-16 mt-2 text-4xl sm:text-5xl md:text-6xl lg:text-7xl tracking-tight font-bold text-gray-900 dark:text-white"
-            >
+        <div className="bg-black min-h-screen py-10">
+            {/* Title */}
+            <h2 className="text-center text-5xl font-extrabold text-white mb-12">
                 Blog
-            </Typography>
-            <Grid container spacing={2} justifyContent="center" sx={{ maxWidth: '90%', mx: 'auto' }}>
+            </h2>
+            {/* Card Grid */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 px-6 max-w-7xl mx-auto">
                 {data.map((item) => (
-                    <Grid item key={item.id} xs={12} sm={6} md={4} lg={3}>
-                        <Card sx={cardStyle} onClick={() => handleOpen(item.id)}>
-                            <CardMedia
-                                component="img"
-                                alt={item.title}
-                                height="140"
-                                image={item.image}
-                            />
-                            <CardContent>
-                                <Typography gutterBottom variant="h5" component="div">
-                                    {item.title}
-                                </Typography>
-                                <Typography variant="body2" sx={{ color: 'text.secondary' }}>
-                                    {item.description}
-                                </Typography>
-                            </CardContent>
-                            <CardActions>
-                                <Button size="small" onClick={() => handleOpen(item.id)}>
-                                    Read More
-                                </Button>
-                            </CardActions>
-                        </Card>
-                    </Grid>
+                    <div
+                        key={item.id}
+                        className="bg-gray-800 shadow-lg rounded-lg overflow-hidden hover:scale-105 transition-transform duration-300"
+                        onClick={() => handleOpen(item.id)}
+                    >
+                        <img
+                            src={item.image}
+                            alt={item.title}
+                            className="w-full h-40 object-cover"
+                        />
+                        <div className="p-6">
+                            <h3 className="text-2xl font-bold text-white">{item.title}</h3>
+                            <p className="text-gray-300 mt-2">{item.description}</p>
+                            <button
+                                onClick={() => handleOpen(item.id)}
+                                className="mt-4 inline-block text-indigo-400 font-semibold"
+                            >
+                                Read More
+                            </button>
+                        </div>
+                    </div>
                 ))}
-            </Grid>
+            </div>
 
             {/* Modal */}
             {data.map((item) => (
-                <Modal
+                <div
                     key={item.id}
-                    open={openModalId === item.id}
-                    onClose={handleClose}
-                    aria-labelledby={`modal-title-${item.id}`}
-                    aria-describedby={`modal-description-${item.id}`}
+                    className={`fixed inset-0 bg-black bg-opacity-50 flex justify-center items-center transition-all duration-300 ${
+                        openModalId === item.id ? "opacity-100 visible" : "opacity-0 invisible"
+                    }`}
                 >
-                    <Box sx={style}>
-                        <Typography id={`modal-title-${item.id}`} variant="h6" component="h2">
-                            {item.title}
-                        </Typography>
-                        <Typography id={`modal-description-${item.id}`} sx={{ mt: 2 }}>
-                            {item.modalContent}
-                        </Typography>
-                        {item.link && item.linkName && (
-                            <Link href={item.link} target="_blank" rel="noopener" sx={{ mt: 2 }}>
-                                {item.linkName}
-                            </Link>
-                        )}
-                    </Box>
-                </Modal>
+                    <div className="bg-gray-900 w-11/12 max-w-lg rounded-lg shadow-xl overflow-hidden relative text-white">
+                        {/* Close Button */}
+                        <button
+                            onClick={handleClose}
+                            className="absolute top-2 right-2 text-gray-400 hover:text-gray-600 z-10"
+                        >
+                            ✕
+                        </button>
+
+                        {/* Modal Heading */}
+                        <div className="p-6">
+                            <h3 className="text-2xl font-bold text-left">{item.title}</h3>
+                        </div>
+
+                        {/* Modal Image */}
+                        <img
+                            src={item.image}
+                            alt={item.title}
+                            className="w-full h-60 object-cover"
+                        />
+
+                        {/* Modal Content */}
+                        <div className="p-6">
+                            <p className="mt-4">{item.modalContent}</p>
+                            {item.link && item.linkName && (
+                                <a
+                                    href={item.link}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="inline-block mt-4 text-indigo-400 font-semibold"
+                                >
+                                    {item.linkName}
+                                </a>
+                            )}
+                        </div>
+                    </div>
+                </div>
             ))}
-        </>
+        </div>
     );
 }
