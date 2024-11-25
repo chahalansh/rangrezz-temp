@@ -77,7 +77,7 @@ const Team = () => {
       id: 4,
       Name: "Aryan Nadaan",
       Position: "Discipline Head",
-      image: "/images/Team/profile.png",
+      image: "/images/Team/aryan.png",
       linkedin: "https://www.linkedin.com/in/aryan-nadaan-b4013a2b2/",
       instagram: "",
     },
@@ -125,7 +125,7 @@ const Team = () => {
       id: 9,
       Name: "Abhishake Rana",
       Position: "Logistics Head",
-      image: "/images/Team/profile.png",
+      image: "/images/Team/abhishake.png",
       linkedin:
         "https://www.linkedin.com/in/abhishek-rana-3467b7308?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
       instagram: "",
@@ -137,7 +137,7 @@ const Team = () => {
       id: 20,
       Name: "Shinepreet",
       Position: "Strategy Manager",
-      image: "/images/Team/profile.png",
+      image: "/images/Team/shinepreet.png",
       linkedin:
         "https://www.linkedin.com/in/shinepreet-kaur-9ab11b224?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
       instagram: "",
@@ -204,7 +204,7 @@ const Team = () => {
       id: 15,
       Name: "Saksham",
       Position: "Media Head",
-      image: "/images/Team/profile.png",
+      image: "/images/Team/saksham.png",
       linkedin: "",
       instagram: "",
     },
@@ -270,7 +270,7 @@ const Team = () => {
       id: 1,
       Name: "Amisha",
       Position: "Hospitality Head",
-      image: "/images/Team/profile.png",
+      image: "/images/Team/amisha.png",
       linkedin:
         "https://www.linkedin.com/in/amisha-rawal-0b2988211?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
       instagram: "",
@@ -279,7 +279,7 @@ const Team = () => {
       id: 1,
       Name: "Ayush Tomar",
       Position: "Hospitality Head",
-      image: "/images/Team/profile.png",
+      image: "/images/Team/ayush.png",
       linkedin:
         "https://www.linkedin.com/in/ayush-tomar-5a613728b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
       instagram: "",
@@ -288,7 +288,7 @@ const Team = () => {
       id: 1,
       Name: "Arsh Beri",
       Position: "Hospitality Head",
-      image: "/images/Team/profile.png",
+      image: "/images/Team/arsh beri.png",
       linkedin:
         "https://www.linkedin.com/in/arsh-beri-1a7938291?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
       instagram: "",
@@ -319,7 +319,7 @@ const Team = () => {
       id: 1,
       Name: "Parth Mehta",
       Position: "Stage Coordinator",
-      image: "/images/Team/profile.png",
+      image: "/images/Team/parth.png",
       linkedin:
         "https://www.linkedin.com/in/parth-mehta-42370a2b2?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
     },
@@ -327,20 +327,20 @@ const Team = () => {
       id: 2,
       Name: "Tushar Garg",
       Position: "Stage Coordinator",
-      image: "/images/Team/profile.png",
+      image: "/images/Team/tushar.png",
     },
     {
       id: 3,
       Name: "Toran",
       Position: "Street Coordinator",
-      image: "/images/Team/profile.png",
+      image: "/images/Team/toran.png",
       linkedin: "http://www.linkedin.com/in/toran-arora-0ba376291",
     },
     {
       id: 2,
       Name: "Vanshika",
       Position: "Street Coordinator",
-      image: "/images/Team/profile.png",
+      image: "/images/Team/vanshika.png",
     },
   ];
 

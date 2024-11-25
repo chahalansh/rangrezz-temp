@@ -32,7 +32,7 @@ const Dropdown = () => {
         <div className="absolute right-0 z-10 mt-2 w-48 rounded-md shadow-lg bg-yellow-400 ring-1 ring-black ring-opacity-5">
           <div className="py-1" role="menu" aria-orientation="vertical" aria-labelledby="Download">
             <a
-              href="https://drive.google.com/file/d/1jqYAb6_xjHim4vNvw9yKGnGNRU03rG_Q/view?usp=drive_link" // Replace with your actual URL
+              href="https://drive.google.com/file/d/1DHIkJ7E6IJ2L1gYYhj0G9YDzVDtQZ-Bh/view?usp=drive_link" // Replace with your actual URL
               onClick={() => handleOptionClick('RuleBook')}
               className="block px-4 py-2 text-sm text-black hover:bg-yellow-100 opacity-100 font-bold"
               target='_blank'              

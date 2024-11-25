@@ -61,7 +61,7 @@ const HamburgerMenu = () => {
             Download Brochure
         </a>
         <a className="bg-yellow-400 py-1 px-3 rounded-xl text-black"
-        href="https://drive.google.com/file/d/1jqYAb6_xjHim4vNvw9yKGnGNRU03rG_Q/view?usp=drive_link"
+        href="https://drive.google.com/file/d/1DHIkJ7E6IJ2L1gYYhj0G9YDzVDtQZ-Bh/view?usp=drive_link"
         target='_blank'
         rel='noopener noreferrer'>
             Download RuleBook
