@@ -32,7 +32,7 @@ const Dropdown = () => {
         <div className="absolute right-0 z-10 mt-2 w-48 rounded-md shadow-lg bg-yellow-400 ring-1 ring-black ring-opacity-5">
           <div className="py-1" role="menu" aria-orientation="vertical" aria-labelledby="Download">
             <a
-              href="https://drive.google.com/file/d/1W7FzqSqu2-3P6XFZugVKQ11lpcpYHny0/view?usp=sharing" // Replace with your actual URL
+              href="https://drive.google.com/file/d/1jqYAb6_xjHim4vNvw9yKGnGNRU03rG_Q/view?usp=drive_link" // Replace with your actual URL
               onClick={() => handleOptionClick('RuleBook')}
               className="block px-4 py-2 text-sm text-black hover:bg-yellow-100 opacity-100 font-bold"
               target='_blank'              
@@ -40,7 +40,7 @@ const Dropdown = () => {
               Brochure
             </a>
             <a
-              href="https://drive.google.com/file/d/18zU7EgUT0szr90Ax0E1ysUNBaj7O17VV/view?usp=sharing" 
+              href="https://drive.google.com/file/d/1aYVaaga20ld_FE4ZT1UxhrKT3JfUSUpm/view?usp=drive_link" 
               onClick={() => handleOptionClick('Brochure')}
               className="block px-4 py-2 text-sm text-black hover:bg-yellow-100 font-bold"
               target='_blank'

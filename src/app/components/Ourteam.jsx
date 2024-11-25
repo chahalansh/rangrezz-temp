@@ -301,7 +301,7 @@ const Team = () => {
       Name: "Khayat Sharma",
       Position: "Inaugral and Valedictory Head",
       image: "/images/Team/Khayat.png",
-      linkedin: "",
+      linkedin: "https://www.linkedin.com/in/shastri-khayat-sharma-5855a8298?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
       instagram: "",
     },
     {
