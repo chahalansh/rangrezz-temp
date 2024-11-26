@@ -56,7 +56,7 @@ const HamburgerMenu = () => {
         
         <a href="/#contact" className="text-white text-xl" onClick={toggleMenu}>Contact</a>
         <a className="bg-yellow-400 py-1 px-3 rounded-xl text-black"
-            href="https://drive.google.com/file/d/1aYVaaga20ld_FE4ZT1UxhrKT3JfUSUpm/view?usp=drive_link"
+            href="https://drive.google.com/file/d/1W7FzqSqu2-3P6XFZugVKQ11lpcpYHny0/view?usp=sharing"
             target='_blank' rel="noopener noreferrer">
             Download Brochure
         </a>
