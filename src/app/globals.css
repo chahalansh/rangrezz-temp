@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+:root{
+  max-width: 100%;
+  background-color: black;
+}
+
+*{
+  scroll-behavior: smooth;
+}
+
+@font-face {
+  font-family: Samarkan;
+  src: url(./fonts/finalsaman.woff);
+}
+@font-face {
+  font-family: Kalam;
+  src: url(./fonts/Kalam-Regular.ttf)
+}
+
+@font-face {
+  font-family: agly;
+  src: url(./fonts/aglycones.regular.ttf);
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url(./fonts/Poppins-Regular.ttf);
+}
+
+@font-face{
+  font-family: Feur;
+  src: url(./fonts/FleurDeLeah-Regular.ttf);
+}
+
+@font-face {
+  font-family: tangerine;
+  src: url(./fonts/Tangerine-Bold.ttf);
+}
+
+@font-face {
+  font-family: Delius;
+  src: url(./fonts/DeliusSwashCaps-Regular.ttf);
+}
+
+@font-face {
+  font-family: Mooli;
+  src: url(./fonts/Mooli-Regular.ttf);
+}
+
+.glassmorphism {
+  background: rgba(0, 0, 0, 0.6); /* Adjust opacity as needed */
+  backdrop-filter: blur(10px); /* Adjust blur strength as needed */
+  border-radius: 10px; /* Optional for rounded corners */
+}
+
+.bg-gradient-radial {
+  background: radial-gradient(circle, var(--tw-gradient-stops));
+}
+
+body{
+  height: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  user-select: none;
+  z-index: -3;
+}
+
+.navlinks{
+  font-family: Mooli;
+}
+.heading {
+  font-family: Tangerine;
+}
+
+.title {
+  font-family: Samarkan;
+}
+
+@media (max-width: 768px) {
+  .aboutus{
+    display: hidden;
+  }
+}
