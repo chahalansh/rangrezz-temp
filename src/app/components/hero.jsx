@@ -4,16 +4,6 @@ import React, { useState, useEffect } from 'react';
 import Timer from './Timer';
 
 export default function Hero() {
-    const images = [
-        "https://utfs.io/f/oYdzg8Aqe3RyGuh0u3YmVb0KH87MUzpjWZuOiYrdxCFl3hn6",
-        "https://utfs.io/f/oYdzg8Aqe3Ry0x4TqdbkV9PuTtMcjqNDlrRsHfgdo7Czx86W",
-        "https://utfs.io/f/oYdzg8Aqe3RybLjn1F4BuF7L4R8fOqskMvVnN51ZyWidTmcj",
-        "https://utfs.io/f/oYdzg8Aqe3RydK9cjXiOto269qe7zflSbF8L3BdcQwaj5HDU",
-        "https://utfs.io/f/oYdzg8Aqe3RyJdJqZltPWYGsihpBoc47HUzSVE0yJf1vRunw",
-        "https://utfs.io/f/oYdzg8Aqe3Ry1rEJy9xV7yX5mfqUH6izEkQoMYSl2Kcha3bx"
-    ];
-    const [currentIndex, setCurrentIndex] = useState(0);
-    const [fade, setFade] = useState(true);
     const [isMobile, setIsMobile] = useState(false);
 
     useEffect(() => {
@@ -21,80 +11,25 @@ export default function Hero() {
             setIsMobile(window.innerWidth <= 640);
         };
 
+        handleResize(); // Check on mount
         window.addEventListener('resize', handleResize);
 
         return () => window.removeEventListener('resize', handleResize);
     }, []);
 
-    useEffect(() => {
-        const interval = setInterval(() => {
-            setFade(false);
-            setTimeout(() => {
-                setCurrentIndex((prevIndex) => (prevIndex + 1) % images.length);
-                setFade(true);
-            }, 500);
-        }, 5000);
-
-        return () => clearInterval(interval);
-    }, [images.length]);
-
-    useEffect(() => {
-        const spotlight = document.querySelector('.spotlight');
-
-        if (!spotlight || window.innerWidth <= 640) return;
-
-        let spotlightSize = 'transparent 160px, rgba(0, 0, 0, 0.85) 200px';
-
-        const updateSpotlight = (e) => {
-            const { pageX, pageY } = e;
-            spotlight.style.backgroundImage = `radial-gradient(circle at ${pageX / window.innerWidth * 100}% ${pageY / window.innerHeight * 100}%, ${spotlightSize})`;
-        };
-
-        const handleMouseDown = () => {
-            spotlightSize = 'transparent 130px, rgba(0, 0, 0, 0.95) 150px';
-        };
-
-        const handleMouseUp = () => {
-            spotlightSize = 'transparent 160px, rgba(0, 0, 0, 0.85) 200px';
-        };
-
-        window.addEventListener('mousemove', updateSpotlight);
-        window.addEventListener('mousedown', handleMouseDown);
-        window.addEventListener('mouseup', handleMouseUp);
-
-        return () => {
-            window.removeEventListener('mousemove', updateSpotlight);
-            window.removeEventListener('mousedown', handleMouseDown);
-            window.removeEventListener('mouseup', handleMouseUp);
-        };
-    }, []);
-
     return (
         <>
-            <div className="bg-black min-h-screen min-w-screen flex justify-center items-center -mt-[4rem] cursor-none hover:cursor-none ">
-                {/* Spotlight Effect - Visible Only on Larger Screens */}
-                {!isMobile && (
-                    <div
-                        style={{
-                            backgroundImage:
-                                'radial-gradient(circle, transparent 160px, rgba(0, 0, 0, 0.85) 200px)',
-                        }}
-                        className="spotlight absolute h-[105vh] w-[100%] z-10 opacity-100"
-                    ></div>
-                )}
-
+            <div className="bg-black min-h-screen min-w-screen flex justify-center items-center -mt-[4rem]">
                 {/* Dark Gradient Overlay - Visible Only on Mobile */}
                 {isMobile && (
-                    <>
-                        <div className="absolute inset-0 bg-black opacity-75 rounded-xl z-[1] mt-3"></div>
-                    </>
+                    <div className="absolute inset-0 bg-black opacity-75 rounded-xl z-[1] mt-3"></div>
                 )}
 
                 <div className="w-[95vw] h-[90vh] absolute rounded-xl">
                     <img
-                        src={images[currentIndex]}
-                        alt="Slideshow"
-                        className={`w-full h-full object-cover rounded-xl transition-opacity duration-500 ${fade ? 'opacity-100' : 'opacity-0'}`}
+                        src="/images/stage_bg.png"
+                        alt="Stage Background"
+                        className="w-full h-full object-cover rounded-xl"
                     />
                 </div>
                 
@@ -108,12 +43,11 @@ export default function Hero() {
                     <span>
                         <Timer />
                     </span>
-                    <a href='https://paym.chitkara.edu.in/rangrezz-2025' target='_blank' >
+                    <a href='https://paym.chitkara.edu.in/rangrezz-2025' target='_blank' rel="noopener noreferrer">
                         <img
                             src="/images/register2.PNG"
-                            className="w-[9rem] sm:w-[11rem] md:w-[12rem] lg:w-[14rem] xl:w-[16rem] z-[20000] transition duration-300 hover:cursor-pointer hover:scale-110 "
+                            className="w-[9rem] sm:w-[11rem] md:w-[12rem] lg:w-[14rem] xl:w-[16rem] z-[20000] transition duration-300 hover:cursor-pointer hover:scale-110"
                             alt="register"
-                            rel="noopener noreferrer"
                         />
                     </a>
                 </span>
