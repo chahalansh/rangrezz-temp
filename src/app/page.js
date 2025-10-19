@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import dynamic from 'next/dynamic';
-import Navbar from './components/Navbar';
+import Navbar from './components/navbar';
 import Hero from './components/hero';
 import Aboutus from './components/aboutus';
 import EventCards2 from './components/MajorEvents';
