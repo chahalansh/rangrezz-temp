@@ -35,8 +35,26 @@ const CurtainAnimation = ({ onStart, onFinished }) => {
     animate ? 'opacity-0' : 'opacity-100'
   }`;
 
+  const textFadeClass = `absolute z-50 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-center text-white transition-opacity duration-[2000ms] ${
+    animate ? 'opacity-0' : 'opacity-100'
+  }`;
+
   return (
     <div className="absolute inset-0 z-50 pointer-events-none">
+      {/* Fade-out Text */}
+      <div className={textFadeClass}>
+        <div className="flex flex-col items-center space-y-4">
+          <img
+            src="/images/logos/chitkara.png"
+            alt="Chitkara University Logo"
+            className="w-20 h-20 sm:w-24 sm:h-24"
+          />
+          <h1 className="text-xl sm:text-3xl font-bold">CHITKARA UNIVERSITY</h1>
+          <p className="text-lg sm:text-2xl tracking-widest font-medium">PRESENTS</p>
+        </div>
+      </div>
+
+
       <div id="leftCurtain" className={leftCurtainClasses}>
         {Array.from({ length: 12 }).map((_, i) => (
           <div

@@ -10,6 +10,10 @@ module.exports = {
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
+        candle: '#feeebe',
+      },
+      fontFamily: {
+        rye: ['Rye', 'cursive'],
       },
       keyframes: {
         swing: {

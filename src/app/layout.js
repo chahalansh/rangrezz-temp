@@ -6,6 +6,7 @@ import HamburgerMenu from "./components/Hamburger";
 import Dropdown from "./components/dropdown";
 // import { useRouter } from "next/router";
 
+
 const geistSans = localFont({
   src: "./fonts/GeistVF.woff",
   variable: "--font-geist-sans",
