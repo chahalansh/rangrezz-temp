@@ -1,0 +1,76 @@
+'use client';
+
+import React, { useEffect, useState } from 'react';
+
+const CurtainAnimation = ({ onStart, onFinished }) => {
+  const [animate, setAnimate] = useState(false);
+
+  useEffect(() => {
+    // Start animation after 1s delay
+    const startTimer = setTimeout(() => {
+      setAnimate(true);
+      if (onStart) onStart();
+    }, 1000);
+
+    // Call onFinished after 6s (curtain slide duration)
+    const finishTimer = setTimeout(() => {
+      if (onFinished) onFinished();
+    }, 7000); // 1s delay + 6s animation
+
+    return () => {
+      clearTimeout(startTimer);
+      clearTimeout(finishTimer);
+    };
+  }, [onStart, onFinished]);
+
+  const leftCurtainClasses = `absolute flex top-[-10%] w-full h-[110%] justify-start transition-transform duration-[6000ms] ${
+    animate ? '-translate-x-[150vw] scale-x-0' : '-translate-x-[5vw]'
+  }`;
+
+  const rightCurtainClasses = `absolute flex top-[-10%] w-full h-[110%] justify-end transition-transform duration-[6000ms] ${
+    animate ? 'translate-x-[150vw] scale-x-0' : 'translate-x-[15vw]'
+  }`;
+
+  const overlayClasses = `absolute top-0 left-0 w-screen h-screen bg-gradient-to-t from-black to-transparent transition-opacity duration-[3000ms] ${
+    animate ? 'opacity-0' : 'opacity-100'
+  }`;
+
+  return (
+    <div className="absolute inset-0 z-50 pointer-events-none">
+      <div id="leftCurtain" className={leftCurtainClasses}>
+        {Array.from({ length: 12 }).map((_, i) => (
+          <div
+            key={`left-${i}`}
+            className={`w-[15vw] h-[120vh] -ml-[10vw] animate-swing origin-top-left`}
+            style={{
+              backgroundImage:
+                'repeating-linear-gradient(to left, #dd3232 4vw, #aa1111 12vw, #ff6666 15vw)',
+              animationDelay: `-${i * 0.1}s`,
+            }}
+          />
+        ))}
+      </div>
+
+      <div id="rightCurtain" className={rightCurtainClasses}>
+        {Array.from({ length: 12 }).map((_, i) => (
+          <div
+            key={`right-${i}`}
+            className={`w-[15vw] h-[120vh] -ml-[10vw] animate-swing origin-top-left`}
+            style={{
+              backgroundImage:
+                i === 11
+                  ? 'repeating-linear-gradient(to left, #dd3232 4vw, #aa1111 8vw, #ff6666 10vw)'
+                  : 'repeating-linear-gradient(to left, #dd3232 4vw, #aa1111 12vw, #ff6666 15vw)',
+              width: i === 11 ? '10vw' : '15vw',
+              animationDelay: `-${i * 0.1}s`,
+            }}
+          />
+        ))}
+      </div>
+
+      <div className={overlayClasses} />
+    </div>
+  );
+};
+
+export default CurtainAnimation;
