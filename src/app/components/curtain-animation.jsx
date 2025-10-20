@@ -115,4 +115,6 @@ const CurtainAnimation = ({ onStart, onFinished }) => {
   );
 };
 
+// to deploy again
+
 export default CurtainAnimation;
