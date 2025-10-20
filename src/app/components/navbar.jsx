@@ -26,52 +26,61 @@ const Navbar = () => {
 
         {/* Center Navigation Links */}
         <div className="hidden lg:flex lg:flex-1 lg:justify-center">
-          <div className="navlinks flex flex-row justify-center gap-[2rem] lg:gap-4 xl:gap-6 2xl:gap-8 text-lg lg:text-[0.9rem] xl:text-[0.95rem] 2xl:text-base" style={{ color: '#feeebe' }}>
+          <div className="navlinks flex flex-row justify-center gap-1 lg:gap-2 xl:gap-3 2xl:gap-4 text-lg lg:text-[0.8rem] xl:text-[0.85rem] 2xl:text-base whitespace-nowrap" style={{ color: '#feeebe' }}>
             <a
               href="/"
-              className="transition ease-in-out duration-300 transform hover:scale-110"
+              className="font-rye transition ease-in-out duration-300 transform hover:scale-110"
               style={{ color: '#feeebe' }}
             >
               Home
             </a>
             <a
               href="/#about"
-              className="transition ease-in-out duration-300 transform hover:scale-110"
+              className="font-rye transition ease-in-out duration-300 transform hover:scale-110"
               style={{ color: '#feeebe' }}
             >
               About
             </a>
             <a
               href="/#major"
-              className="transition ease-in-out duration-300 transform hover:scale-110"
+              className="font-rye transition ease-in-out duration-300 transform hover:scale-110"
               style={{ color: '#feeebe' }}
             >
               Dastaan-E-Rangmanch
             </a>
             <a
               href="/#fun"
-              className="transition ease-in-out duration-300 transform hover:scale-110"
+              className="font-rye transition ease-in-out duration-300 transform hover:scale-110"
               style={{ color: '#feeebe' }}
             >
               Dastaan-E-Raunak
             </a>
+
+            <a
+              href="/#fun"
+              className="font-rye transition ease-in-out duration-300 transform hover:scale-110"
+              style={{ color: '#feeebe' }}
+            >
+              Dastaan-E-Khel
+            </a>
+
             <a
               href="/gallery"
-              className="transition ease-in-out duration-300 transform hover:scale-110"
+              className="font-rye transition ease-in-out duration-300 transform hover:scale-110"
               style={{ color: '#feeebe' }}
             >
               Dastaan-E-Yaadein
             </a>
             <a
               href="/team"
-              className="transition ease-in-out duration-300 transform hover:scale-110"
+              className="font-rye transition ease-in-out duration-300 transform hover:scale-110"
               style={{ color: '#feeebe' }}
             >
               Our Team
             </a>
             <a
               href="/#contact"
-              className="transition ease-in-out duration-300 transform hover:scale-110"
+              className="font-rye transition ease-in-out duration-300 transform hover:scale-110"
               style={{ color: '#feeebe' }}
             >
               Contact Us
@@ -80,7 +89,7 @@ const Navbar = () => {
               href="https://chitkara-navigation.vercel.app/"
               target="_blank"
               rel="noopener noreferrer"
-              className="transition ease-in-out duration-300 transform hover:scale-110"
+              className="font-rye transition ease-in-out duration-300 transform hover:scale-110"
               style={{ color: '#feeebe' }}
             >
               Navigation
