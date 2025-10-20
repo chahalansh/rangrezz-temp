@@ -36,7 +36,7 @@ export default function AboutUs() {
         <img
           src="/images/mask element.png"
           alt="mask element"
-          className="absolute left-0 top-1/3 transform translate-y-0 z-20 animate-float hidden sm:block"
+          className="absolute left-[-70px] top-[33%] transform translate-y-0 z-20 animate-float hidden sm:block"
           style={{
             width: '40vw',
             maxWidth: '750px',

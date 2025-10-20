@@ -15,16 +15,15 @@ export default function Theme() {
         setImgHeight(imgRef.current.clientHeight);
       }
     };
-    
+
     window.addEventListener('resize', handleResize);
     handleResize();
-
     return () => window.removeEventListener('resize', handleResize);
   }, []);
 
   return (
     <div className="relative w-full bg-black overflow-hidden">
-      {/* background image */}
+      {/* Background image */}
       <div className="flex justify-center items-start w-full z-0">
         <img
           ref={imgRef}
@@ -34,71 +33,67 @@ export default function Theme() {
         />
       </div>
 
-      {/* Dark Overlay on Mobile */}
-      {isMobile && (
-        <div className="absolute inset-0 bg-black opacity-75 z-10"></div>
-      )}
 
-      {/* Theme content image with text overlay - LEFT SIDE */}
+      {/* Content wrapper: responsive positioning */}
       <div
-        className="absolute left-0 top-1/3 transform translate-y-0 z-20"
-        style={{
-          width: '870px',
-          height: '620px',
-        }}
+        className={`${
+          isMobile ? 'relative mt-[-260px]' : 'absolute top-1/3 left-0 transform translate-y-0'
+        } z-20 w-full flex justify-center sm:justify-start`}
       >
-        {/* Content image */}
-        <img
-          src="/images/about us.png"
-          alt="theme content element"
-          className="w-full h-full object-contain"
-        />
+        <div className="relative w-[95vw] sm:w-[80vw] max-w-[870px]">
+          {/* Theme content image */}
+          <img
+            src="/images/about us.png"
+            alt="theme content element"
+            className="w-full h-auto object-contain"
+          />
 
-        {/* Overlay text */}
-        <div className="absolute top-[15%] w-full flex justify-center z-30">
-          <div className="w-[80%] max-w-[700px] text-[#600001]">
-            {/* Centered Heading */}
-            <h2 className="font-rye text-[69.1px] text-center leading-tight">
-              THEME
-            </h2>
+          {/* Overlay text */}
+          <div className="absolute top-[20%] w-full flex justify-center px-4 sm:px-6 md:px-8 z-30">
+            <div className="w-full max-w-[90%] sm:max-w-[700px] text-[#600001]">
+              <h2 className="font-rye text-center leading-tight text-[32px] sm:text-[48px] md:text-[60px] lg:text-[69.1px]">
+                THEME
+              </h2>
 
-            {/* Left-Aligned Paragraph */}
-            <div className="mt-4 pl-4 pr-2">
-              <p className="text-lg leading-relaxed font-sans text-left text-[#600001]">
-                Chitkara University takes pride in its rich legacy and vibrant culture, inviting you to dive into the enchanting experience of Rangrezz 2025. As India's largest theatre festival, Rangrezz serves as a platform where memories transform into powerful performances. Here, emotions take center stage, and stories come to life, creating a unique tapestry of expression. Rangrezz 2025 embraces the theme <strong>Dastaan – Journey in Rhythm, Stories in Motion</strong> and encourages participants to remember, reflect, and voice their innermost thoughts.
-              </p>
+              <div className="mt-4 pl-2 sm:pl-4 pr-1">
+                <p className="text-left font-sans text-[0.53rem] sm:text-[14px] md:text-lg leading-relaxed text-[#600001]">
+                  Chitkara University takes pride in its rich legacy and vibrant culture, inviting you to dive into the enchanting experience of Rangrezz 2025. As India's largest theatre festival, Rangrezz serves as a platform where memories transform into powerful performances. Here, emotions take center stage, and stories come to life, creating a unique tapestry of expression. Rangrezz 2025 embraces the theme <strong>Dastaan – Journey in Rhythm, Stories in Motion</strong> and encourages participants to remember, reflect, and voice their innermost thoughts.
+                </p>
+              </div>
             </div>
           </div>
         </div>
       </div>
 
-      {/* Music notes GIF - RIGHT SIDE (positioned above) */}
-      <img
-        src="/images/music.gif"
-        alt="musical notes"
-        className="absolute z-20"
-        style={{
-          right: '150px',
-          top: 'calc(33.333% + 50px)',
-          width: '300px',
-          height: 'auto',
-        }}
-      />
+      {/* Music notes GIF - hidden on mobile */}
+      {!isMobile && (
+        <img
+          src="/images/music.gif"
+          alt="musical notes"
+          className="absolute z-20 hidden sm:block"
+          style={{
+            right: '150px',
+            top: 'calc(33.333% + 50px)',
+            width: '300px',
+            height: 'auto',
+          }}
+        />
+      )}
 
-      {/* Peacock image - RIGHT SIDE (positioned below) */}
-      <img
-        src="/images/peacock.png"
-        alt="peacock decoration"
-        className="absolute z-20"
-        style={{
-            
-          right: '-70px',
-        //   left: '120px',
-          top: 'calc(33.333% + 100px)',
-          width: '700px',
-          height: 'auto',
-        }}
-      />
+      {/* Peacock image - hidden on mobile */}
+      {!isMobile && (
+        <img
+          src="/images/peacock.png"
+          alt="peacock decoration"
+          className="absolute z-20 hidden sm:block"
+          style={{
+            right: '-240px',
+            top: 'calc(33.333% + 60px)',
+            width: '700px',
+            height: 'auto',
+          }}
+        />
+      )}
     </div>
   );
 }
