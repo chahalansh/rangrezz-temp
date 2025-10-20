@@ -5,6 +5,7 @@ import dynamic from 'next/dynamic';
 import Navbar from './components/navbar';
 import Hero from './components/hero';
 import Aboutus from './components/aboutus';
+import Theme from './components/theme';
 import EventCards2 from './components/MajorEvents';
 import Map from './components/Map';
 import Footer from './components/Footer';
@@ -36,6 +37,7 @@ export default function Home() {
           <main className="min-h-screen bg-black relative overflow-hidden">
             <Hero />
             <Aboutus />
+            <Theme />
             <EventCards2 />
             {/* <EventCards /> */}
             <Map />
