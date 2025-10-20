@@ -20,7 +20,15 @@ module.exports = {
           '0%, 100%': { transform: 'rotate(3deg)' },
           '50%': { transform: 'rotate(-3deg)' },
         },
+        float: {
+          '0%, 100%': { transform: 'translateY(10)' },
+          '50%': { transform: 'translateY(-20px)' },
+
+        },
       },
+      animation:{
+        float: 'float 2s ease-in-out infinite',
+      }
     },
   },
   plugins: [],

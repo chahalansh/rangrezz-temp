@@ -1,93 +1,82 @@
 'use client'
 
-import React,{useRef,useEffect,useState} from "react"
+import React, { useRef, useEffect, useState } from "react"
 
-export default function AboutUs(){
+export default function AboutUs() {
   const [isMobile, setIsMobile] = useState(false);
   const [imgHeight, setImgHeight] = useState(null);
   const imgRef = useRef(null);
 
   useEffect(() => {
     const handleResize = () => {
-        setIsMobile(window.innerWidth <= 640);
-
-        if (imgRef.current) {
-            setImgHeight(imgRef.current.clientHeight);
-        }
+      setIsMobile(window.innerWidth <= 640);
+      if (imgRef.current) {
+        setImgHeight(imgRef.current.clientHeight);
+      }
     };
-    
     window.addEventListener('resize', handleResize);
     handleResize();
-
     return () => window.removeEventListener('resize', handleResize);
   }, []);
 
-
   return (
-  <div className="relative w-full bg-black overflow-hidden">
-    {/* background image */}
-    <div className="flex justify-center items-start w-full z-0">
-      <img
-        ref={imgRef}
-        src="/images/aboutusbg.png"
-        alt="about background"
-        className="w-full h-auto object-contain"
-      />
-    </div>
-
-    {/* Dark Overlay on Mobile */}
-    {isMobile && (
-    <div className="absolute inset-0 bg-black opacity-75 z-10"></div>
-    )}
-
-
-    {/* mask elemet image */}
-    <img
-    src="/images/mask element.png"
-    alt = "mask element"
-    className="absolute left-0 top-1/3 transform translate-y-0 z-20 "
-    style={{
-      width:'750px',
-      height:'620px'
-    }}
-    />
-
-      {/* About us content image with text overlay */}
-      <div
-        className="absolute right-0 top-1/3 transform translate-y-0 z-20"
-        style={{
-          width: '870px',
-          height: '620px',
-        }}
-      >
-        {/* Content image */}
+    <div className="relative w-full bg-black overflow-hidden">
+      {/* Background image */}
+      <div className="flex justify-center items-start w-full z-0">
         <img
-          src="/images/about us.png"
-          alt="about us content element"
-          className="w-full h-full object-contain"
+          ref={imgRef}
+          src="/images/aboutusbg.png"
+          alt="about background"
+          className="w-full h-auto object-contain"
         />
+      </div>
 
-        {/* Overlay text */}
-      {/* Overlay text */}
-      <div className="absolute top-[15%] w-full flex justify-center z-30">
-        <div className="w-[80%] max-w-[700px] text-[#600001]">
-          {/* Centered Heading */}
-          <h2 className="font-rye text-[69.1px] text-center leading-tight">
-            ABOUT US
-          </h2>
+      {/* Mask element (only on desktop) */}
+      {!isMobile && (
+        <img
+          src="/images/mask element.png"
+          alt="mask element"
+          className="absolute left-0 top-1/3 transform translate-y-0 z-20 animate-float hidden sm:block"
+          style={{
+            width: '40vw',
+            maxWidth: '750px',
+            height: 'auto',
+          }}
+        />
+      )}
 
-          {/* Left-Aligned Paragraph shifted slightly left */}
-          <div className="mt-4 pl-4 pr-2">
-            <p className="text-lg leading-relaxed font-sans text-left text-[#600001]">
-              Chitkara University takes pride in its rich legacy and vibrant culture, inviting you to dive into the enchanting experience of Rangrezz 2025. As India’s largest theatre festival, Rangrezz serves as a platform where memories transform into powerful performances. Here, emotions take center stage, and stories come to life, creating a unique tapestry of expression. Rangrezz 2025 embraces the theme <strong>Dastaan — Journey in Rhythm, Stories in Motion</strong> and encourages participants to remember, reflect, and voice their innermost thoughts.
-            </p>
+      {/* Content wrapper: use absolute on desktop, static block on mobile */}
+      <div
+        className={`${
+          isMobile ? 'relative mt-[-260px]' : 'absolute top-1/3 right-0 transform translate-y-0'
+        } z-20 w-full flex justify-center sm:justify-end`}
+      >
+        <div
+          className="relative w-[95vw] sm:w-[80vw] max-w-[870px]"
+        >
+          {/* Content image */}
+          <img
+            src="/images/about us.png"
+            alt="about us content element"
+            className="w-full h-auto object-contain"
+          />
+
+          {/* Overlay text */}
+          <div className="absolute top-[20%] w-full flex justify-center px-4 sm:px-6 md:px-8 z-30">
+            <div className="w-full max-w-[90%] sm:max-w-[700px] text-[#600001]">
+              <h2 className="font-rye text-center leading-tight text-[32px] sm:text-[48px] md:text-[60px] lg:text-[69.1px]">
+                ABOUT US
+              </h2>
+
+              <div className="mt-4 pl-2 sm:pl-4 pr-1">
+                <p className="text-left font-sans text-[0.53rem] sm:text-[14px] md:text-lg leading-relaxed text-[#600001]">
+                  Chitkara University takes pride in its rich legacy and vibrant culture, inviting you to dive into the enchanting experience of Rangrezz 2025. As India’s largest theatre festival, Rangrezz serves as a platform where memories transform into powerful performances. Here, emotions take center stage, and stories come to life, creating a unique tapestry of expression. Rangrezz 2025 embraces the theme <strong>Dastaan — Journey in Rhythm, Stories in Motion</strong> and encourages participants to remember, reflect, and voice their innermost thoughts.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </div>
-      </div>
-
-
-      </div>
-
+    </div>
   );
 }
