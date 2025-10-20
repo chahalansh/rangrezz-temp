@@ -1,112 +1,93 @@
-'use client';
+'use client'
 
-// export default function Aboutus() {
-//     return(
-//                <>
-//             <div className="min-h-screen bg-black flex flex-col lg:flex-row justify-evenly gap-11 items-center" id="about">
-//                 <span className="flex flex-col w-full lg:w-[40%] gap-4 lg:px-0">
-//                     <h1 className="heading text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-9xl font-serif text-red-600">
-//                         About Us
-//                     </h1>
-//                     <p className="text-white text-justify text-base sm:text-lg md:text-xl lg:text-2xl xl:text-3xl">
-//                         Lights, Drama, Rangrezz!
-//                         When the karvaan of memories unfurls, when every tale waits to be told… it is then you find yourself immersed in the theatre of moments, to celebrate, to remember, and to express.
+import React,{useRef,useEffect,useState} from "react"
 
-//                         Welcome to Rangrezz 2024, the stage where voices echo, stories breathe, and memories are woven into acts of art. Join us as we step into Dastaan: The Language of Memories, The Stage of Expressions, where every expression, every performance, and every soul finds its voice. Prepare for an experience that celebrates the depth of the theatre, the joy of artistry, and the power of stories told and retold.
-//                     </p>
-//                 </span>
-//                 <div className="w-full lg:w-[40%] h-[80vh] sm:hidden md:block lg:block xl:block rounded-xl">
-//                     <img src="/images/logos/mask.png" className="h-[30rem]"/>
-//                 </div>
-//             </div>
-//         </>
-//     );
-    
-// }
-
-import React, { useState, useEffect } from 'react';
-
-function AboutUs() {
-  const [handPosition, setHandPosition] = useState(0);
-  const [micPosition, setMicPosition] = useState(0);
-  const [rotation, setRotation] = useState(0);
-  const [zoom, setZoom] = useState(1);
+export default function AboutUs(){
+  const [isMobile, setIsMobile] = useState(false);
+  const [imgHeight, setImgHeight] = useState(null);
+  const imgRef = useRef(null);
 
   useEffect(() => {
-    const handleScroll = () => {
-      const scrollPosition = window.scrollY;
-      const threshold = 2 * window.innerHeight;
-
-      // Update rotation and zoom based on scroll position
-      if (scrollPosition > threshold) {
-        setRotation(scrollPosition * 0.025);
-        setZoom(1 + scrollPosition * 0.00015);
-      } else {
-        setHandPosition(scrollPosition * 0.35);
-        setMicPosition(scrollPosition * 0.35);
-      }
-    };
-
-    // Add scroll event listener only on larger screens
     const handleResize = () => {
-      if (window.innerWidth > 768) {
-        window.addEventListener('scroll', handleScroll);
-      } else {
-        setHandPosition(0);
-        setMicPosition(0);
-        setRotation(0);
-        setZoom(1);
-      }
-    };
+        setIsMobile(window.innerWidth <= 640);
 
-    // Initial event listener setup
-    handleResize();
+        if (imgRef.current) {
+            setImgHeight(imgRef.current.clientHeight);
+        }
+    };
+    
     window.addEventListener('resize', handleResize);
+    handleResize();
 
-    return () => {
-      window.removeEventListener('resize', handleResize);
-      if (window.innerWidth > 768) {
-        window.removeEventListener('scroll', handleScroll);
-      }
-    };
+    return () => window.removeEventListener('resize', handleResize);
   }, []);
 
+
   return (
-    <>
-      {/* Animation section for larger screens */}
-      <div className='relative'>
-      <div id='about' className="about hidden lg:block xl:block">
-        <div className="aboutus h-[250vh] relative">  
-          <div className="sticky top-0 bg-black text-white h-screen">
-            <div className="flex overflow-hidden items-center justify-center mb-46">
-              <img
-                src="https://nzz47gud54.ufs.sh/f/oYdzg8Aqe3RyK8PwIc0KmX2Z7BcVRf18k3ltoLbndJpEChHg"
-                alt="Hand Animation"
-                style={{
-                  transform: `translateX(${handPosition * 0.8}px) translateY(${micPosition * 0.2}px) rotate(${rotation * 0.3 - 10}deg) scale(${zoom - 0.2})`,
-                }}
-                className="hand z-10 -mt-40 -mr-56"
-              />
-              <img
-                src="https://utfs.io/f/oYdzg8Aqe3RyJLTULYtPWYGsihpBoc47HUzSVE0yJf1vRunw"
-                alt="Microphone Animation"
-                style={{
-                  transform: `translateX(${-micPosition * 0.2}px) translateY(${micPosition * 0.2}px)`,
-                }}
-                className="mic -z-50 h-[75rem] -mt-32 mr-60 "
-              />
-            </div>
+  <div className="relative w-full bg-black overflow-hidden">
+    {/* background image */}
+    <div className="flex justify-center items-start w-full z-0">
+      <img
+        ref={imgRef}
+        src="/images/aboutusbg.png"
+        alt="about background"
+        className="w-full h-auto object-contain"
+      />
+    </div>
+
+    {/* Dark Overlay on Mobile */}
+    {isMobile && (
+    <div className="absolute inset-0 bg-black opacity-75 z-10"></div>
+    )}
+
+
+    {/* mask elemet image */}
+    <img
+    src="/images/mask element.png"
+    alt = "mask element"
+    className="absolute left-0 top-1/3 transform translate-y-0 z-20 "
+    style={{
+      width:'750px',
+      height:'620px'
+    }}
+    />
+
+      {/* About us content image with text overlay */}
+      <div
+        className="absolute right-0 top-1/3 transform translate-y-0 z-20"
+        style={{
+          width: '870px',
+          height: '620px',
+        }}
+      >
+        {/* Content image */}
+        <img
+          src="/images/about us.png"
+          alt="about us content element"
+          className="w-full h-full object-contain"
+        />
+
+        {/* Overlay text */}
+      {/* Overlay text */}
+      <div className="absolute top-[15%] w-full flex justify-center z-30">
+        <div className="w-[80%] max-w-[700px] text-[#600001]">
+          {/* Centered Heading */}
+          <h2 className="font-rye text-[69.1px] text-center leading-tight">
+            ABOUT US
+          </h2>
+
+          {/* Left-Aligned Paragraph shifted slightly left */}
+          <div className="mt-4 pl-4 pr-2">
+            <p className="text-lg leading-relaxed font-sans text-left text-[#600001]">
+              Chitkara University takes pride in its rich legacy and vibrant culture, inviting you to dive into the enchanting experience of Rangrezz 2025. As India’s largest theatre festival, Rangrezz serves as a platform where memories transform into powerful performances. Here, emotions take center stage, and stories come to life, creating a unique tapestry of expression. Rangrezz 2025 embraces the theme <strong>Dastaan — Journey in Rhythm, Stories in Motion</strong> and encourages participants to remember, reflect, and voice their innermost thoughts.
+            </p>
           </div>
         </div>
       </div>
+      </div>
 
-      {/* Scroll indicator for smaller screens */}
-      <div className="md:hidden lg:hidden xl:hidden sm:block flex justify-center items-center bg-black py-10 overflow-hidden w-screen">
-        <img src="/images/scroll1.png" alt="Scroll Indicator" />
+
       </div>
-      </div>
-    </>
+
   );
 }
-
-export default AboutUs;
