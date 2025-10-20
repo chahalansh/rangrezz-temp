@@ -21,9 +21,6 @@ module.exports = {
           '50%': { transform: 'rotate(-3deg)' },
         },
       },
-      animation: {
-        swing: 'swing 2s ease-in-out infinite',
-      },
     },
   },
   plugins: [],

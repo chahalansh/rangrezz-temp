@@ -1,7 +1,13 @@
 import localFont from "next/font/local";
 import "./globals.css";
 
+import { Rye } from "next/font/google";
 
+const rye = Rye({
+  weight: "400",
+  subsets: ["latin"],
+  variable: "--font-rye",
+});
 
 const geistSans = localFont({
   src: "./fonts/GeistVF.woff",

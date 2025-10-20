@@ -86,3 +86,59 @@ body{
     display: hidden;
   }
 }
+
+
+
+.bg-spotlight {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(255, 255, 200, 0.6) 0%,
+    rgba(255, 255, 150, 0.3) 40%,
+    rgba(0, 0, 0, 0) 80%
+  );
+  mix-blend-mode: screen;
+  filter: blur(10px);
+  opacity: 0.9;
+  position: absolute; /* ensure postedness */
+}
+
+/* Move Up/Down for top spotlight */
+@keyframes spotlight-move-top {
+  0%, 100% {
+    transform: translate(-50%, 0) scale(1);
+  }
+  50% {
+    transform: translate(-50%, 10px) scale(1.05);
+  }
+}
+.animate-spotlight-move-top {
+  animation: spotlight-move-top 4s ease-in-out infinite;
+}
+
+/* Move Left/Right for side spotlights */
+@keyframes spotlight-move-side {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(10px, 0) scale(1.05);
+  }
+}
+.animate-spotlight-move-side {
+  animation: spotlight-move-side 4s ease-in-out infinite;
+}
+
+/* Fade Out on animate state */
+@keyframes spotlight-fade-out {
+  from {
+    opacity: 0.7;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(1.2);
+  }
+}
+.animate-spotlight-fade-out {
+  animation: spotlight-fade-out 5s forwards;
+}

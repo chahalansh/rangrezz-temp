@@ -47,13 +47,12 @@ const CurtainAnimation = ({ onStart, onFinished }) => {
           <img
             src="/images/logos/chitkara.png"
             alt="Chitkara University Logo"
-            className="w-20 h-20 sm:w-24 sm:h-24"
+            className="w-20 h-20 sm:w-60 sm:h-60"
           />
-          <h1 className="text-xl sm:text-3xl font-bold">CHITKARA UNIVERSITY</h1>
-          <p className="text-lg sm:text-2xl tracking-widest font-medium">PRESENTS</p>
+          <h1 className="text-xl sm:text-[80px] sm:leading-[1.1] font-bold">CHITKARA UNIVERSITY</h1>
+          <p className="mt-4 text-candle sm:text-[90.8px] tracking-widest font-rye">PRESENTS</p>
         </div>
       </div>
-
 
       <div id="leftCurtain" className={leftCurtainClasses}>
         {Array.from({ length: 12 }).map((_, i) => (
@@ -86,7 +85,32 @@ const CurtainAnimation = ({ onStart, onFinished }) => {
         ))}
       </div>
 
+      {/* Overlay */}
       <div className={overlayClasses} />
+
+      {/* Spotlights */}
+      <div className="absolute inset-0 z-40 pointer-events-none">
+        {/* Left Bottom Spotlight */}
+        <div
+          className={`absolute w-[60vw] h-[60vh] bottom-0 left-0 bg-spotlight ${
+            animate ? 'animate-spotlight-fade-out' : 'animate-spotlight-move-side'
+          }`}
+        />
+
+        {/* Right Bottom Spotlight */}
+        <div
+          className={`absolute w-[60vw] h-[60vh] bottom-0 right-0 bg-spotlight ${
+            animate ? 'animate-spotlight-fade-out' : 'animate-spotlight-move-side'
+          }`}
+        />
+
+        {/* Top Center Spotlight */}
+        <div
+          className={`absolute w-[50vw] h-[50vh] top-0 left-[50%] bg-spotlight ${
+            animate ? 'animate-spotlight-fade-out' : 'animate-spotlight-move-top'
+          }`}
+        />
+      </div>
     </div>
   );
 };
