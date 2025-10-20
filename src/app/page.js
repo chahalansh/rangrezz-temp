@@ -6,6 +6,8 @@ import Navbar from './components/navbar';
 import Hero from './components/hero';
 import Aboutus from './components/aboutus';
 import Theme from './components/theme';
+import Rangmanch from './components/rangmanch';
+import Raunak from './components/raunak';
 import EventCards2 from './components/MajorEvents';
 import Map from './components/Map';
 import Footer from './components/Footer';
@@ -38,7 +40,9 @@ export default function Home() {
             <Hero />
             <Aboutus />
             <Theme />
-            <EventCards2 />
+            <Rangmanch />
+            <Raunak />
+            {/* <EventCards2 /> */}
             {/* <EventCards /> */}
             <Map />
             <Footer />
