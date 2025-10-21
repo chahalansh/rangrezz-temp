@@ -55,7 +55,7 @@ export default function ContactUs() {
         <div className="relative w-full max-w-4xl mb-16">
           {/* Scroll background */}
           <img
-            src="/images/scroll.png"
+            src="/images/scroll_old.png"
             alt="scroll background"
             className="w-full h-auto object-contain"
           />
