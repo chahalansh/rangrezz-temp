@@ -46,8 +46,8 @@ export default function Home() {
             <Raunak />
             <Khel />
             <Yaadein />
-            <Map />
             <ContactUs />
+            <Map />
             <Footer />
             <ScrollToTop />
             <Socials />
