@@ -72,7 +72,7 @@ export default function Theme() {
           alt="musical notes"
           className="absolute z-20 hidden sm:block"
           style={{
-            right: '250px',
+            right: '270px',
             top: 'calc(33.333% + 50px)',
             width: '300px',
             height: 'auto',
@@ -81,19 +81,20 @@ export default function Theme() {
       )}
 
       {/* Peacock image - hidden on mobile */}
-      {!isMobile && (
-        <img
-                src="/images/peacock.png"
-                alt="peacock decoration"
-                className="absolute z-20 hidden sm:block"
-                style={{
-                  right: 'calc(-10vw + 20px)',
-                  top: 'calc(33.333% + 10px)',
-                  width: '900px',
-                  height: 'auto',
-                }}
-        />
-      )}
+        {!isMobile && (
+          <img
+            src="/images/peacock.png"
+            alt="peacock decoration"
+            className="absolute z-20 hidden sm:block"
+            style={{
+              right: 'calc(-20vw + 30px)', // shifted slightly for balance
+              top: 'calc(20% + 5px)',
+              width: '1150px', // increased from 900px → 1100px
+              height: 'auto',
+            }}
+          />
+        )}
+
     </div>
   );
 }
