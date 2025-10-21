@@ -162,7 +162,7 @@ export default function ContactUs() {
         {/* Scroll with Contact Info */}
         <div className="relative w-full h-full mb-4 mt-20 sm:mt-24 md:mt-48">
           <img
-            src="/images/scroll.png"
+            src="/images/scrollfinal.png"
             alt="scroll background"
             className="w-full h-full object-contain"
           />
