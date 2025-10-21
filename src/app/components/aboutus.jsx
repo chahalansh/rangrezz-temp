@@ -36,10 +36,10 @@ export default function AboutUs() {
         <img
           src="/images/mask element.png"
           alt="mask element"
-          className="absolute left-[-60px] top-[33%] transform translate-y-0 z-20 animate-float hidden sm:block"
+          className="absolute left-[-220px] top-[25%] transform translate-y-0 z-20 animate-float hidden sm:block"
           style={{
-            width: '50vw',
-            maxWidth: '750px',
+            width: '72vw',
+            maxWidth: '1100px',
             height: 'auto',
           }}
         />
@@ -69,9 +69,9 @@ export default function AboutUs() {
               </h2>
 
               <div className="mt-4 pl-2 sm:pl-4 pr-1">
-                <p className="text-left font-sans text-[0.53rem] sm:text-[14px] md:text-lg leading-relaxed text-[#600001]"><b>
-                  Chitkara University takes pride in its rich legacy and vibrant culture, inviting you to dive into the enchanting experience of Rangrezz 2025. As India’s largest theatre festival, Rangrezz serves as a platform where memories transform into powerful performances. Here, emotions take center stage, and stories come to life, creating a unique tapestry of expression. Rangrezz 2025 embraces the theme <strong>Dastaan — Journey in Rhythm, Stories in Motion</strong> and encourages participants to remember, reflect, and voice their innermost thoughts.</b>
-                </p>
+                <p className="text-left font-rye text-[0.53rem] sm:text-[14px] md:text-lg leading-relaxed text-[#600001] font-extrabold">
+                        Chitkara University takes pride in its rich legacy and vibrant culture, inviting you to dive into the enchanting experience of Rangrezz 2025. As India’s largest theatre festival, Rangrezz serves as a platform where memories transform into powerful performances. Here, emotions take center stage, and stories come to life, creating a unique tapestry of expression. Rangrezz 2025 embraces the theme <strong>Dastaan — Journey in Rhythm, Stories in Motion</strong> and encourages participants to remember, reflect, and voice their innermost thoughts.
+                      </p>
               </div>
             </div>
           </div>
