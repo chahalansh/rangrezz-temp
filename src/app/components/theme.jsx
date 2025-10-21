@@ -65,36 +65,36 @@ export default function Theme() {
         </div>
       </div>
 
-      {/* Music notes GIF - hidden on mobile */}
+        {/* Peacock image - hidden on mobile */}
       {!isMobile && (
         <img
-          src="/images/music.gif"
-          alt="musical notes"
+          src="/images/peacock.png"
+          alt="peacock decoration"
           className="absolute z-20 hidden sm:block"
           style={{
-            right: '270px',
-            top: 'calc(33.333% + 50px)',
-            width: '300px',
+            right: 'calc(-20vw + 30px)',
+            top: 'calc(20% + 5px)',
+            width: '1150px',
             height: 'auto',
           }}
         />
       )}
 
-      {/* Peacock image - hidden on mobile */}
-        {!isMobile && (
-          <img
-            src="/images/peacock.png"
-            alt="peacock decoration"
-            className="absolute z-20 hidden sm:block"
-            style={{
-              right: 'calc(-20vw + 30px)', // shifted slightly for balance
-              top: 'calc(20% + 5px)',
-              width: '1150px', // increased from 900px → 1100px
-              height: 'auto',
-            }}
-          />
-        )}
-
+      {/* Music notes GIF - above peacock */}
+      {!isMobile && (
+        <img
+          src="/images/music.gif"
+          alt="musical notes"
+          className="absolute z-30 hidden sm:block"
+          style={{
+            right: 'calc(-5vw + 270px)', // aligned closer to peacock head
+            top: 'calc(25% + 40px)', // slightly above peacock
+            width: '350px',
+            height: 'auto',
+            pointerEvents: 'none', // keeps it non-interactive
+          }}
+        />
+      )}
     </div>
   );
 }
