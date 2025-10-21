@@ -13,6 +13,8 @@ import Map from './components/Map';
 import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
 import Socials from './components/Socials';
+import Khel from './components/khel';
+import Yaadein from './components/yaadein';
 
 const CurtainAnimation = dynamic(() => import('@/app/components/curtain-animation'), { ssr: false });
 
@@ -42,8 +44,8 @@ export default function Home() {
             <Theme />
             <Rangmanch />
             <Raunak />
-            {/* <EventCards2 /> */}
-            {/* <EventCards /> */}
+            <Khel />
+            <Yaadein />
             <Map />
             <Footer />
             <ScrollToTop />
