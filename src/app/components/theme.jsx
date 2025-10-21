@@ -56,8 +56,8 @@ export default function Theme() {
               </h2>
 
               <div className="mt-4 pl-2 sm:pl-4 pr-1">
-                <p className="text-left font-sans text-[0.53rem] sm:text-[14px] md:text-lg leading-relaxed text-[#600001]">
-                  Chitkara University takes pride in its rich legacy and vibrant culture, inviting you to dive into the enchanting experience of Rangrezz 2025. As India&apos;s largest theatre festival, Rangrezz serves as a platform where memories transform into powerful performances. Here, emotions take center stage, and stories come to life, creating a unique tapestry of expression. Rangrezz 2025 embraces the theme <strong>Dastaan - Journey in Rhythm, Stories in Motion</strong> and encourages participants to remember, reflect, and voice their innermost thoughts.
+                 <p className="text-left font-rye text-[0.53rem] sm:text-[14px] md:text-lg leading-relaxed text-[#600001] font-extrabold"><b>
+                  Chitkara University takes pride in its rich legacy and vibrant culture, inviting you to dive into the enchanting experience of Rangrezz 2025. As India&apos;s largest theatre festival, Rangrezz serves as a platform where memories transform into powerful performances. Here, emotions take center stage, and stories come to life, creating a unique tapestry of expression. Rangrezz 2025 embraces the theme <strong>Dastaan - Journey in Rhythm, Stories in Motion</strong> and encourages participants to remember, reflect, and voice their innermost thoughts.</b>
                 </p>
               </div>
             </div>
@@ -65,32 +65,33 @@ export default function Theme() {
         </div>
       </div>
 
-      {/* Music notes GIF - hidden on mobile */}
-      {!isMobile && (
-        <img
-          src="/images/music.gif"
-          alt="musical notes"
-          className="absolute z-20 hidden sm:block"
-          style={{
-            right: '150px',
-            top: 'calc(33.333% + 50px)',
-            width: '300px',
-            height: 'auto',
-          }}
-        />
-      )}
-
-      {/* Peacock image - hidden on mobile */}
+        {/* Peacock image - hidden on mobile */}
       {!isMobile && (
         <img
           src="/images/peacock.png"
           alt="peacock decoration"
           className="absolute z-20 hidden sm:block"
           style={{
-            right: '-240px',
-            top: 'calc(33.333% + 60px)',
-            width: '700px',
+            right: 'calc(-20vw + 30px)',
+            top: 'calc(20% + 5px)',
+            width: '1150px',
             height: 'auto',
+          }}
+        />
+      )}
+
+      {/* Music notes GIF - above peacock */}
+      {!isMobile && (
+        <img
+          src="/images/music.gif"
+          alt="musical notes"
+          className="absolute z-30 hidden sm:block"
+          style={{
+            right: 'calc(-5vw + 270px)', // aligned closer to peacock head
+            top: 'calc(25% + 40px)', // slightly above peacock
+            width: '350px',
+            height: 'auto',
+            pointerEvents: 'none', // keeps it non-interactive
           }}
         />
       )}

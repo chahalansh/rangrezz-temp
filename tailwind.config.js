@@ -16,6 +16,7 @@ module.exports = {
       },
       fontFamily: {
         rye: ['Rye', 'cursive'],
+        merriweather: ['Merriweather', 'serif'],
       },
       keyframes: {
         swing: {
