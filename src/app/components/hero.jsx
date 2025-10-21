@@ -121,13 +121,13 @@ import Timer from './Timer';
 
 export default function Hero() {
   return (
-    <div className="relative w-full h-screen bg-black overflow-hidden">
+    <div className="relative w-full bg-black overflow-hidden">
       {/* Background Image */}
       <div className="flex justify-center items-start w-full h-full z-0">
         <img
           src="/images/Rangrezz.png"
           alt="Stage Background"
-          className="w-full h-full object-cover sm:object-contain"
+          className="w-full h-auto object-contain sm:object-contain"
         />
       </div>
 
