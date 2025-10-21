@@ -117,7 +117,7 @@ export default function Hero() {
       <div className="flex justify-center items-start w-full z-0">
         <img
           ref={imgRef}
-          src="/images/stage_bg.png"
+          src="/images/Rangrezz.png"
           alt="Stage Background"
           className="w-full h-auto object-contain"
         />
