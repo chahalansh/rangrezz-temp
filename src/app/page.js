@@ -8,8 +8,9 @@ import Aboutus from './components/aboutus';
 import Theme from './components/theme';
 import Rangmanch from './components/rangmanch';
 import Raunak from './components/raunak';
-import EventCards2 from './components/MajorEvents';
+// import EventCards2 from './components/MajorEvents';
 import Map from './components/Map';
+import ContactUs from './components/contactus';
 import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
 import Socials from './components/Socials';
@@ -47,6 +48,7 @@ export default function Home() {
             <Khel />
             <Yaadein />
             <Map />
+            <ContactUs />
             <Footer />
             <ScrollToTop />
             <Socials />
