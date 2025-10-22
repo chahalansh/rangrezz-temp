@@ -8,7 +8,7 @@ const Navbar = () => {
       <div className="container mx-auto flex flex-wrap lg:flex-nowrap items-center justify-between lg:gap-3 xl:gap-4 2xl:gap-6">
         {/* Left Logo Section */}
         <div className="flex items-center w-[50%] sm:w-auto lg:w-auto lg:gap-2">
-          <div className="flex items-center md:hidden lg:hidden w-[30%] sm:w-auto">
+          <div className="flex items-center md:hidden lg:hidden w-[10%] sm:w-auto">
             <img
               src="/images/logos/chitkara.png"
               alt="Chitkara Logo"
@@ -26,7 +26,7 @@ const Navbar = () => {
 
         {/* Center Navigation Links */}
         <div className="hidden lg:flex lg:flex-1 lg:justify-center">
-          <div className="navlinks flex flex-row justify-center gap-1 lg:gap-2 xl:gap-3 2xl:gap-4 text-lg lg:text-[0.8rem] xl:text-[0.85rem] 2xl:text-base whitespace-nowrap" style={{ color: '#feeebe' }}>
+          <div className="navlinks flex flex-row justify-center gap-1 lg:gap-2 xl:gap-3 2xl:gap-4 text-lg lg:text-[0.8rem] xl:text-[0.85rem] 2xl:text-[0.85rem] whitespace-nowrap" style={{ color: '#feeebe' }}>
             <a
               href="/"
               className="font-rye transition ease-in-out duration-300 transform hover:scale-110"
@@ -53,7 +53,7 @@ const Navbar = () => {
               className="font-rye transition ease-in-out duration-300 transform hover:scale-110"
               style={{ color: '#feeebe' }}
             >
-              Dastaan-E-Raunak
+              Ranmanch-E-Awwam
             </a>
 
             <a
@@ -61,7 +61,7 @@ const Navbar = () => {
               className="font-rye transition ease-in-out duration-300 transform hover:scale-110"
               style={{ color: '#feeebe' }}
             >
-              Dastaan-E-Khel
+              Dastaan-E-Sur
             </a>
 
             <a
@@ -69,8 +69,17 @@ const Navbar = () => {
               className="font-rye transition ease-in-out duration-300 transform hover:scale-110"
               style={{ color: '#feeebe' }}
             >
-              Dastaan-E-Yaadein
+              Rooh-E-Daastan
             </a>
+
+            <a
+              href="/gallery"
+              className="font-rye transition ease-in-out duration-300 transform hover:scale-110"
+              style={{ color: '#feeebe' }}
+            >
+              Daastan-E-Alfaaz
+            </a>
+
             <a
               href="/team"
               className="font-rye transition ease-in-out duration-300 transform hover:scale-110"
@@ -133,79 +142,58 @@ const Navbar = () => {
         </div>
       </div>
 
-      {/* Mobile Navigation */}
       {isMenuOpen && (
-        <div className="lg:hidden mt-4 pb-4 px-4">
-          <div className="flex flex-col space-y-3" style={{ color: '#feeebe' }}>
-            <a
-              href="/"
-              className="transition ease-in-out duration-300"
-              style={{ color: '#feeebe' }}
-              onClick={() => setIsMenuOpen(false)}
-            >
-              Home
-            </a>
-            <a
-              href="#about"
-              className="transition ease-in-out duration-300"
-              style={{ color: '#feeebe' }}
-              onClick={() => setIsMenuOpen(false)}
-            >
-              About
-            </a>
-            <a
-              href="/#major"
-              className="transition ease-in-out duration-300"
-              style={{ color: '#feeebe' }}
-              onClick={() => setIsMenuOpen(false)}
-            >
-              Dastaan-E-Rangmanch
-            </a>
-            <a
-              href="/#fun"
-              className="transition ease-in-out duration-300"
-              style={{ color: '#feeebe' }}
-              onClick={() => setIsMenuOpen(false)}
-            >
-              Dastaan-E-Raunak
-            </a>
-            <a
-              href="/gallery"
-              className="transition ease-in-out duration-300"
-              style={{ color: '#feeebe' }}
-              onClick={() => setIsMenuOpen(false)}
-            >
-              Dastaan-E-Yaadein
-            </a>
-            <a
-              href="/team"
-              className="transition ease-in-out duration-300"
-              style={{ color: '#feeebe' }}
-              onClick={() => setIsMenuOpen(false)}
-            >
-              Our Team
-            </a>
-            <a
-              href="/#contact"
-              className="transition ease-in-out duration-300"
-              style={{ color: '#feeebe' }}
-              onClick={() => setIsMenuOpen(false)}
-            >
-              Contact Us
-            </a>
-            <a
-              href="https://chitkara-navigation.vercel.app/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="transition ease-in-out duration-300"
-              style={{ color: '#feeebe' }}
-              onClick={() => setIsMenuOpen(false)}
-            >
-              Navigation
-            </a>
-          </div>
-        </div>
-      )}
+  <div
+    className="lg:hidden mt-4 p-4 bg-black bg-opacity-70 rounded-lg shadow-lg"
+    style={{
+      color: '#feeebe',
+      width: '350px',
+      height: '350px',
+      position: 'absolute',
+      top: '60px',  // adjust based on navbar height
+      right: '1rem',  // align to right with some margin
+      display: 'flex',
+      flexWrap: 'wrap',
+      justifyContent: 'center',
+      alignContent: 'center',
+      gap: '10px',
+      zIndex: 40,
+    }}
+  >
+    {/* Links as buttons or anchors styled to fit */}
+    <a href="/" onClick={() => setIsMenuOpen(false)} className="w-1/2 text-center hover:underline">
+      Home
+    </a>
+    <a href="#about" onClick={() => setIsMenuOpen(false)} className="w-1/2 text-center hover:underline">
+      About
+    </a>
+    <a href="/#major" onClick={() => setIsMenuOpen(false)} className="w-full text-center hover:underline">
+      Dastaan-E-Rangmanch
+    </a>
+    <a href="/#fun" onClick={() => setIsMenuOpen(false)} className="w-1/2 text-center hover:underline">
+      Dastaan-E-Raunak
+    </a>
+    <a href="/gallery" onClick={() => setIsMenuOpen(false)} className="w-full text-center hover:underline">
+      Dastaan-E-Yaadein
+    </a>
+    <a href="/team" onClick={() => setIsMenuOpen(false)} className="w-1/2 text-center hover:underline">
+      Our Team
+    </a>
+    <a href="/#contact" onClick={() => setIsMenuOpen(false)} className="w-1/2 text-center hover:underline">
+      Contact Us
+    </a>
+    <a
+      href="https://chitkara-navigation.vercel.app/"
+      target="_blank"
+      rel="noopener noreferrer"
+      onClick={() => setIsMenuOpen(false)}
+      className="w-1/2 text-center hover:underline"
+    >
+      Navigation
+    </a>
+  </div>
+)}
+
     </nav>
   );
 };
