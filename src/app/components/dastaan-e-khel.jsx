@@ -59,26 +59,33 @@ export default function DastaanKhel() {
           </h1>
         </div>
 
-        {/* ✅ Three Static Frames in One Row */}
-        <div
-          className={`w-full flex justify-center items-center gap-8 mt-16 flex-wrap ${
-            isMobile ? "flex-col gap-8" : "flex-row"
-          }`}
-        >
-          {[1, 2, 3].map((i) => (
-            <div key={i} className="relative">
-              <img
-                src="/images/khel_frame.png"
-                alt={`frame ${i}`}
-                className={`object-contain rounded-2xl ${
-                  isMobile
-                    ? "w-[280px] h-[380px]"
-                    : "w-[400px] h-[520px] md:w-[460px] md:h-[560px]"
+        {/* ✅ Three Static Frames in One Row with Fade-In Animation */}
+          <div
+            className={`w-full flex justify-center items-center gap-8 mt-16 flex-wrap ${
+              isMobile ? "flex-col gap-8" : "flex-row"
+            }`}
+          >
+            {[1, 2, 3].map((i) => (
+              <div
+                key={i}
+                className={`relative transition-opacity duration-1000 ease-out ${
+                  fadeIn ? "opacity-100" : "opacity-0"
                 }`}
-              />
-            </div>
-          ))}
-        </div>
+                style={{ transitionDelay: `${i * 200}ms` }} // ✅ slight stagger for elegance
+              >
+                <img
+                  src="/images/khel_frame.png"
+                  alt={`frame ${i}`}
+                  className={`object-contain rounded-2xl shadow-2xl ${
+                    isMobile
+                      ? "w-[280px] h-[380px]"
+                      : "w-[400px] h-[520px] md:w-[460px] md:h-[560px]"
+                  }`}
+                />
+              </div>
+            ))}
+          </div>
+
       </div>
     </div>
   );
