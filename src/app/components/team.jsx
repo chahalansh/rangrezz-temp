@@ -4,7 +4,7 @@ import React, { useEffect, useState } from "react"
 
 export default function Team() {
   const [isMobile, setIsMobile] = useState(false);
-  const [fadeIn, setFadeIn] = useState(false); // ✅ add fade state
+  const [fadeIn, setFadeIn] = useState(false); 
 
   useEffect(() => {
     const handleResize = () => {
@@ -14,7 +14,7 @@ export default function Team() {
     window.addEventListener('resize', handleResize);
     handleResize();
 
-    // ✅ Trigger fade-in animation after short delay
+   
     const timer = setTimeout(() => setFadeIn(true), 200);
 
     return () => {
