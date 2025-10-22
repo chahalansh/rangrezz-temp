@@ -1,0 +1,103 @@
+'use client'
+
+import React, { useEffect, useState } from "react"
+import Navbar from "../components/navbar"
+
+export default function DastaanERaunak() {
+  const [isMobile, setIsMobile] = useState(false)
+  const [fadeIn, setFadeIn] = useState(false)
+  const [currentFrame, setCurrentFrame] = useState(0)
+
+  const frames = [
+    "/images/raunak_frame.png",
+    "/images/raunak_frame.png",
+    "/images/raunak_frame.png"
+  ]
+
+  useEffect(() => {
+    const handleResize = () => setIsMobile(window.innerWidth <= 640)
+    window.addEventListener('resize', handleResize)
+    handleResize()
+
+    const timer = setTimeout(() => setFadeIn(true), 200)
+
+    const interval = setInterval(() => {
+      setCurrentFrame(prev => (prev + 1) % frames.length)
+    }, 6000)
+
+    return () => {
+      clearTimeout(timer)
+      clearInterval(interval)
+      window.removeEventListener('resize', handleResize)
+    }
+  }, [])
+
+  return (
+    <div className="relative w-full bg-black overflow-hidden">
+      {/* Navbar */}
+      <Navbar />
+
+      {/* Background */}
+      <div className="absolute inset-0 z-0">
+        <img
+          src="/images/aboutusbg - Copy.png"
+          alt="background"
+          className="w-full h-full object-cover"
+        />
+      </div>
+
+      {/* Main content */}
+      <div
+        className={`relative z-20 w-full min-h-screen flex flex-col items-center justify-start pt-12 ${
+          isMobile ? "pt-24" : ""
+        }`}
+      >
+        {/* Title */}
+            <div className={`relative mb-0 mt-40 ${isMobile ? "mt-48" : "mt-40"}`}>
+            <h1
+                className={`font-rye text-[#8B0000] text-center tracking-wider whitespace-nowrap transition-opacity duration-1000 ease-out ${
+                fadeIn ? "opacity-100" : "opacity-0"
+                } ${isMobile ? "text-5xl" : "text-4xl md:text-[70px]"}`}
+            >
+                DASTAAN-E-RAUNAK
+            </h1>
+
+            {/* Scene Board GIF to the right */}
+            <img
+                src="/images/Scene_board.gif"
+                alt="scene board"
+                className={isMobile 
+                ? "w-[100px] h-[150px] absolute left-[100%] top-1/2 -translate-y-1/2 transform rotate-[-15deg]"
+                : "w-[200px] h-[300px] absolute left-[110%] top-1/2 -translate-y-1/2 transform rotate-[-15deg]"
+                }
+            />
+            </div>
+
+
+        {/* Image Section */}
+        <div className="relative w-full flex justify-center items-center mt-8 h-[700px] overflow-visible">
+          {/* Scene Board - small left element
+          <img
+            src="/images/Scene_board.gif"
+            alt="scene board"
+            className={isMobile ? "w-[100px] h-[150px] absolute left-[25%] top-[30%]" : "w-[200px] h-[300px] absolute left-[5%] top-[2%]"}
+          /> */}
+
+          {/* Raunak Frame Carousel */}
+          {frames.map((frame, index) => (
+            <img
+              key={index}
+              src={frame}
+              alt={`frame ${index + 1}`}
+              className={`
+                object-contain rounded-2xl absolute transition-opacity duration-2000
+                ${isMobile ? "w-[360px] h-[480px]" : "w-[900px] h-[900px]"}
+                ${index === currentFrame ? "opacity-100 z-20" : "opacity-0 z-10"}
+              `}
+            />
+          ))}
+        </div>
+      </div>
+    </div>
+  )
+}
