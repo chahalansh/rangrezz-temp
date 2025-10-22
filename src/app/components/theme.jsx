@@ -22,7 +22,11 @@ export default function Theme() {
   }, []);
 
   return (
-    <div className="relative w-full bg-black overflow-hidden">
+    <div
+      className={`relative w-full bg-black overflow-hidden ${
+        isMobile ? "mb-[-17px]" : ""
+      }`} // removes black gap before Rangmanch
+    >
       {/* Background image */}
       <div className="flex justify-center items-start w-full z-0">
         <img
@@ -33,11 +37,12 @@ export default function Theme() {
         />
       </div>
 
-
       {/* Content wrapper: responsive positioning */}
       <div
         className={`${
-          isMobile ? 'relative mt-[-260px]' : 'absolute top-1/3 left-0 transform translate-y-0'
+          isMobile
+            ? "relative mt-[-260px]"
+            : "absolute top-1/3 left-0 transform translate-y-0"
         } z-20 w-full flex justify-center sm:justify-start`}
       >
         <div className="relative w-[95vw] sm:w-[80vw] max-w-[870px]">
@@ -49,15 +54,36 @@ export default function Theme() {
           />
 
           {/* Overlay text */}
-          <div className="absolute top-[20%] w-full flex justify-center px-4 sm:px-6 md:px-8 z-30">
-            <div className="w-full max-w-[90%] sm:max-w-[700px] text-[#600001]">
-              <h2 className="font-rye text-center leading-tight text-[32px] sm:text-[48px] md:text-[60px] lg:text-[69.1px]">
+          <div
+            className={`absolute top-[20%] w-full flex justify-center px-4 sm:px-6 md:px-8 z-30 ${
+              isMobile ? "translate-x-[4px]" : ""
+            }`} // slightly less right shift (more centered)
+          >
+            <div className="w-full max-w-[90%] sm:max-w-[700px] text-[#600001] text-center">
+              <h2 className="font-rye leading-tight text-[32px] sm:text-[48px] md:text-[60px] lg:text-[69.1px]">
                 THEME
               </h2>
 
-              <div className="mt-4 pl-2 sm:pl-4 pr-1">
-                 <p className="text-left font-rye text-[0.53rem] sm:text-[14px] md:text-lg leading-relaxed text-[#600001] font-extrabold"><b>
-                  Chitkara University takes pride in its rich legacy and vibrant culture, inviting you to dive into the enchanting experience of Rangrezz 2025. As India&apos;s largest theatre festival, Rangrezz serves as a platform where memories transform into powerful performances. Here, emotions take center stage, and stories come to life, creating a unique tapestry of expression. Rangrezz 2025 embraces the theme <strong>Dastaan - Journey in Rhythm, Stories in Motion</strong> and encourages participants to remember, reflect, and voice their innermost thoughts.</b>
+              <div
+                className={`mt-3 sm:mt-4 px-2 sm:px-4 ${
+                  isMobile ? "mt-1" : ""
+                }`} // reduced vertical gap on mobile
+              >
+                <p className="font-rye text-[0.53rem] sm:text-[14px] md:text-lg leading-relaxed text-[#600001] font-extrabold">
+                  <b>
+                    Chitkara University takes pride in its rich legacy and
+                    vibrant culture, inviting you to dive into the enchanting
+                    experience of Rangrezz 2025. As India&apos;s largest theatre
+                    festival, Rangrezz serves as a platform where memories
+                    transform into powerful performances. Here, emotions take
+                    center stage, and stories come to life, creating a unique
+                    tapestry of expression. Rangrezz 2025 embraces the theme{" "}
+                    <strong>
+                      Dastaan - Journey in Rhythm, Stories in Motion
+                    </strong>{" "}
+                    and encourages participants to remember, reflect, and voice
+                    their innermost thoughts.
+                  </b>
                 </p>
               </div>
             </div>
@@ -65,17 +91,17 @@ export default function Theme() {
         </div>
       </div>
 
-        {/* Peacock image - hidden on mobile */}
+      {/* Peacock image - hidden on mobile */}
       {!isMobile && (
         <img
           src="/images/peacock.png"
           alt="peacock decoration"
           className="absolute z-20 hidden sm:block"
           style={{
-            right: 'calc(-20vw + 30px)',
-            top: 'calc(20% + 5px)',
-            width: '1150px',
-            height: 'auto',
+            right: "calc(-20vw + 30px)",
+            top: "calc(20% + 5px)",
+            width: "1150px",
+            height: "auto",
           }}
         />
       )}
@@ -87,11 +113,11 @@ export default function Theme() {
           alt="musical notes"
           className="absolute z-30 hidden sm:block"
           style={{
-            right: 'calc(-5vw + 270px)', // aligned closer to peacock head
-            top: 'calc(25% + 40px)', // slightly above peacock
-            width: '350px',
-            height: 'auto',
-            pointerEvents: 'none', // keeps it non-interactive
+            right: "calc(-5vw + 270px)",
+            top: "calc(25% + 40px)",
+            width: "350px",
+            height: "auto",
+            pointerEvents: "none",
           }}
         />
       )}
