@@ -128,7 +128,7 @@ export default function Khel() {
       <div className="absolute inset-0 z-0">
         <img
           src="/images/aboutusbg - Copy.png"
-          alt="rangmanch background"
+          alt="Dastaan-E-Khel background"
           className="w-full h-full object-cover"
         />
       </div>
@@ -152,15 +152,6 @@ export default function Khel() {
           >
             DASTAAN-E-KHEL
           </h1>
-
-          {/* Logo */}
-          {/* <img
-            src="/images/rangrezz logo.png"
-            alt="rangrezz logo"
-            className={`absolute right-[-180px] top-1/3 transform -translate-y-1/2 ${
-              isMobile ? "w-24 h-24" : "w-16 h-16 md:w-60 md:h-60"
-            }`}
-          /> */}
         </div>
 
         {/* Animated frames container */}
