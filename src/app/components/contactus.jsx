@@ -189,7 +189,7 @@ export default function ContactUs() {
                 CONTACT US
               </h1>
               <img
-                src="/images/contactmobile.png"
+                src="/images/contactmobile_new.png"
                 alt="contact mobile"
                 className="object-contain"
                 style={{ width: '250vw', maxWidth: 'none' }}
