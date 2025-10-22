@@ -33,7 +33,7 @@ export default function Hero() {
         </h1>
 
         {/* Subtitle */}
-        <p className="text-[0.8rem] sm:text-[1.2rem] md:text-[1.5rem] lg:text-[80px] font-rye leading-tight sm:leading-relaxed text-[#ffebc2] px-2 sm:px-6 md:px-8 max-w-[90%]">
+        <p className="text-[0.8rem] sm:text-[1.2rem] md:text-[1.5rem] lg:text-[80px] font-rye leading-tight sm:leading-relaxed text-[#ffebc2] px-2 sm:px-6 md:px-8 max-w-[90%] animate-fadeInUp">
           Dastaan: Journey in Rhythm, Stories in Motion
         </p>
 

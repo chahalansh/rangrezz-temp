@@ -4,7 +4,7 @@ const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
-    <nav className="fixed top-4 left-4 right-4 z-[30] shadow-lg shadow-yellow-400 rounded-full px-6 py-3" style={{ fontFamily: "'Rye', serif", background: 'linear-gradient(90deg, #a70101 0%, #000000 90%)' }}>
+    <nav className="fixed top-4 left-4 right-4 z-[60] shadow-lg shadow-yellow-400 rounded-full px-6 py-3" style={{ fontFamily: "'Rye', serif", background: 'linear-gradient(90deg, #a70101 0%, #000000 90%)' }}>
       <div className="container mx-auto flex flex-wrap lg:flex-nowrap items-center justify-between lg:gap-3 xl:gap-4 2xl:gap-6">
         {/* Left Logo Section */}
         <div className="flex items-center w-[50%] sm:w-auto lg:w-auto lg:gap-2">
