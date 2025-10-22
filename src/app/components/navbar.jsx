@@ -12,7 +12,7 @@ const Navbar = () => {
             <img
               src="/images/logos/chitkara.png"
               alt="Chitkara Logo"
-              className="h-6 sm:h-8 md:h-10 lg:h-14 lg:w-36 xl:h-16 xl:w-36"
+              className="h-6 sm:h-8 md:h-10 lg:h-14 xl:h-4 lg:w-36 xl:w-32"
             />
           </div>
           <div className="flex items-center w-[60%] sm:w-auto lg:w-auto">
