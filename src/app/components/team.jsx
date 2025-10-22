@@ -4,6 +4,7 @@ import React, { useEffect, useState } from "react"
 
 export default function Team() {
   const [isMobile, setIsMobile] = useState(false);
+  const [fadeIn, setFadeIn] = useState(false); // ✅ add fade state
 
   useEffect(() => {
     const handleResize = () => {
@@ -13,7 +14,13 @@ export default function Team() {
     window.addEventListener('resize', handleResize);
     handleResize();
 
-    return () => window.removeEventListener('resize', handleResize);
+    // ✅ Trigger fade-in animation after short delay
+    const timer = setTimeout(() => setFadeIn(true), 200);
+
+    return () => {
+      clearTimeout(timer);
+      window.removeEventListener('resize', handleResize);
+    };
   }, []);
 
   return (
@@ -40,14 +47,12 @@ export default function Team() {
           }`}
         >
           <h1
-            className={`font-rye text-[#8B0000] text-center tracking-wider md:mt-4 whitespace-nowrap ${
-              isMobile ? "text-4xl" : "text-3xl md:text-[70px]"
-            }`}
+            className={`font-rye text-[#8B0000] text-center tracking-wider md:mt-4 whitespace-nowrap transition-opacity duration-1000 ease-out ${
+              fadeIn ? "opacity-100" : "opacity-0"
+            } ${isMobile ? "text-4xl" : "text-3xl md:text-[70px]"}`}
           >
             THE FACES BEHIND RANGREZZ
           </h1>
-
-        
         </div>
       </div>
     </div>
