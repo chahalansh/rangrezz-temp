@@ -49,8 +49,8 @@ export default function Home() {
             <Yaadein />
             <Alfaaz />
             <ContactUs />
-            <Map />
-            <Footer />
+            {/* <Map /> */}
+            {/* <Footer /> */}
             <ScrollToTop />
             <Socials />
             {/* <Team /> */}

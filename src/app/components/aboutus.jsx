@@ -20,7 +20,7 @@ export default function AboutUs() {
   }, []);
 
   return (
-    <div
+    <div id ="about"
       className={`relative w-full bg-black overflow-hidden ${isMobile ? "mb-[-17px]" : ""}`}
     >
       {/* Background image */}
