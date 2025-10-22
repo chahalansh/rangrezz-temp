@@ -17,7 +17,7 @@ import ScrollToTop from './components/ScrollToTop';
 import Socials from './components/Socials';
 import Team from './components/team'; // Add this import
 
-const CurtainAnimation = dynamic(() => import('@/app/components/curtain-animation'), { ssr: false });
+const CurtainAnimation = dynamic(() => import('./components/curtain-animation'), { ssr: false });
 
 export default function Home() {
   const [animationStarted, setAnimationStarted] = useState(false);
