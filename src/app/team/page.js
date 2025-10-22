@@ -1,11 +1,19 @@
-import React from "react";
-import Ourteam from "../components/Ourteam"
-import Footer from '../components/Footer';
-import ComingSoon from "../components/comingsoon";
-export default function Team(){
-    return(<>
-    <ComingSoon />
-    {/* <Ourteam /> */}
-    <Footer />
-    </>)
+'use client';
+import Navbar from '../components/navbar';
+import Team from '../components/team';
+import ScrollToTop from '../components/ScrollToTop';
+import Socials from '../components/Socials';
+
+export default function TeamPage() {
+  return (
+    <>
+      <Navbar />
+      
+      <main className="min-h-screen bg-black relative overflow-hidden">
+        <Team />
+        <ScrollToTop />
+        <Socials />
+      </main>
+    </>
+  );
 }

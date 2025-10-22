@@ -10,12 +10,12 @@ import Raunak from './components/raunak';
 import Khel from './components/khel';
 import Yaadein from './components/yaadein';
 import Alfaaz from './components/alfaaz';
-// import EventCards2 from './components/MajorEvents';
 import Map from './components/Map';
 import ContactUs from './components/contactus';
 import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
 import Socials from './components/Socials';
+import Team from './components/team'; // Add this import
 
 const CurtainAnimation = dynamic(() => import('@/app/components/curtain-animation'), { ssr: false });
 
@@ -25,7 +25,6 @@ export default function Home() {
 
   return (
     <>
-      {/* Show Curtain only until animation finishes */}
       {!animationFinished && (
         <CurtainAnimation
           onStart={() => setAnimationStarted(true)}
@@ -33,10 +32,8 @@ export default function Home() {
         />
       )}
 
-      {/* Show page content as soon as animation starts */}
       {animationStarted && (
         <>
-          {/* Navbar outside main content */}
           <Navbar />
           
           <main className="min-h-screen bg-black relative overflow-hidden">
@@ -47,13 +44,10 @@ export default function Home() {
             <Raunak />
             <Khel />
             <Yaadein />
-            {/* <Alfaaz /> */}
+            <Alfaaz />
             <ContactUs />
-            {/* <Map /> */}
-            {/* <Footer /> */}
             <ScrollToTop />
             <Socials />
-            {/* <Team /> */}
           </main>
         </>
       )}
