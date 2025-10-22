@@ -3,7 +3,7 @@ import React from "react";
 
 export default function Socials() {
     return (<>
-        <div className='hidden md:block lg:block fixed bottom-2 right-4 flex flex-col items-end gap-7 p-4 z-[11]'>
+        <div className='hidden md:block lg:block fixed bottom-2 right-4 flex flex-col items-end gap-7 p-4 z-[30]'>
             <div className="relative flex items-center justify-center">
                 <div className="absolute w-4 h-4 rounded-full bg-gradient-to-r from-n-8/40 to-yellow-500 opacity-5 animate-pulse shadow-[0_0_15px_5px_rgba(247,16,0,0.7)]"></div>
                 <div className="absolute w-7 h-7 rounded-full bg-gradient-to-r from-yellow-400 to-yellow-300 opacity-5 animate-pulse shadow-[0_0_25px_10px_rgba(247,16,0,0.6)]"></div>

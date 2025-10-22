@@ -140,7 +140,7 @@ export default function Khel() {
         } h-auto min-h-screen`}  
       >
         {/* Title */}
-        <div
+        {/* <div
           className={`relative mb-0 mt-15 md:mt-28 ${
             isMobile ? "mt-60" : ""
           }`}
@@ -152,7 +152,34 @@ export default function Khel() {
           >
             DASTAAN-E-KHEL
           </h1>
+
         </div>
+ */}
+
+ {/* Title */}
+<div
+  className={`relative mb-0 mt-15 md:mt-28 ${
+    isMobile ? "mt-60" : ""
+  }`}
+>
+  <div className="flex items-center justify-center gap-4">
+    {/* Heading text */}
+    <h1
+      className={`font-rye text-[#8B0000] text-center tracking-wider md:mt-28 ${
+        isMobile ? "text-5xl" : "text-4xl md:text-[87px]"
+      }`}
+    >
+      DASTAAN-E-KHEL
+    </h1>
+
+    {/* Logo — visible only on large screens */}
+    <img
+      src="/images/chai.png"
+      alt="Chitkara Logo"
+      className="hidden lg:block h-50 xl:h-52 w-auto animate-float mt-20"
+    />
+  </div>
+</div>
 
         {/* Animated frames container */}
         <div

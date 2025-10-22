@@ -148,11 +148,11 @@ export default function ContactUs() {
           {!isMobile && (
             <>
               <img
-                src="/images/scrollfinal.png"
+                src="/images/contactfinallap.png"
                 alt="scroll background desktop"
                 className="w-full h-full object-contain"
               />
-              <div className="absolute inset-0 flex flex-col items-center justify-end px-4 sm:px-6 md:px-20 pb-12">
+              <div className="absolute inset-0 flex flex-col items-center justify-end px-4 sm:px-6 md:px-20 pb-0">
                 <h1 className="font-rye text-2xl sm:text-4xl md:text-[87px] text-[#8B0000] text-center mb-4 sm:mb-6">
                   CONTACT US
                 </h1>
