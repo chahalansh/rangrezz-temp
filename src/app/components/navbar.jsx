@@ -26,7 +26,7 @@ const Navbar = () => {
 
         {/* Center Navigation Links */}
         <div className="hidden lg:flex lg:flex-1 lg:justify-center">
-          <div className="navlinks flex flex-row justify-center gap-1 lg:gap-2 xl:gap-3 2xl:gap-4 text-lg lg:text-[0.8rem] xl:text-[0.85rem] 2xl:text-[0.85rem] whitespace-nowrap" style={{ color: '#feeebe' }}>
+          <div className="navlinks flex flex-row justify-center gap-1 lg:gap-2 xl:gap-3 2xl:gap-4 text-lg lg:text-[0.8rem] xl:text-[0.85rem] 2xl:text-[0.98rem] whitespace-nowrap" style={{ color: '#feeebe' }}>
             <a
               href="/"
               className="font-rye transition ease-in-out duration-300 transform hover:scale-110"
@@ -46,14 +46,14 @@ const Navbar = () => {
               className="font-rye transition ease-in-out duration-300 transform hover:scale-110"
               style={{ color: '#feeebe' }}
             >
-              Dastaan-E-Rangmanch
+              Dastaan-E-Hunar
             </a>
             <a
               href="/#fun"
               className="font-rye transition ease-in-out duration-300 transform hover:scale-110"
               style={{ color: '#feeebe' }}
             >
-              Ranmanch-E-Awwam
+              Dastaan-E-Raunak
             </a>
 
             <a
@@ -61,7 +61,7 @@ const Navbar = () => {
               className="font-rye transition ease-in-out duration-300 transform hover:scale-110"
               style={{ color: '#feeebe' }}
             >
-              Dastaan-E-Sur
+              Dastaan-E-Khel
             </a>
 
             <a
@@ -69,16 +69,16 @@ const Navbar = () => {
               className="font-rye transition ease-in-out duration-300 transform hover:scale-110"
               style={{ color: '#feeebe' }}
             >
-              Rooh-E-Daastan
+              Dastaan-E-Yaadein
             </a>
 
-            <a
+            {/* <a
               href="/gallery"
               className="font-rye transition ease-in-out duration-300 transform hover:scale-110"
               style={{ color: '#feeebe' }}
             >
               Daastan-E-Alfaaz
-            </a>
+            </a> */}
 
             <a
               href="/team"

@@ -40,21 +40,21 @@ export default function Rangmanch() {
           }`}
         >
           <h1
-            className={`font-rye text-[#8B0000] text-center tracking-wider md:mt-4 ${
+            className={`font-rye text-[#8B0000] text-center tracking-wider md:mt-28 ${
               isMobile ? "text-5xl" : "text-4xl md:text-[87px]"
             }`}
           >
-            DASTAAN-E-RANGMANCH
+            DASTAAN-E-HUNAR
           </h1>
 
           {/* Logo */}
-          <img
+          {/* <img
             src="/images/rangrezz logo.png"
             alt="rangrezz logo"
             className={`absolute right-[-180px] top-1/3 transform -translate-y-1/2 ${
               isMobile ? "w-24 h-24" : "w-16 h-16 md:w-60 md:h-60"
             }`}
-          />
+          /> */}
         </div>
 
         {/* Animated frames container */}
@@ -63,7 +63,7 @@ export default function Rangmanch() {
             isMobile ? "mt‑8 pb‑[900px]" : ""
           }`}
         >
-          <div className="animate-marquee flex gap-4 w-max">
+          <div className="animate-marquee flex gap-6 w-max">
             {[1,2,3,4,5].map((i) => (
               <div key={i} className="flex-shrink-0 relative">
                 <img
@@ -72,7 +72,7 @@ export default function Rangmanch() {
                   className={`object-contain ${
                     isMobile
                       ? "w-[580px] h-[800px]"
-                      : "w-[400px] h-[550px] md:w-[750px] md:h-[820px]"
+                      : "w-[400px] h-[550px] md:w-[960px] md:h-[820px]"
                   }`}
                 />
                 <div className="absolute inset-0 flex items-center justify-center p-8">
@@ -88,7 +88,7 @@ export default function Rangmanch() {
                   className={`object-contain ${
                     isMobile
                       ? "w-[580px] h-[800px]"
-                      : "w-[400px] h-[550px] md:w-[750px] md:h-[820px]"
+                      : "w-[400px] h-[550px] md:w-[960px] md:h-[820px]"
                   }`}
                 />
                 <div className="absolute inset-0 flex items-center justify-center p-8">

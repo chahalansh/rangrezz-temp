@@ -80,7 +80,7 @@ export default function Hero() {
               rel="noopener noreferrer"
               className="text-black font-rye text-xs sm:text-sm md:text-[25px] hover:underline"
             >
-              Rules
+              RuleBook
             </a>
           </div>
         </div>
