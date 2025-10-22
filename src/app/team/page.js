@@ -3,7 +3,7 @@ import Navbar from '../components/navbar';
 import Team from '../components/team';
 import ScrollToTop from '../components/ScrollToTop';
 import Socials from '../components/Socials';
-import NamasteAnimation from '../components/namasteanimation'
+import NamasteAnimation from '../components/NamasteAnimation'
 import { Imprima } from 'next/font/google';
 
 export default function TeamPage() {
