@@ -10,7 +10,7 @@ const Navbar = () => {
         <div className="flex items-center w-[50%] sm:w-auto lg:w-auto lg:gap-2">
           <div className="flex items-center md:hidden lg:hidden w-[10%] sm:w-auto">
             <img
-              src="/icons/chitkara.png"
+              src="images/logos/chitkara.png"
               alt="Chitkara Logo debug"
               className="h-6 sm:h-8 md:h-10 lg:h-12 lg:w-36"
             />
