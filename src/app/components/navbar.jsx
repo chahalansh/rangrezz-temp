@@ -57,7 +57,7 @@ const Navbar = () => {
             </a>
 
             <a
-              href="/#fun"
+              href="/khel"
               className="font-rye transition ease-in-out duration-300 transform hover:scale-110"
               style={{ color: '#feeebe' }}
             >
@@ -108,11 +108,11 @@ const Navbar = () => {
 
         {/* Right Logo Section for large screens */}
         <div className="hidden md:flex items-center md:w-auto lg:w-auto lg:ml-2">
-          <img
-            src="/icons/chitkara.png"
-            alt="Chitkara Logo"
-            className="h-4 sm:h-4 md:h-4 lg:h-4 lg:w-28 xl:h-4 xl:w-32 2xl:h-11 2xl:w-36"
-          />
+        <img
+          src="/icons/chitkara.png"
+          alt="Chitkara Logo"
+          className="h-6 sm:h-8 md:h-10 lg:h-12 xl:h-14 2xl:h-16 w-auto transition-all duration-300"
+        />
         </div>
 
         {/* Hamburger menu for smaller screens */}
