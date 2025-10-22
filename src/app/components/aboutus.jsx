@@ -27,7 +27,7 @@ export default function AboutUs() {
       <div className="flex justify-center items-start w-full z-0">
         <img
           ref={imgRef}
-          src="/images/aboutusbg.png"
+          src="/images/aboutusbg - Copy.png"
           alt="about background"
           className="w-full h-auto object-contain"
         />
