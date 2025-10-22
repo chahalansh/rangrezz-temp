@@ -7,14 +7,15 @@ import Aboutus from './components/aboutus';
 import Theme from './components/theme';
 import Rangmanch from './components/rangmanch';
 import Raunak from './components/raunak';
+import Khel from './components/khel';
+import Yaadein from './components/yaadein';
+import Alfaaz from './components/alfaaz';
 // import EventCards2 from './components/MajorEvents';
 import Map from './components/Map';
 import ContactUs from './components/contactus';
 import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
 import Socials from './components/Socials';
-import Khel from './components/khel';
-import Yaadein from './components/yaadein';
 
 const CurtainAnimation = dynamic(() => import('@/app/components/curtain-animation'), { ssr: false });
 
@@ -46,6 +47,7 @@ export default function Home() {
             <Raunak />
             <Khel />
             <Yaadein />
+            <Alfaaz />
             <ContactUs />
             <Map />
             <Footer />

@@ -20,7 +20,9 @@ export default function AboutUs() {
   }, []);
 
   return (
-    <div id="about" className="relative w-full bg-black overflow-hidden">
+    <div
+      className={`relative w-full bg-black overflow-hidden ${isMobile ? "mb-[-17px]" : ""}`}
+    >
       {/* Background image */}
       <div className="flex justify-center items-start w-full z-0">
         <img
@@ -31,7 +33,7 @@ export default function AboutUs() {
         />
       </div>
 
-      {/* Mask element (only on desktop) */}
+      {/* Mask element - hidden on mobile */}
       {!isMobile && (
         <img
           src="/images/mask element.png"
@@ -45,15 +47,13 @@ export default function AboutUs() {
         />
       )}
 
-      {/* Content wrapper: use absolute on desktop, static block on mobile */}
+      {/* Content wrapper */}
       <div
         className={`${
-          isMobile ? 'relative mt-[-260px]' : 'absolute top-1/3 right-0 transform translate-y-0'
+          isMobile ? "relative mt-[-260px]" : "absolute top-1/3 right-0 transform translate-y-0"
         } z-20 w-full flex justify-center sm:justify-end`}
       >
-        <div
-          className="relative w-[95vw] sm:w-[80vw] max-w-[870px]"
-        >
+        <div className="relative w-[95vw] sm:w-[80vw] max-w-[870px]">
           {/* Content image */}
           <img
             src="/images/about us.png"
@@ -62,16 +62,22 @@ export default function AboutUs() {
           />
 
           {/* Overlay text */}
-          <div className="absolute top-[20%] w-full flex justify-center px-4 sm:px-6 md:px-8 z-30">
-            <div className="w-full max-w-[90%] sm:max-w-[700px] text-[#600001]">
-              <h2 className="font-rye text-center leading-tight text-[32px] sm:text-[48px] md:text-[60px] lg:text-[69.1px]">
+          <div
+            className={`absolute top-[20%] w-full flex justify-center px-4 sm:px-6 md:px-8 z-30 ${
+              isMobile ? "translate-x-[4px]" : ""
+            }`}
+          >
+            <div className="w-full max-w-[90%] sm:max-w-[700px] text-[#600001] text-center">
+              <h2 className="font-rye leading-tight text-[32px] sm:text-[48px] md:text-[60px] lg:text-[69.1px]">
                 ABOUT US
               </h2>
 
-              <div className="mt-4 pl-2 sm:pl-4 pr-1">
-                <p className="text-left font-rye text-[0.53rem] sm:text-[14px] md:text-lg leading-relaxed text-[#600001] font-extrabold">
-                        Chitkara University takes pride in its rich legacy and vibrant culture, inviting you to dive into the enchanting experience of Rangrezz 2025. As India’s largest theatre festival, Rangrezz serves as a platform where memories transform into powerful performances. Here, emotions take center stage, and stories come to life, creating a unique tapestry of expression. Rangrezz 2025 embraces the theme <strong>Dastaan — Journey in Rhythm, Stories in Motion</strong> and encourages participants to remember, reflect, and voice their innermost thoughts.
-                      </p>
+              <div className={`mt-3 sm:mt-4 px-2 sm:px-4 ${isMobile ? "mt-1" : ""}`}>
+                <p className="font-rye text-[0.53rem] sm:text-[14px] md:text-lg leading-relaxed text-[#600001] font-extrabold">
+                  <b>
+                    Chitkara University takes pride in its rich legacy and vibrant culture, inviting you to dive into the enchanting experience of Rangrezz 2025. As India’s largest theatre festival, Rangrezz serves as a platform where memories transform into powerful performances. Here, emotions take center stage, and stories come to life, creating a unique tapestry of expression. Rangrezz 2025 embraces the theme <strong>Dastaan — Journey in Rhythm, Stories in Motion</strong> and encourages participants to remember, reflect, and voice their innermost thoughts.
+                  </b>
+                </p>
               </div>
             </div>
           </div>
