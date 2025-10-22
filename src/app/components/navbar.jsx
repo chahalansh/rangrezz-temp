@@ -11,8 +11,8 @@ const Navbar = () => {
           <div className="flex items-center md:hidden lg:hidden w-[10%] sm:w-auto">
             <img
               src="/icons/chitkara.png"
-              alt="Chitkara Logo"
-              className="h-6 sm:h-8 md:h-10 lg:h-12 xl:h-4 lg:w-36 xl:w-32"
+              alt="Chitkara Logo debug"
+              className="h-6 sm:h-8 md:h-10 lg:h-12 lg:w-36"
             />
           </div>
           <div className="flex items-center w-[60%] sm:w-auto lg:w-auto">
@@ -111,7 +111,7 @@ const Navbar = () => {
         <img
           src="/icons/chitkara.png"
           alt="Chitkara Logo"
-          className="h-6 sm:h-8 md:h-10 lg:h-12 xl:h-14 2xl:h-16 w-auto transition-all duration-300"
+          className="h-6 sm:h-8 md:h-10 lg:h-12 xl:h-11 2xl:h-12 w-auto transition-all duration-300"
         />
         </div>
 
