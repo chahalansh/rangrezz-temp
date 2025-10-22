@@ -1,13 +1,50 @@
 'use client'
 
-import React, { useEffect, useState } from "react"
+import React, { useEffect, useState, useRef } from "react"
+import HTMLFlipBook from "react-pageflip"
 import Navbar from "../components/navbar"
+
+// Dummy event data - replace with your actual data later
+const eventPosters = [
+  { id: 1, title: "Cultural Night 2024", date: "March 15, 2024", description: "An evening of traditional performances" },
+  { id: 2, title: "Art Exhibition", date: "April 22, 2024", description: "Showcasing student artwork" },
+  { id: 3, title: "Music Festival", date: "May 10, 2024", description: "A celebration of diverse musical talents" },
+  { id: 4, title: "Drama Competition", date: "June 5, 2024", description: "Inter-college theater performances" },
+  { id: 5, title: "Poetry Slam", date: "July 18, 2024", description: "Voices of the new generation" },
+  { id: 6, title: "Dance Extravaganza", date: "August 30, 2024", description: "Classical and contemporary fusion" },
+]
+
+const Page = React.forwardRef(({ children, number, pageTitle }, ref) => {
+  return (
+    <div ref={ref} className="page bg-white shadow-2xl overflow-hidden relative">
+      <div className="w-full h-full p-8 flex flex-col">
+        {/* Page Header */}
+        {pageTitle && (
+          <div className="text-center mb-4 pb-2 border-b border-gray-300">
+            <h3 className="text-sm font-serif text-gray-600 tracking-wider uppercase">
+              {pageTitle}
+            </h3>
+          </div>
+        )}
+        {children}
+        {/* Page Number */}
+        {number && (
+          <div className="absolute bottom-6 right-8 text-gray-500 text-sm font-serif">
+            {number}
+          </div>
+        )}
+      </div>
+    </div>
+  )
+})
+
+Page.displayName = 'Page'
 
 export default function DastaanEHunar() {
   const [isMobile, setIsMobile] = useState(false)
   const [fadeIn, setFadeIn] = useState(false)
-  const [currentFrame, setCurrentFrame] = useState(0)
-
+  const [currentPage, setCurrentPage] = useState(0)
+  const book = useRef()
 
   useEffect(() => {
     const handleResize = () => setIsMobile(window.innerWidth <= 640)
@@ -16,19 +53,30 @@ export default function DastaanEHunar() {
 
     const timer = setTimeout(() => setFadeIn(true), 200)
 
-    const interval = setInterval(() => {
-      setCurrentFrame(prev => (prev + 1) % frames.length)
-    }, 6000)
-
     return () => {
       clearTimeout(timer)
-      clearInterval(interval)
       window.removeEventListener('resize', handleResize)
     }
   }, [])
 
+  const onFlip = (e) => {
+    setCurrentPage(e.data)
+  }
+
+  const nextPage = () => {
+    book.current?.pageFlip()?.flipNext()
+  }
+
+  const prevPage = () => {
+    book.current?.pageFlip()?.flipPrev()
+  }
+
+  // Calculate dimensions based on screen size
+  const bookWidth = isMobile ? 400 : 900
+  const bookHeight = isMobile ? 550 : 1000
+
   return (
-    <div className="relative w-full bg-black overflow-hidden">
+    <div className="relative w-full bg-black overflow-hidden min-h-screen">
       {/* Navbar */}
       <Navbar />
 
@@ -42,26 +90,146 @@ export default function DastaanEHunar() {
       </div>
 
       {/* Main content */}
-      <div
-        className={`relative z-20 w-full min-h-screen flex flex-col items-center justify-start pt-12 ${
-          isMobile ? "pt-24" : ""
-        }`}
-      >
+      <div className={`relative z-20 w-full min-h-screen flex flex-col items-center justify-start ${isMobile ? "pt-24" : "pt-12"}`}>
+        
         {/* Title */}
-            <div className={`relative mb-0 mt-40 ${isMobile ? "mt-48" : "mt-40"}`}>
-            <h1
-                className={`font-rye text-[#8B0000] text-center tracking-wider whitespace-nowrap transition-opacity duration-1000 ease-out ${
-                fadeIn ? "opacity-100" : "opacity-0"
-                } ${isMobile ? "text-5xl" : "text-4xl md:text-[70px]"}`}
+        <div className={`relative mb-8 ${isMobile ? "mt-16" : "mt-32"}`}>
+          <h1
+            className={`font-rye text-[#8B0000] text-center tracking-wider whitespace-nowrap transition-opacity duration-1000 ease-out ${
+              fadeIn ? "opacity-100" : "opacity-0"
+            } ${isMobile ? "text-4xl" : "text-5xl md:text-[70px]"}`}
+            style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.5)' }}
+          >
+            DASTAAN-E-HUNAR
+          </h1>
+         
+        </div>
+
+        {/* Book Container */}
+        <div className={`relative flex flex-col items-center justify-center transition-opacity duration-1000 delay-500 ${fadeIn ? "opacity-100" : "opacity-0"} mb-12`}>
+          
+          {/* FlipBook */}
+          <div className="relative" style={{ perspective: '2000px' }}>
+            <HTMLFlipBook
+              ref={book}
+              width={bookWidth}
+              height={bookHeight}
+              size="stretch"
+              minWidth={350}
+              maxWidth={1000}
+              minHeight={450}
+              maxHeight={1100}
+              showCover={false}
+              flippingTime={1200}
+              style={{ margin: '0 auto' }}
+              maxShadowOpacity={0.5}
+              mobileScrollSupport={true}
+              onFlip={onFlip}
+              className="shadow-2xl"
+              drawShadow={true}
+              usePortrait={false}
+              startPage={0}
             >
-                DASTAAN-E-HUNAR
-            </h1>
-            </div>
+              {/* Cover Page */}
+              <Page number="" pageTitle="">
+                <div className="w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-amber-100 to-amber-200">
+                  <div className="text-center">
+                    <h2 className="text-4xl md:text-5xl font-serif text-amber-900 mb-4">
+                       
+                      DASTAAN-E-HUNAR
+                    </h2>
+                    <div className="w-24 h-1 bg-amber-900 mx-auto mb-4"></div>
+                    <p className="text-lg text-amber-800 italic">Event Chronicles</p>
+                    <div className="mt-8 text-amber-700">
+                      <p className="text-sm">Flip to explore</p>
+                      <p className="text-2xl mt-2">→</p>
+                    </div>
+                  </div>
+                </div>
+              </Page>
 
+              {/* Event Pages */}
+              {eventPosters.map((event, index) => (
+                <Page key={event.id} number={index + 1} pageTitle={`PAGE HEADER - ${index + 1}`}>
+                  <div className="w-full h-full flex flex-col">
+                    {/* Placeholder for event poster image */}
+                    <div className="flex-1 overflow-hidden mb-6 bg-gradient-to-br from-amber-200 via-orange-200 to-red-200 flex items-center justify-center">
+                      <div className="text-center p-6">
+                        <div className="w-20 h-20 mx-auto mb-4 bg-amber-900/20 rounded-full flex items-center justify-center">
+                          <span className="text-4xl">🎭</span>
+                        </div>
+                        <h3 className="text-2xl font-serif text-amber-900 font-bold mb-2">
+                          {event.title}
+                        </h3>
+                        <p className="text-amber-800 text-sm mb-3 font-semibold">
+                          {event.date}
+                        </p>
+                        <p className="text-amber-700 text-sm italic">
+                          {event.description}
+                        </p>
+                        <div className="mt-6 text-xs text-amber-600">
+                          [Event Poster Image Will Go Here]
+                        </div>
+                      </div>
+                    </div>
+                    
+                    {/* Lorem ipsum text below image */}
+                    <div className="text-xs text-gray-700 leading-relaxed text-justify">
+                      <p>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. In cursus mollis nibh, non convallis ex 
+                        convallis eu. Suspendisse potenti. Aenean vitae pellentesque est. Integer non tristique quam. 
+                        Suspendisse rutrum, augue ac sollicitudin mollis, eros velit viverra metus, a venenatis tellus 
+                        tellus id magna. Aliquam ac nulla rhoncus, accumsan egestas sed, viverra enim. Pellentesque 
+                        non justo vel nibh sollicitudin pharetra suscipit ut ipsum. Lorem ipsum dolor sit amet, 
+                        consectetur adipiscing elit. In cursus mollis nibh, non convallis ex convallis eu. Suspendisse 
+                        potenti. Aenean vitae pellentesque est. Integer non tristique quam. Suspendisse rutrum, 
+                        augue ac sollicitudin mollis, eros velit viverra metus a venenatis tellus tellus id magna.
+                      </p>
+                    </div>
+                  </div>
+                </Page>
+              ))}
 
-        {/* Image Section */}
-        <div className="relative w-full flex justify-center items-center mt-8 h-[700px] overflow-visible">
+              {/* Back Cover */}
+              <Page number="" pageTitle="">
+                <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-amber-200 to-amber-100">
+                  <div className="text-center text-amber-900">
+                    <p className="text-2xl font-serif mb-2">Thank You</p>
+                    <p className="text-sm italic">End of Chronicle</p>
+                  </div>
+                </div>
+              </Page>
+            </HTMLFlipBook>
+          </div>
 
+          {/* Navigation Buttons */}
+          <div className="flex gap-4 mt-8">
+            <button
+              onClick={prevPage}
+              disabled={currentPage === 0}
+              className="px-6 py-3 bg-amber-900 text-white rounded-lg hover:bg-amber-800 transition-colors disabled:opacity-50 disabled:cursor-not-allowed shadow-lg font-serif"
+            >
+              ← Previous
+            </button>
+            <button
+              onClick={nextPage}
+              disabled={currentPage >= eventPosters.length + 1}
+              className="px-6 py-3 bg-amber-900 text-white rounded-lg hover:bg-amber-800 transition-colors disabled:opacity-50 disabled:cursor-not-allowed shadow-lg font-serif"
+            >
+              Next →
+            </button>
+          </div>
+
+          {/* Page Counter */}
+          <div className="mt-4 text-amber-400 text-sm">
+            Page {currentPage + 1} of {eventPosters.length + 2}
+          </div>
+        </div>
+
+        {/* Instructions */}
+        <div className={`text-amber-600 text-center text-xs md:text-sm mb-8 max-w-md px-4 transition-opacity duration-1000 delay-700 ${fadeIn ? "opacity-100" : "opacity-0"}`}>
+          <p>Click the edges of the book or use the buttons to flip pages</p>
+          {!isMobile && <p className="mt-1">You can also drag the corner of a page to flip it</p>}
         </div>
       </div>
     </div>
