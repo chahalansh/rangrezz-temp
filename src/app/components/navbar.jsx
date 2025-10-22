@@ -49,7 +49,7 @@ const Navbar = () => {
               Dastaan-E-Hunar
             </a>
             <a
-              href="/#fun"
+              href="/raunak"
               className="font-rye transition ease-in-out duration-300 transform hover:scale-110"
               style={{ color: '#feeebe' }}
             >
