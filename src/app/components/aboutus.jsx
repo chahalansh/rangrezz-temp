@@ -20,7 +20,7 @@ export default function AboutUs() {
   }, []);
 
   return (
-    <div className="relative w-full bg-black overflow-hidden">
+    <div id="about" className="relative w-full bg-black overflow-hidden">
       {/* Background image */}
       <div className="flex justify-center items-start w-full z-0">
         <img
