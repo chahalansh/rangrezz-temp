@@ -46,7 +46,7 @@ export default function Home() {
             <Rangmanch />
             <Raunak />
             <Khel />
-            <Yaadein />
+            {/* <Yaadein /> */}
             {/* <Alfaaz /> */}
             <ContactUs />
             {/* <Map /> */}

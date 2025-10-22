@@ -177,7 +177,7 @@ export default function Khel() {
                   alt={`frame ${i}`}
                   className={`object-contain ${
                     isMobile
-                      ? "w-[580px] h-[800px]"
+                      ? "w-[460px] h-[640px]"
                       : "w-[400px] h-[550px] md:w-[860px] md:h-[580px]"
                   }`}
                 />
@@ -193,7 +193,7 @@ export default function Khel() {
                   alt={`frame duplicate ${i}`}
                   className={`object-contain ${
                     isMobile
-                      ? "w-[580px] h-[800px]"
+                      ? "w-[460px] h-[640px]"
                       : "w-[400px] h-[550px] md:w-[860px] md:h-[580px]"
                   }`}
                 />
