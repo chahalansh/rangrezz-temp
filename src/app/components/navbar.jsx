@@ -42,7 +42,7 @@ const Navbar = () => {
               About
             </a>
             <a
-              href="/#major"
+              href="/hunar"
               className="font-rye transition ease-in-out duration-300 transform hover:scale-110"
               style={{ color: '#feeebe' }}
             >
@@ -65,7 +65,7 @@ const Navbar = () => {
             </a>
 
             <a
-              href="/gallery"
+              href="/yaadein"
               className="font-rye transition ease-in-out duration-300 transform hover:scale-110"
               style={{ color: '#feeebe' }}
             >
@@ -167,13 +167,16 @@ const Navbar = () => {
     <a href="#about" onClick={() => setIsMenuOpen(false)} className="w-1/2 text-center hover:underline">
       About
     </a>
-    <a href="/#major" onClick={() => setIsMenuOpen(false)} className="w-full text-center hover:underline">
-      Dastaan-E-Rangmanch
+    <a href="/hunar" onClick={() => setIsMenuOpen(false)} className="w-full text-center hover:underline">
+      Dastaan-E-Hunar
     </a>
-    <a href="/#fun" onClick={() => setIsMenuOpen(false)} className="w-1/2 text-center hover:underline">
+    <a href="/raunak" onClick={() => setIsMenuOpen(false)} className="w-1/2 text-center hover:underline">
       Dastaan-E-Raunak
     </a>
-    <a href="/gallery" onClick={() => setIsMenuOpen(false)} className="w-full text-center hover:underline">
+    <a href="/khel" onClick={() => setIsMenuOpen(false)} className="w-1/2 text-center hover:underline">
+      Dastaan-E-Khel
+    </a>
+    <a href="/yaadein" onClick={() => setIsMenuOpen(false)} className="w-full text-center hover:underline">
       Dastaan-E-Yaadein
     </a>
     <a href="/team" onClick={() => setIsMenuOpen(false)} className="w-1/2 text-center hover:underline">
