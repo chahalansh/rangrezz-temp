@@ -72,8 +72,8 @@ export default function DastaanEHunar() {
   }
 
   // Calculate dimensions based on screen size
-  const bookWidth = isMobile ? 400 : 900
-  const bookHeight = isMobile ? 550 : 1000
+  const bookWidth = isMobile ? 300 : 1100
+  const bookHeight = isMobile ? 550 : 1200
 
   return (
     <div className="relative w-full bg-black overflow-hidden min-h-screen">
@@ -95,16 +95,23 @@ export default function DastaanEHunar() {
         {/* Title */}
         <div className={`relative mb-8 ${isMobile ? "mt-16" : "mt-32"}`}>
           <h1
-            className={`font-rye text-[#8B0000] text-center tracking-wider whitespace-nowrap transition-opacity duration-1000 ease-out ${
+            className={`font-rye text-[#8B0000] text-center tracking-wider transition-opacity duration-1000 ease-out ${
               fadeIn ? "opacity-100" : "opacity-0"
-            } ${isMobile ? "text-4xl" : "text-5xl md:text-[70px]"}`}
+            } ${isMobile ? "text-4xl px-4" : "text-5xl md:text-[70px] whitespace-nowrap"}`}
             style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.5)' }}
           >
             DASTAAN-E-HUNAR
           </h1>
          
         </div>
-
+    <div
+        className="relative"
+        style={{
+            perspective: '2500px',
+            transform: isMobile ? 'scale(1)' : 'scale(1.4)',
+            transformOrigin: 'top center',
+        }}
+    >
         {/* Book Container */}
         <div className={`relative flex flex-col items-center justify-center transition-opacity duration-1000 delay-500 ${fadeIn ? "opacity-100" : "opacity-0"} mb-12`}>
           
@@ -225,13 +232,8 @@ export default function DastaanEHunar() {
             Page {currentPage + 1} of {eventPosters.length + 2}
           </div>
         </div>
-
-        {/* Instructions */}
-        <div className={`text-amber-600 text-center text-xs md:text-sm mb-8 max-w-md px-4 transition-opacity duration-1000 delay-700 ${fadeIn ? "opacity-100" : "opacity-0"}`}>
-          <p>Click the edges of the book or use the buttons to flip pages</p>
-          {!isMobile && <p className="mt-1">You can also drag the corner of a page to flip it</p>}
-        </div>
-      </div>
+    </div>
+    </div>
     </div>
   )
 }
