@@ -63,16 +63,16 @@ export default function Rangmanch() {
             isMobile ? "mt‑8 pb‑[900px]" : ""
           }`}
         >
-          <div className="animate-marquee flex gap-6 w-max">
+          <div className="animate-marquee flex gap-0 w-max">
             {[1,2,3,4,5].map((i) => (
               <div key={i} className="flex-shrink-0 relative">
                 <img
-                  src="/images/frame.png"
+                  src="/images/framefinal.png"
                   alt={`frame ${i}`}
                   className={`object-contain ${
                     isMobile
                       ? "w-[580px] h-[800px]"
-                      : "w-[400px] h-[550px] md:w-[960px] md:h-[820px]"
+                      : "w-[400px] h-[550px] md:w-[860px] md:h-[580px]"
                   }`}
                 />
                 <div className="absolute inset-0 flex items-center justify-center p-8">
@@ -88,7 +88,7 @@ export default function Rangmanch() {
                   className={`object-contain ${
                     isMobile
                       ? "w-[580px] h-[800px]"
-                      : "w-[400px] h-[550px] md:w-[960px] md:h-[820px]"
+                      : "w-[400px] h-[550px] md:w-[860px] md:h-[580px]"
                   }`}
                 />
                 <div className="absolute inset-0 flex items-center justify-center p-8">

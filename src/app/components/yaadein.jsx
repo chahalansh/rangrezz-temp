@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState } from "react"
 
-export default function Rooh() {
+export default function Yaadein() {
   const [isMobile, setIsMobile] = useState(false);
 
   useEffect(() => {
@@ -40,21 +40,21 @@ export default function Rooh() {
           }`}
         >
           <h1
-            className={`font-rye text-[#8B0000] text-center tracking-wider md:mt-44 ${
+            className={`font-rye text-[#8B0000] text-center tracking-wider md:mt-28 ${
               isMobile ? "text-5xl" : "text-4xl md:text-[87px]"
             }`}
           >
-            ROOH-E-DAASTAN
+            DASTAAN-E-YAADEIN
           </h1>
 
           {/* Logo */}
-          <img
+          {/* <img
             src="/images/rangrezz logo.png"
             alt="rangrezz logo"
             className={`absolute right-[-180px] top-1/3 transform -translate-y-1/2 ${
               isMobile ? "w-24 h-24" : "w-16 h-16 md:w-60 md:h-60"
             }`}
-          />
+          /> */}
         </div>
 
         {/* Animated frames container */}
@@ -63,16 +63,16 @@ export default function Rooh() {
             isMobile ? "mt‑8 pb‑[900px]" : ""
           }`}
         >
-          <div className="animate-marquee flex gap-4 w-max">
+          <div className="animate-marquee flex gap-0 w-max">
             {[1,2,3,4,5].map((i) => (
               <div key={i} className="flex-shrink-0 relative">
                 <img
-                  src="/images/frame.png"
+                  src="/images/framefinal.png"
                   alt={`frame ${i}`}
                   className={`object-contain ${
                     isMobile
                       ? "w-[580px] h-[800px]"
-                      : "w-[400px] h-[550px] md:w-[750px] md:h-[820px]"
+                      : "w-[400px] h-[550px] md:w-[860px] md:h-[580px]"
                   }`}
                 />
                 <div className="absolute inset-0 flex items-center justify-center p-8">
@@ -88,7 +88,7 @@ export default function Rooh() {
                   className={`object-contain ${
                     isMobile
                       ? "w-[580px] h-[800px]"
-                      : "w-[400px] h-[550px] md:w-[750px] md:h-[820px]"
+                      : "w-[400px] h-[550px] md:w-[860px] md:h-[580px]"
                   }`}
                 />
                 <div className="absolute inset-0 flex items-center justify-center p-8">

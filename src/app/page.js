@@ -47,7 +47,7 @@ export default function Home() {
             <Raunak />
             <Khel />
             <Yaadein />
-            <Alfaaz />
+            {/* <Alfaaz /> */}
             <ContactUs />
             {/* <Map /> */}
             {/* <Footer /> */}
