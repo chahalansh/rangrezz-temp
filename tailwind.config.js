@@ -31,11 +31,19 @@ module.exports = {
         fadeInUp: {
           '0%': {opacity: '0', transform:'translateY(20px)'},
           '100%': {opacity: '1', transform: 'translateY(0)'},
-        }
+        },
+        puppetDance: {
+          '0%, 100%': { transform: 'translateX(0)' },
+          '25%': { transform: 'translateX(-10px) rotate(-2deg)' },
+          '50%': { transform: 'translateX(20px) rotate(2deg)' },
+          '75%': { transform: 'translateX(-10px) rotate(-1deg)' },
+        },
+
       },
       animation:{
         float: 'float 2s ease-in-out infinite',
         fadeInUp: 'fadeInUp 8s ease-out forwards',
+        puppetDance: 'puppetDance 4s ease-in-out infinite',
       }
     },
   },

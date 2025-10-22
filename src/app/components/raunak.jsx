@@ -251,6 +251,7 @@ export default function Raunak() {
             isMobile ? "mt-60" : ""
           }`}
         >
+            <div className="flex items-center justify-center gap-4">
           <h1
             className={`font-rye text-[#8B0000] text-center tracking-wider md:mt-28 ${
               isMobile ? "text-5xl" : "text-4xl md:text-[87px]"
@@ -258,6 +259,12 @@ export default function Raunak() {
           >
             DASTAAN-E-RAUNAK
           </h1>
+          <img
+      src="/images/puppets.png"
+      alt="puppets"
+      className="hidden lg:block h-50 xl:h-52 w-auto animate-puppetDance mt-20"
+    />
+    </div>
 
           {/* Logo */}
           {/* <img

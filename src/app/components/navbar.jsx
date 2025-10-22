@@ -194,6 +194,19 @@ const Navbar = () => {
     >
       Navigation
     </a>
+    <a href="/files/brochure.pdf"
+    target="_blank"
+    rel="noopener noreferrer"
+    onClick={() => setIsMenuOpen(false)} className="w-1/2 text-center hover:underline">
+    Brochure
+    </a>
+    <a href="/files/rulebook.pdf"
+    target="_blank"
+    rel="noopener noreferrer"
+    onClick={() => setIsMenuOpen(false)} className="w-1/2 text-center hover:underline">
+    RuleBook
+    </a>
+
   </div>
 )}
 
