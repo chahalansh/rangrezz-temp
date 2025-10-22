@@ -127,7 +127,7 @@ export default function Sur() {
       {/* Background image */}
       <div className="absolute inset-0 z-0">
         <img
-          src="/images/aboutusbg.png"
+          src="/images/aboutusbg - Copy.png"
           alt="rangmanch background"
           className="w-full h-full object-cover"
         />

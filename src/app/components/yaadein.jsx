@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState } from "react"
 
-export default function Yaadein() {
+export default function Rooh() {
   const [isMobile, setIsMobile] = useState(false);
 
   useEffect(() => {
@@ -21,7 +21,7 @@ export default function Yaadein() {
       {/* Background image */}
       <div className="absolute inset-0 z-0">
         <img
-          src="/images/aboutusbg.png"
+          src="/images/aboutusbg - Copy.png"
           alt="rangmanch background"
           className="w-full h-full object-cover"
         />
@@ -29,25 +29,25 @@ export default function Yaadein() {
 
       {/* Main content */}
       <div
-        className={`relative z-20 w-full h-screen flex flex-col items-center justify-start pt-12 ${
+        className={`relative z-20 w-full min-h-screen flex flex-col items-center justify-start pt-12 ${
           isMobile ? "pt-24" : ""
-        }`}
+        } h-auto min-h-screen`}  
       >
         {/* Title */}
         <div
           className={`relative mb-0 mt-15 md:mt-28 ${
-            isMobile ? "mt-40" : ""
+            isMobile ? "mt-60" : ""
           }`}
         >
           <h1
-            className={`font-rye text-[#8B0000] text-center tracking-wider ${
+            className={`font-rye text-[#8B0000] text-center tracking-wider md:mt-44 ${
               isMobile ? "text-5xl" : "text-4xl md:text-[87px]"
             }`}
           >
-            ROOH-E-DASTAAN
+            ROOH-E-DAASTAN
           </h1>
 
-          {/* Rangrezz logo */}
+          {/* Logo */}
           <img
             src="/images/rangrezz logo.png"
             alt="rangrezz logo"
@@ -59,19 +59,19 @@ export default function Yaadein() {
 
         {/* Animated frames container */}
         <div
-          className={`w-full pb-16 -mt-32 ${
-            isMobile ? "-mt-25 pb-24" : ""  // <-- moved frames up more on mobile
+          className={`w-full pb-16 mt-8 ${  /* changed margin-top so it doesn’t push too high */
+            isMobile ? "mt‑8 pb‑[900px]" : ""
           }`}
         >
           <div className="animate-marquee flex gap-4 w-max">
-            {[1, 2, 3, 4, 5].map((i) => (
+            {[1,2,3,4,5].map((i) => (
               <div key={i} className="flex-shrink-0 relative">
                 <img
                   src="/images/frame.png"
                   alt={`frame ${i}`}
                   className={`object-contain ${
                     isMobile
-                      ? "w-[580px] h-[800px]" // <-- increased frame size on mobile
+                      ? "w-[580px] h-[800px]"
                       : "w-[400px] h-[550px] md:w-[750px] md:h-[820px]"
                   }`}
                 />
@@ -80,15 +80,14 @@ export default function Yaadein() {
                 </div>
               </div>
             ))}
-
-            {[1, 2, 3, 4, 5].map((i) => (
-              <div key={`duplicate-${i}`} className="flex-shrink-0 relative">
+            {[1,2,3,4,5].map((i) => (
+              <div key={`dup-${i}`} className="flex-shrink-0 relative">
                 <img
                   src="/images/frame.png"
                   alt={`frame duplicate ${i}`}
                   className={`object-contain ${
                     isMobile
-                      ? "w-[580px] h-[800px]" // <-- increased frame size on mobile
+                      ? "w-[580px] h-[800px]"
                       : "w-[400px] h-[550px] md:w-[750px] md:h-[820px]"
                   }`}
                 />
