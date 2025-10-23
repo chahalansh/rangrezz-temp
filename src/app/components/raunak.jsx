@@ -259,11 +259,11 @@ export default function Raunak() {
           >
             DASTAAN-E-RAUNAK
           </h1>
-          <img
+          {/* <img
       src="/images/puppets.png"
       alt="puppets"
       className="hidden lg:block h-50 xl:h-52 w-auto animate-puppetDance mt-20"
-    />
+    /> */}
     </div>
 
           {/* Logo */}

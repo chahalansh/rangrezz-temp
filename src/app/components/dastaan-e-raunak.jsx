@@ -54,8 +54,9 @@ export default function DastaanERaunak() {
       >
         {/* Title */}
             <div className={`relative mb-0 mt-40 ${isMobile ? "mt-48" : "mt-40"}`}>
+              
             <h1
-                className={`font-rye text-[#8B0000] text-center tracking-wider whitespace-nowrap transition-opacity duration-1000 ease-out ${
+                className={`font-rye text-[#8B0000] text-center tracking-wider transition-opacity duration-1000 ease-out ${
                 fadeIn ? "opacity-100" : "opacity-0"
                 } ${isMobile ? "text-5xl" : "text-4xl md:text-[70px]"}`}
             >
@@ -63,14 +64,32 @@ export default function DastaanERaunak() {
             </h1>
 
             {/* Scene Board GIF to the right */}
-            <img
+            {/* <img
                 src="/images/Scene_board.gif"
                 alt="scene board"
                 className={isMobile 
                 ? "w-[100px] h-[150px] absolute left-[100%] top-1/2 -translate-y-1/2 transform rotate-[-15deg]"
                 : "w-[200px] h-[300px] absolute left-[110%] top-1/2 -translate-y-1/2 transform rotate-[-15deg]"
                 }
-            />
+            /> */}
+                      <img
+      src="/images/puppets.png"
+      alt="puppets"
+      // className="hidden lg:block h-50 xl:h-52 animate-puppetDance mt-20 w-[100px] h-[150px] absolute left-[100%] top-1/2 -translate-y-1/2"
+      className={isMobile 
+        ? "w-[100px] h-[150px] absolute left-[100%] top-1/2 -translate-y-1/2 transform rotate-[-15deg] animate-puppetDance"
+        : "w-[350px] h-[300px] absolute left-[100%] -top-6 rotate-[-15deg] animate-puppetDance"
+        }
+    />
+                          <img
+      src="/images/puppets.png"
+      alt="puppets"
+      // className="hidden lg:block h-50 xl:h-52 animate-puppetDance mt-20 w-[100px] h-[150px] absolute left-[100%] top-1/2 -translate-y-1/2"
+      className={isMobile 
+        ? "w-[100px] h-[150px] absolute left-[100%] top-1/2 -translate-y-1/2 transform rotate-[-15deg] animate-puppetDance"
+        : "w-[350px] h-[300px] absolute right-[100%] -top-6 rotate-[-15deg] animate-puppetDance"
+        }
+    />
             </div>
 
 

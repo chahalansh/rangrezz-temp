@@ -173,11 +173,11 @@ export default function Khel() {
     </h1>
 
     {/* Logo — visible only on large screens */}
-    <img
+    {/* <img
       src="/images/chai.png"
       alt="Chitkara Logo"
       className="hidden lg:block h-50 xl:h-52 w-auto animate-float mt-20"
-    />
+    /> */}
   </div>
 </div>
 

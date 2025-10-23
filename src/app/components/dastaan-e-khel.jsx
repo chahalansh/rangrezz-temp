@@ -51,7 +51,7 @@ export default function DastaanKhel() {
           }`}
         >
           <h1
-            className={`font-rye text-[#8B0000] text-center tracking-wider md:mt-28 whitespace-nowrap transition-opacity duration-1000 ease-out ${
+            className={`font-rye text-[#8B0000] text-center tracking-wider md:mt-22 whitespace-nowrap transition-opacity duration-1000 ease-out ${
               fadeIn ? "opacity-100" : "opacity-0"
             } ${isMobile ? "text-5xl" : "text-4xl md:text-[70px]"}`}
           >
@@ -61,7 +61,7 @@ export default function DastaanKhel() {
 
         {/* ✅ Three Static Frames in One Row with Fade-In Animation */}
           <div
-            className={`w-full flex justify-center items-center gap-8 mt-16 flex-wrap ${
+            className={`w-full flex justify-center items-center gap-8 mt-20 flex-wrap ${
               isMobile ? "flex-col gap-8" : "flex-row"
             }`}
           >
