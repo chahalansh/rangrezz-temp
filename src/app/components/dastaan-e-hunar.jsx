@@ -52,10 +52,10 @@ export default function DastaanEHunar() {
     window.addEventListener('resize', handleResize)
     handleResize()
 
-    const timer = setTimeout(() => setFadeIn(true), 200)
+    const timer = setTimeout(() => setFadeIn(true), 100)
 
     // Create audio element for page flip sound
-    audioRef.current = new Audio('data:audio/wav;base64,UklGRnoGAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQoGAACBhYqFbF1fdJivrJBhNjVgodDbq2EcBj+a2/LDciUFLIHO8tiJNwgZaLvt559NEAxQp+PwtmMcBjiR1/LMeSwFJHfH8N2QQAoUXrTp66hVFApGn+DyvmwhBSyAzvLZiTYIG2m98OScTgwNUKbj8LdjHAU2jtryz3oqBSh+zPLaizsKFlm48OF/MA4RVKzn8bFhGgU7k9n1xnMoBiiCzvLZiTcIG2m98OSbTgwNUKfi8bZjHAU3jtryz3oqBSh+zPLaizsKFlm48OF/MA4RVKzn8bFhGgU7k9n1xnMoBiiCzvLZiTcIG2m98OSbTgwNUKfi8bZjHAU3jtryz3oqBSh+zPLaizsKFlm48OF/MA4RVKzn8bFhGgU7k9n1xnMoBiiCzvLZiTcIG2m98OSbTgwNUKfi8bZjHAU3jtryz3oqBSh+zPLaizsKFlm48OF/MA4RVKzn8bFhGgU7k9n1xnMoBiiCzvLZiTcIG2m98OSbTgwNUKfi8bZjHAU3jtryz3oqBSh+zPLaizsKFlm48OF/MA4RVKzn8bFhGgU7k9n1xnMoBiiCzvLZiTcIG2m98OSbTgwNUKfi8bZjHAU3jtryz3oqBSh+zPLaizsKFlm48OF/MA4RVKzn8bFhGgU7k9n1xnMoBiiCzvLZiTcIG2m98OSbTgwNUKfi8bZjHAU3jtryz3oqBSh+zPLaizsKFlm48OF/MA4RVKzn8bFhGgU7k9n1xnMoBiiCzvLZiTcIG2m98OSbTgwNUKfi8bZjHAU3jtryz3oqBSh+zPLaizsKFlm48OF/MA4RVKzn8bFhGgU7k9n1xnMoBiiCzvLZiTcIG2m98OSbTgwNUKfi8bZjHAU3jtryz3oqBSh+zPLaizsKFlm48OF/MA4RVKzn8bFhGgU7k9n1xnMoBiiCzvLZiTcIG2m98OSbTgwNUKfi8bZjHAU3jtryz3oqBSh+zPLaizsKFlm48OF/MA4RVKzn8bFhGgU7k9n1xnMoBiiCzvLZiTcIG2m98OSbTgwNUKfi8bZjHAU3jtryz3oqBSh+zPLaizsKFlm48OF/MA4RVKzn8bFhGg==')
+    audioRef.current = new Audio('/files/book.mp3')
     audioRef.current.volume = 0.3
 
     return () => {
@@ -146,7 +146,7 @@ export default function DastaanEHunar() {
               maxShadowOpacity={0.5}
               mobileScrollSupport={true}
               onFlip={onFlip}
-              className="shadow-2xl"
+              className="shadow-xl"
               drawShadow={true}
               usePortrait={isMobile}
               startPage={0}
