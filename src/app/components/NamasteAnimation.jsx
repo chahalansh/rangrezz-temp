@@ -6,12 +6,18 @@
 //   const [isOpen, setIsOpen] = useState(false);
 
 //   useEffect(() => {
+//     // Trigger hands to join after 1 second
 //     const timer = setTimeout(() => setIsOpen(true), 1000);
 //     return () => clearTimeout(timer);
 //   }, []);
 
 //   return (
-//     <div className="relative w-full h-screen flex justify-center items-center bg-black overflow-hidden">
+//     <div 
+//     className="relative w-full h-screen flex justify-center items-center overflow-hidden bg-cover bg-center"
+//     style={{
+//       backgroundImage: "url('/images/Background.png')", // 👈 background image instead of black
+//     }}
+//   >
 //       {/* Left Hand */}
 //       <img
 //         src="/images/Hand 2.png"
@@ -19,8 +25,8 @@
 //         className={`absolute transition-transform duration-[3500ms] ease-in-out
 //           ${
 //             isOpen
-//               ? '-translate-x-[100vw] rotate-[-5deg]'
-//               : '-translate-x-[13vw] sm:-translate-x-[13w] md:-translate-x-[13vw] rotate-[-2deg]'
+//               ? '-translate-x-[13vw] sm:-translate-x-[13vw] md:-translate-x-[13vw] rotate-[-2deg]' // 👈 join center
+//               : '-translate-x-[100vw] rotate-[-5deg]' // 👈 start far left
 //           }
 //           w-[120px] sm:w-[180px] md:w-[280px] lg:w-[440px] xl:w-[540px]
 //           mt-[80px] sm:mt-[120px] md:mt-[160px] lg:mt-[180px]`}
@@ -37,8 +43,8 @@
 //         className={`absolute transition-transform duration-[3500ms] ease-in-out
 //           ${
 //             isOpen
-//               ? 'translate-x-[100vw] rotate-[5deg]'
-//               : 'translate-x-[13vw] sm:translate-x-[13vw] md:translate-x-[18vw] rotate-[2deg]'
+//               ? 'translate-x-[13vw] sm:translate-x-[13vw] md:translate-x-[19vw] rotate-[2deg]' // 👈 join center
+//               : 'translate-x-[100vw] rotate-[5deg]' // 👈 start far right
 //           }
 //           w-[120px] sm:w-[180px] md:w-[280px] lg:w-[440px] xl:w-[540px]
 //           mt-[80px] sm:mt-[120px] md:mt-[160px] lg:mt-[180px]`}
@@ -59,25 +65,39 @@
 import React, { useEffect, useState } from 'react';
 
 const NamasteAnimation = () => {
-  const [isOpen, setIsOpen] = useState(false);
+  const [phase, setPhase] = useState('apart'); // apart → join → open
 
   useEffect(() => {
-    // Trigger hands to join after 1 second
-    const timer = setTimeout(() => setIsOpen(true), 1000);
-    return () => clearTimeout(timer);
+    // Step 1: join hands after 1s
+    const joinTimer = setTimeout(() => setPhase('join'), 1000);
+
+    // Step 2: open hands again after 4.5s total
+    const openTimer = setTimeout(() => setPhase('open'), 5000);
+
+    return () => {
+      clearTimeout(joinTimer);
+      clearTimeout(openTimer);
+    };
   }, []);
 
   return (
-    <div className="relative w-full h-screen flex justify-center items-center bg-black overflow-hidden">
+    <div
+      className="relative w-full h-screen flex justify-center items-center overflow-hidden bg-cover bg-center"
+      style={{
+        backgroundImage: "url('/images/Background.png')", // 👈 background image
+      }}
+    >
       {/* Left Hand */}
       <img
         src="/images/Hand 2.png"
         alt="Left Hand"
         className={`absolute transition-transform duration-[3500ms] ease-in-out
           ${
-            isOpen
-              ? '-translate-x-[13vw] sm:-translate-x-[13vw] md:-translate-x-[13vw] rotate-[-2deg]' // 👈 join center
-              : '-translate-x-[100vw] rotate-[-5deg]' // 👈 start far left
+            phase === 'apart'
+              ? '-translate-x-[100vw] rotate-[-5deg]' // 👈 start far left
+              : phase === 'join'
+              ? '-translate-x-[13vw] sm:-translate-x-[13vw] md:-translate-x-[13vw] rotate-[-2deg]' // 👏 join at center
+              : '-translate-x-[100vw] rotate-[-5deg]' // 👋 open again
           }
           w-[120px] sm:w-[180px] md:w-[280px] lg:w-[440px] xl:w-[540px]
           mt-[80px] sm:mt-[120px] md:mt-[160px] lg:mt-[180px]`}
@@ -93,9 +113,11 @@ const NamasteAnimation = () => {
         alt="Right Hand"
         className={`absolute transition-transform duration-[3500ms] ease-in-out
           ${
-            isOpen
-              ? 'translate-x-[13vw] sm:translate-x-[13vw] md:translate-x-[19vw] rotate-[2deg]' // 👈 join center
-              : 'translate-x-[100vw] rotate-[5deg]' // 👈 start far right
+            phase === 'apart'
+              ? 'translate-x-[100vw] rotate-[5deg]' // 👈 start far right
+              : phase === 'join'
+              ? 'translate-x-[13vw] sm:translate-x-[13vw] md:translate-x-[19vw] rotate-[2deg]' // 👏 join at center
+              : 'translate-x-[100vw] rotate-[5deg]' // 👋 open again
           }
           w-[120px] sm:w-[180px] md:w-[280px] lg:w-[440px] xl:w-[540px]
           mt-[80px] sm:mt-[120px] md:mt-[160px] lg:mt-[180px]`}
