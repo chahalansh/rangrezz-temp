@@ -76,7 +76,7 @@ export default function DastaanKhel() {
                 <img
                   src="/images/khel_frame.png"
                   alt={`frame ${i}`}
-                  className={`object-contain rounded-2xl shadow-2xl ${
+                  className={`object-contain rounded-2xl shadow-2xl animate-marquee ${
                     isMobile
                       ? "w-[280px] h-[380px]"
                       : "w-[400px] h-[520px] md:w-[460px] md:h-[560px]"
