@@ -45,6 +45,7 @@ export default function DastaanEHunar() {
   const [fadeIn, setFadeIn] = useState(false)
   const [currentPage, setCurrentPage] = useState(0)
   const book = useRef()
+  const audioRef = useRef(null)
 
   useEffect(() => {
     const handleResize = () => setIsMobile(window.innerWidth <= 640)
@@ -53,14 +54,26 @@ export default function DastaanEHunar() {
 
     const timer = setTimeout(() => setFadeIn(true), 200)
 
+    // Create audio element for page flip sound
+    audioRef.current = new Audio('data:audio/wav;base64,UklGRnoGAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQoGAACBhYqFbF1fdJivrJBhNjVgodDbq2EcBj+a2/LDciUFLIHO8tiJNwgZaLvt559NEAxQp+PwtmMcBjiR1/LMeSwFJHfH8N2QQAoUXrTp66hVFApGn+DyvmwhBSyAzvLZiTYIG2m98OScTgwNUKbj8LdjHAU2jtryz3oqBSh+zPLaizsKFlm48OF/MA4RVKzn8bFhGgU7k9n1xnMoBiiCzvLZiTcIG2m98OSbTgwNUKfi8bZjHAU3jtryz3oqBSh+zPLaizsKFlm48OF/MA4RVKzn8bFhGgU7k9n1xnMoBiiCzvLZiTcIG2m98OSbTgwNUKfi8bZjHAU3jtryz3oqBSh+zPLaizsKFlm48OF/MA4RVKzn8bFhGgU7k9n1xnMoBiiCzvLZiTcIG2m98OSbTgwNUKfi8bZjHAU3jtryz3oqBSh+zPLaizsKFlm48OF/MA4RVKzn8bFhGgU7k9n1xnMoBiiCzvLZiTcIG2m98OSbTgwNUKfi8bZjHAU3jtryz3oqBSh+zPLaizsKFlm48OF/MA4RVKzn8bFhGgU7k9n1xnMoBiiCzvLZiTcIG2m98OSbTgwNUKfi8bZjHAU3jtryz3oqBSh+zPLaizsKFlm48OF/MA4RVKzn8bFhGgU7k9n1xnMoBiiCzvLZiTcIG2m98OSbTgwNUKfi8bZjHAU3jtryz3oqBSh+zPLaizsKFlm48OF/MA4RVKzn8bFhGgU7k9n1xnMoBiiCzvLZiTcIG2m98OSbTgwNUKfi8bZjHAU3jtryz3oqBSh+zPLaizsKFlm48OF/MA4RVKzn8bFhGgU7k9n1xnMoBiiCzvLZiTcIG2m98OSbTgwNUKfi8bZjHAU3jtryz3oqBSh+zPLaizsKFlm48OF/MA4RVKzn8bFhGgU7k9n1xnMoBiiCzvLZiTcIG2m98OSbTgwNUKfi8bZjHAU3jtryz3oqBSh+zPLaizsKFlm48OF/MA4RVKzn8bFhGgU7k9n1xnMoBiiCzvLZiTcIG2m98OSbTgwNUKfi8bZjHAU3jtryz3oqBSh+zPLaizsKFlm48OF/MA4RVKzn8bFhGg==')
+    audioRef.current.volume = 0.3
+
     return () => {
       clearTimeout(timer)
       window.removeEventListener('resize', handleResize)
     }
   }, [])
 
+  const playFlipSound = () => {
+    if (audioRef.current) {
+      audioRef.current.currentTime = 0
+      audioRef.current.play().catch(e => console.log('Audio play failed:', e))
+    }
+  }
+
   const onFlip = (e) => {
     setCurrentPage(e.data)
+    playFlipSound()
   }
 
   const nextPage = () => {
@@ -71,9 +84,10 @@ export default function DastaanEHunar() {
     book.current?.pageFlip()?.flipPrev()
   }
 
-  // Slightly increased dimensions for better vertical proportion
-  const bookWidth = isMobile ? 300 : 1100
-  const bookHeight = isMobile ? 650 : 1350 // Increased height
+  // Calculate dimensions based on screen size
+  // For mobile: single page view, for desktop: double page view
+  const bookWidth = isMobile ? 300 : 550
+  const bookHeight = isMobile ? 550 : 700
 
   return (
     <div className="relative w-full bg-black overflow-hidden min-h-screen">
@@ -102,137 +116,138 @@ export default function DastaanEHunar() {
           >
             DASTAAN-E-HUNAR
           </h1>
+         
         </div>
-
-        <div
-          className="relative"
-          style={{
-            perspective: '2600px',
+    <div
+        className="relative"
+        style={{
+            perspective: '2500px',
             transform: isMobile ? 'scale(1)' : 'scale(1.4)',
             transformOrigin: 'top center',
-          }}
-        >
-          {/* Book Container */}
-          <div className={`relative flex flex-col items-center justify-center transition-opacity duration-1000 delay-500 ${fadeIn ? "opacity-100" : "opacity-0"} mb-12`}>
-            
-            {/* FlipBook */}
-            <div className="relative" style={{ perspective: '2200px' }}>
-              <HTMLFlipBook
-                ref={book}
-                width={bookWidth}
-                height={bookHeight}
-                size="stretch"
-                minWidth={350}
-                maxWidth={1000}
-                minHeight={500}
-                maxHeight={1250} // increased maxHeight for proportional scaling
-                showCover={false}
-                flippingTime={1200}
-                style={{ margin: '0 auto' }}
-                maxShadowOpacity={0.5}
-                mobileScrollSupport={true}
-                onFlip={onFlip}
-                className="shadow-2xl"
-                drawShadow={true}
-                usePortrait={false}
-                startPage={0}
-              >
-                {/* Cover Page */}
-                <Page number="" pageTitle="">
-                  <div className="w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-amber-100 to-amber-200">
-                    <div className="text-center">
-                      <h2 className="text-4xl md:text-5xl font-serif text-amber-900 mb-4">
-                        DASTAAN-E-HUNAR
-                      </h2>
-                      <div className="w-24 h-1 bg-amber-900 mx-auto mb-4"></div>
-                      <p className="text-lg text-amber-800 italic">Event Chronicles</p>
-                      <div className="mt-8 text-amber-700">
-                        <p className="text-sm">Flip to explore</p>
-                        <p className="text-2xl mt-2">→</p>
-                      </div>
+        }}
+    >
+        {/* Book Container */}
+        <div className={`relative flex flex-col items-center justify-center  duration-1000 delay-500 ${fadeIn ? "opacity-100" : "opacity-0"} mb-12`}>
+          
+          {/* FlipBook */}
+          <div className="relative" style={{ perspective: '2000px' }}>
+            <HTMLFlipBook
+              ref={book}
+              width={bookWidth}
+              height={bookHeight}
+              size="stretch"
+              minWidth={300}
+              maxWidth={550}
+              minHeight={450}
+              maxHeight={1100}
+              showCover={true}
+              flippingTime={1200}
+              style={{ margin: '0 auto' }}
+              maxShadowOpacity={0.5}
+              mobileScrollSupport={true}
+              onFlip={onFlip}
+              className="shadow-2xl"
+              drawShadow={true}
+              usePortrait={isMobile}
+              startPage={0}
+            >
+              {/* Cover Page */}
+              <Page number="" pageTitle="">
+                <div className="w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-amber-100 to-amber-200">
+                  <div className="text-center">
+                    <h2 className="text-4xl md:text-5xl font-serif text-amber-900 mb-4">
+                       
+                      DASTAAN-E-HUNAR
+                    </h2>
+                    <div className="w-24 h-1 bg-amber-900 mx-auto mb-4"></div>
+                    <p className="text-lg text-amber-800 italic">Event Chronicles</p>
+                    <div className="mt-8 text-amber-700">
+                      <p className="text-sm">Flip to explore</p>
+                      <p className="text-2xl mt-2">→</p>
                     </div>
                   </div>
-                </Page>
+                </div>
+              </Page>
 
-                {/* Event Pages */}
-                {eventPosters.map((event, index) => (
-                  <Page key={event.id} number={index + 1} pageTitle={`PAGE HEADER - ${index + 1}`}>
-                    <div className="w-full h-full flex flex-col">
-                      {/* Placeholder for event poster image */}
-                      <div className="flex-1 overflow-hidden mb-6 bg-gradient-to-br from-amber-200 via-orange-200 to-red-200 flex items-center justify-center">
-                        <div className="text-center p-6">
-                          <div className="w-20 h-20 mx-auto mb-4 bg-amber-900/20 rounded-full flex items-center justify-center">
-                            <span className="text-4xl">🎭</span>
-                          </div>
-                          <h3 className="text-2xl font-serif text-amber-900 font-bold mb-2">
-                            {event.title}
-                          </h3>
-                          <p className="text-amber-800 text-sm mb-3 font-semibold">
-                            {event.date}
-                          </p>
-                          <p className="text-amber-700 text-sm italic">
-                            {event.description}
-                          </p>
-                          <div className="mt-6 text-xs text-amber-600">
-                            [Event Poster Image Will Go Here]
-                          </div>
+              {/* Event Pages */}
+              {eventPosters.map((event, index) => (
+                <Page key={event.id} number={index + 1} pageTitle={`PAGE HEADER - ${index + 1}`}>
+                  <div className="w-full h-full flex flex-col">
+                    {/* Placeholder for event poster image */}
+                    <div className="flex-1 overflow-hidden mb-6 bg-gradient-to-br from-amber-200 via-orange-200 to-red-200 flex items-center justify-center">
+                      <div className="text-center p-6">
+                        <div className="w-20 h-20 mx-auto mb-4 bg-amber-900/20 rounded-full flex items-center justify-center">
+                          <span className="text-4xl">🎭</span>
+                        </div>
+                        <h3 className="text-2xl font-serif text-amber-900 font-bold mb-2">
+                          {event.title}
+                        </h3>
+                        <p className="text-amber-800 text-sm mb-3 font-semibold">
+                          {event.date}
+                        </p>
+                        <p className="text-amber-700 text-sm italic">
+                          {event.description}
+                        </p>
+                        <div className="mt-6 text-xs text-amber-600">
+                          [Event Poster Image Will Go Here]
                         </div>
                       </div>
-                      
-                      {/* Description below image */}
-                      <div className="text-xs text-gray-700 leading-relaxed text-justify">
-                        <p>
-                          Lorem ipsum dolor sit amet, consectetur adipiscing elit. In cursus mollis nibh, non convallis ex 
-                          convallis eu. Suspendisse potenti. Aenean vitae pellentesque est. Integer non tristique quam. 
-                          Suspendisse rutrum, augue ac sollicitudin mollis, eros velit viverra metus, a venenatis tellus 
-                          tellus id magna. Aliquam ac nulla rhoncus, accumsan egestas sed, viverra enim. Pellentesque 
-                          non justo vel nibh sollicitudin pharetra suscipit ut ipsum. Lorem ipsum dolor sit amet, 
-                          consectetur adipiscing elit. In cursus mollis nibh, non convallis ex convallis eu. Suspendisse 
-                          potenti. Aenean vitae pellentesque est. Integer non tristique quam. Suspendisse rutrum, 
-                          augue ac sollicitudin mollis, eros velit viverra metus a venenatis tellus tellus id magna.
-                        </p>
-                      </div>
                     </div>
-                  </Page>
-                ))}
-
-                {/* Back Cover */}
-                <Page number="" pageTitle="">
-                  <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-amber-200 to-amber-100">
-                    <div className="text-center text-amber-900">
-                      <p className="text-2xl font-serif mb-2">Thank You</p>
-                      <p className="text-sm italic">End of Chronicle</p>
+                    
+                    {/* Lorem ipsum text below image */}
+                    <div className="text-xs text-gray-700 leading-relaxed text-justify">
+                      <p>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. In cursus mollis nibh, non convallis ex 
+                        convallis eu. Suspendisse potenti. Aenean vitae pellentesque est. Integer non tristique quam. 
+                        Suspendisse rutrum, augue ac sollicitudin mollis, eros velit viverra metus, a venenatis tellus 
+                        tellus id magna. Aliquam ac nulla rhoncus, accumsan egestas sed, viverra enim. Pellentesque 
+                        non justo vel nibh sollicitudin pharetra suscipit ut ipsum. Lorem ipsum dolor sit amet, 
+                        consectetur adipiscing elit. In cursus mollis nibh, non convallis ex convallis eu. Suspendisse 
+                        potenti. Aenean vitae pellentesque est. Integer non tristique quam. Suspendisse rutrum, 
+                        augue ac sollicitudin mollis, eros velit viverra metus a venenatis tellus tellus id magna.
+                      </p>
                     </div>
                   </div>
                 </Page>
-              </HTMLFlipBook>
-            </div>
+              ))}
 
-            {/* Navigation Buttons */}
-            <div className="flex gap-4 mt-8">
-              <button
-                onClick={prevPage}
-                disabled={currentPage === 0}
-                className="px-6 py-3 bg-amber-900 text-white rounded-lg hover:bg-amber-800 transition-colors disabled:opacity-50 disabled:cursor-not-allowed shadow-lg font-serif"
-              >
-                ← Previous
-              </button>
-              <button
-                onClick={nextPage}
-                disabled={currentPage >= eventPosters.length + 1}
-                className="px-6 py-3 bg-amber-900 text-white rounded-lg hover:bg-amber-800 transition-colors disabled:opacity-50 disabled:cursor-not-allowed shadow-lg font-serif"
-              >
-                Next →
-              </button>
-            </div>
+              {/* Back Cover */}
+              <Page number="" pageTitle="">
+                <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-amber-200 to-amber-100">
+                  <div className="text-center text-amber-900">
+                    <p className="text-2xl font-serif mb-2">Thank You</p>
+                    <p className="text-sm italic">End of Chronicle</p>
+                  </div>
+                </div>
+              </Page>
+            </HTMLFlipBook>
+          </div>
 
-            {/* Page Counter */}
-            <div className="mt-4 text-amber-400 text-sm">
-              Page {currentPage + 1} of {eventPosters.length + 2}
-            </div>
+          {/* Navigation Buttons */}
+          <div className="flex gap-4 mt-8">
+            <button
+              onClick={prevPage}
+              disabled={currentPage === 0}
+              className="px-6 py-3 bg-amber-900 text-white rounded-lg hover:bg-amber-800 transition-colors disabled:opacity-50 disabled:cursor-not-allowed shadow-lg font-serif"
+            >
+              ← Previous
+            </button>
+            <button
+              onClick={nextPage}
+              disabled={currentPage >= eventPosters.length + 1}
+              className="px-6 py-3 bg-amber-900 text-white rounded-lg hover:bg-amber-800 transition-colors disabled:opacity-50 disabled:cursor-not-allowed shadow-lg font-serif"
+            >
+              Next →
+            </button>
+          </div>
+
+          {/* Page Counter */}
+          <div className="mt-4 text-amber-400 text-sm">
+            Page {currentPage + 1} of {eventPosters.length + 2}
           </div>
         </div>
-      </div>
+    </div>
+    </div>
     </div>
   )
 }
