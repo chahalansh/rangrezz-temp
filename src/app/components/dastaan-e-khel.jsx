@@ -61,7 +61,7 @@ export default function DastaanKhel() {
 
         {/* ✅ Three Static Frames in One Row with Fade-In Animation */}
           <div
-            className={`w-full flex justify-center items-center gap-8 mt-20 flex-wrap ${
+            className={`w-full flex justify-center items-center gap-8 mt-20 ${
               isMobile ? "flex-col gap-8" : "flex-row"
             }`}
           >
@@ -76,7 +76,7 @@ export default function DastaanKhel() {
                 <img
                   src="/images/khel_frame.png"
                   alt={`frame ${i}`}
-                  className={`object-contain rounded-2xl shadow-2xl animate-marquee ${
+                  className={`object-contain rounded-2xl shadow-2xl ${
                     isMobile
                       ? "w-[280px] h-[380px]"
                       : "w-[400px] h-[520px] md:w-[460px] md:h-[560px]"
