@@ -1,11 +1,11 @@
 'use client'
 
 import React, { useEffect, useState } from "react"
-import Navbar from "../components/navbar" // ✅ Navbar import
+import Navbar from "../components/navbar" 
 
 export default function DastaanKhel() {
   const [isMobile, setIsMobile] = useState(false);
-  const [fadeIn, setFadeIn] = useState(false); // ✅ For animation
+  const [fadeIn, setFadeIn] = useState(false);
 
   useEffect(() => {
     const handleResize = () => {
