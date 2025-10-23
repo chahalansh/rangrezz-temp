@@ -86,8 +86,8 @@ export default function DastaanEHunar() {
 
   // Calculate dimensions based on screen size
   // For mobile: single page view, for desktop: double page view
-  const bookWidth = isMobile ? 300 : 550
-  const bookHeight = isMobile ? 550 : 700
+  const bookWidth = isMobile ? 300 : 600
+  const bookHeight = isMobile ? 550 : 800
 
   return (
     <div className="relative w-full bg-black overflow-hidden min-h-screen">
@@ -137,7 +137,7 @@ export default function DastaanEHunar() {
               height={bookHeight}
               size="stretch"
               minWidth={300}
-              maxWidth={550}
+              maxWidth={700}
               minHeight={450}
               maxHeight={1100}
               showCover={true}
