@@ -46,7 +46,7 @@ export default function ContactUs() {
                 <h1 className="font-rye text-2xl sm:text-4xl md:text-[87px] text-[#8B0000] text-center mb-4 sm:mb-6">
                   CONTACT US
                 </h1>
-                <div className="w-full mt-0 flex justify-center">
+                <div className="w-[115%] mt-0 flex justify-center">
                   <img
                     src="/images/contact_footer.png"
                     alt="contact footer"
@@ -90,7 +90,7 @@ export default function ContactUs() {
           </div>
 
         {/* Footer / bottom links */}
-        <div className="w-full py-6 font-sans">
+        <div className="w-full py-4 font-sans">
           <div className="max-w-6xl mx-auto text-center">
             <p className="text-black text-lg mb-4">
               © {new Date().getFullYear()} Rangrezz. All rights reserved.

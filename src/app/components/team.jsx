@@ -47,7 +47,7 @@ export default function Team() {
           }`}
         >
           <h1
-            className={`font-rye text-[#8B0000] text-center tracking-wider md:mt-4 whitespace-nowrap transition-opacity duration-1000 ease-out ${
+            className={`font-rye text-[#8B0000] text-center tracking-wider md:mt-4 transition-opacity duration-1000 ease-out ${
               fadeIn ? "opacity-100" : "opacity-0"
             } ${isMobile ? "text-4xl" : "text-3xl md:text-[70px]"}`}
           >
