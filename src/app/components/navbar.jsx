@@ -148,7 +148,7 @@ const Navbar = () => {
     style={{
       color: '#feeebe',
       width: '350px',
-      height: '350px',
+      height: '380px',
       position: 'absolute',
       top: '60px',  // adjust based on navbar height
       right: '1rem',  // align to right with some margin

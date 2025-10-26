@@ -90,21 +90,26 @@ export default function DastaanEHunar() {
   const bookHeight = isMobile ? 550 : 800
 
   return (
-    <div className="relative w-full bg-black overflow-hidden min-h-screen">
-      {/* Navbar */}
-      <Navbar />
+<div
+  className="relative w-full min-h-screen overflow-x-hidden bg-cover bg-center bg-no-repeat"
+  style={{
+    backgroundImage: "url('/images/aboutusbg - Copy.png')",
+  }}
+>
+  {/* Navbar */}
+  <Navbar />
 
       {/* Background */}
-      <div className="absolute inset-0 z-0">
+      {/* <div className="absolute inset-0 z-0">
         <img
           src="/images/aboutusbg - Copy.png"
           alt="background"
           className="w-full h-full object-cover"
         />
-      </div>
+      </div> */}
 
       {/* Main content */}
-      <div className={`relative z-20 w-full min-h-screen flex flex-col items-center justify-start ${isMobile ? "pt-24" : "pt-12"}`}>
+      <div className={`relative z-20 w-full min-h-screen flex flex-col items-center justify-start ${isMobile ? "pt-24" : "pt-12 pb-32"}`}>
         
         {/* Title */}
         <div className={`relative mb-8 ${isMobile ? "mt-16" : "mt-32"}`}>
@@ -242,7 +247,7 @@ export default function DastaanEHunar() {
           </div>
 
           {/* Page Counter */}
-          <div className="mt-4 text-amber-400 text-sm">
+          <div className="mt-4 text-[#8B0000]-400 text-sm">
             Page {currentPage + 1} of {eventPosters.length + 2}
           </div>
         </div>

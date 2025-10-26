@@ -39,21 +39,14 @@ export default function DastaanKhel() {
       </div>
 
       {/* Main content */}
-      <div
-        className={`relative z-20 w-full min-h-screen flex flex-col items-center justify-start pt-12 ${
-          isMobile ? "pt-24" : ""
-        }`}
-      >
+      <div className={`relative z-20 w-full min-h-screen flex flex-col items-center justify-start ${isMobile ? "pt-48" : "pt-12 pb-32"}`}>
         {/* Title */}
-        <div
-          className={`relative mb-0 mt-15 md:mt-28 ${
-            isMobile ? "mt-60" : ""
-          }`}
-        >
+        <div className={`relative mb-8 ${isMobile ? "mt-16" : "mt-32"}`}>
           <h1
-            className={`font-rye text-[#8B0000] text-center tracking-wider md:mt-22 whitespace-nowrap transition-opacity duration-1000 ease-out ${
+            className={`font-rye text-[#8B0000] text-center tracking-wider transition-opacity duration-1000 ease-out ${
               fadeIn ? "opacity-100" : "opacity-0"
-            } ${isMobile ? "text-5xl" : "text-4xl md:text-[70px]"}`}
+            } ${isMobile ? "text-4xl px-4" : "text-5xl md:text-[70px] whitespace-nowrap"}`}
+            style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.5)' }}
           >
             DASTAAN-E-KHEL
           </h1>
