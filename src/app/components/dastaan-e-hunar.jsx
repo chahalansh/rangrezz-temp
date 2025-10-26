@@ -8,7 +8,7 @@ import Navbar from "../components/navbar"
 const eventPosters = [
   { 
     id: 1, 
-    title: "DASTAAN‑E‑RANGMANCH", 
+    title: "DASTAAN‑E-RANGMANCH", 
     subtitle: "(Proscenium- Stage Play)",
     image: "/images/MajorEvents/fringe.png",
     description: "The grand tradition of proscenium theater comes alive in Dastaan-e-Rangmanch, where narratives unfold on the elevated stage. This classical form of theatrical expression combines elaborate set designs, professional lighting, and dramatic performances that transport audiences into different worlds. Our stage plays explore themes ranging from social commentary to historical epics, showcasing the depth of storytelling that only proscenium theater can deliver. Each production is meticulously crafted with attention to dialogue, character development, and visual spectacle, creating an immersive experience that resonates long after the curtains fall."
@@ -158,6 +158,7 @@ export default function DastaanEHunar() {
             perspective: '2500px',
             transform: isMobile ? 'scale(1)' : 'scale(1.4)',
             transformOrigin: 'top center',
+            
         }}
     >
         {/* Book Container */}
@@ -166,6 +167,7 @@ export default function DastaanEHunar() {
           {/* FlipBook */}
           <div className="relative" style={{ perspective: '2000px' }}>
             <HTMLFlipBook
+              key={isMobile ? 'mobile' : 'desktop'}
               ref={book}
               width={bookWidth}
               height={bookHeight}
@@ -204,37 +206,62 @@ export default function DastaanEHunar() {
               </Page>
 
               {/* Event Pages */}
-              {eventPosters.map((event, index) => (
-                <Page key={event.id} number={index + 1} pageTitle="">
-                  <div className="w-full h-full flex flex-col">
-                    {/* Event poster image */}
-                    <div className="flex-1 overflow-hidden mb-4 bg-white flex items-center justify-center">
-                      <img 
-                        src={event.image} 
-                        alt={event.title}
-                        className="w-full h-full object-contain"
-                        onError={(e) => {
-                          e.target.onerror = null;
-                          e.target.src = 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="400" height="300"%3E%3Crect fill="%23f0e6d2" width="400" height="300"/%3E%3Ctext x="50%25" y="50%25" text-anchor="middle" fill="%238B4513" font-size="16" font-family="serif"%3EImage Loading...%3C/text%3E%3C/svg%3E';
-                        }}
-                      />
-                    </div>
-                    
-                    {/* Event Title and Description */}
-                    <div className="mt-2">
-                      <h3 className="text-lg font-serif text-amber-900 font-bold text-center mb-1">
-                        {event.title}
-                      </h3>
-                      <p className="text-sm font-serif text-amber-800 text-center mb-3 italic">
-                        {event.subtitle}
-                      </p>
-                      <div className="text-xs text-gray-700 leading-relaxed text-justify">
-                        <p>{event.description}</p>
-                      </div>
-                    </div>
-                  </div>
-                </Page>
-              ))}
+              {isMobile
+  ? // 📱 MOBILE — poster + text together
+    eventPosters.map((event, index) => (
+      <Page key={event.id} number={index + 1} pageTitle="">
+        <div className="w-full h-full flex flex-col">
+          {/* Poster */}
+          <div className="flex-1 overflow-hidden mb-4 bg-white flex items-center justify-center">
+            <img 
+              src={event.image}
+              alt={event.title}
+              className="w-full h-full object-contain"
+            />
+          </div>
+
+          {/* Text */}
+          <div className="mt-2">
+            <h3 className="text-lg font-serif text-amber-900 font-bold text-center mb-1">
+              {event.title}
+            </h3>
+            <p className="text-sm font-serif text-amber-800 text-center mb-3 italic">
+              {event.subtitle}
+            </p>
+            <div className="text-xs text-gray-700 leading-relaxed text-justify">
+              <p>{event.description}</p>
+            </div>
+          </div>
+        </div>
+      </Page>
+    ))
+  : // 🖥️ DESKTOP — split poster and content on separate pages
+    eventPosters.flatMap((event, index) => [
+      <Page key={`${event.id}-poster`} number={index * 2 + 1} pageTitle="">
+        <div className="w-full h-full flex items-center justify-center bg-white">
+          <img
+            src={event.image}
+            alt={event.title}
+            className="w-full h-full object-contain"
+          />
+        </div>
+      </Page>,
+      <Page key={`${event.id}-text`} number={index * 2 + 2} pageTitle="">
+        <div className="w-full h-full flex flex-col justify-center p-6">
+          <h3 className="text-[20px] font-serif text-amber-900 font-bold text-center mt-4 whitespace-wrap px-4">
+            {event.title}
+          </h3>
+          <p className="text-sm font-serif text-amber-800 text-center mb-3 italic">
+            {event.subtitle}
+          </p>
+          <div className="text-xs text-gray-700 leading-relaxed text-justify">
+            <p>{event.description}</p>
+          </div>
+        </div>
+      </Page>,
+    ])
+}
+
 
               {/* Back Cover */}
               <Page number="" pageTitle="">
