@@ -116,7 +116,7 @@ export default function DastaanEHunar() {
   // Calculate dimensions based on screen size
   // For mobile: single page view, for desktop: double page view
   const bookWidth = isMobile ? 300 : 600
-  const bookHeight = isMobile ? 550 : 800
+  const bookHeight = isMobile ? 550 : 1000
 
   return (
 <div
