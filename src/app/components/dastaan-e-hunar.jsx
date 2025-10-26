@@ -4,14 +4,43 @@ import React, { useEffect, useState, useRef } from "react"
 import HTMLFlipBook from "react-pageflip"
 import Navbar from "../components/navbar"
 
-// Dummy event data - replace with your actual data later
+// Event data with specific headings and images
 const eventPosters = [
-  { id: 1, title: "Cultural Night 2024", date: "March 15, 2024", description: "An evening of traditional performances" },
-  { id: 2, title: "Art Exhibition", date: "April 22, 2024", description: "Showcasing student artwork" },
-  { id: 3, title: "Music Festival", date: "May 10, 2024", description: "A celebration of diverse musical talents" },
-  { id: 4, title: "Drama Competition", date: "June 5, 2024", description: "Inter-college theater performances" },
-  { id: 5, title: "Poetry Slam", date: "July 18, 2024", description: "Voices of the new generation" },
-  { id: 6, title: "Dance Extravaganza", date: "August 30, 2024", description: "Classical and contemporary fusion" },
+  { 
+    id: 1, 
+    title: "DASTAAN‑E‑RANGMANCH", 
+    subtitle: "(Proscenium- Stage Play)",
+    image: "/images/MajorEvents/fringe.png",
+    description: "The grand tradition of proscenium theater comes alive in Dastaan-e-Rangmanch, where narratives unfold on the elevated stage. This classical form of theatrical expression combines elaborate set designs, professional lighting, and dramatic performances that transport audiences into different worlds. Our stage plays explore themes ranging from social commentary to historical epics, showcasing the depth of storytelling that only proscenium theater can deliver. Each production is meticulously crafted with attention to dialogue, character development, and visual spectacle, creating an immersive experience that resonates long after the curtains fall."
+  },
+  { 
+    id: 2, 
+    title: "RANGMANCH-E-AWAAM", 
+    subtitle: "(Nukkad Natak-Street Play)",
+    image: "/images/MajorEvents/improv.png",
+    description: "Taking theater to the streets, Rangmanch-e-Awaam embodies the spirit of grassroots activism and social awareness. Street plays break down the barriers between performers and spectators, creating an intimate connection with the common people. These performances tackle pressing social issues, from education and health to justice and equality, using humor, satire, and powerful messaging to spark conversation and inspire change. Without elaborate sets or costumes, our artists rely on raw talent, energy, and conviction to deliver impactful performances in public spaces, making theater accessible to all."
+  },
+  { 
+    id: 3, 
+    title: "DASTAAN‑E‑SUR", 
+    subtitle: "-MUSICAL THEATRE",
+    image: "/images/MajorEvents/Musical.png",
+    description: "Where melody meets drama, Dastaan-e-Sur presents the enchanting world of musical theater. This harmonious blend of acting, singing, and dancing creates a multi-sensory experience that captivates audiences of all ages. From contemporary musicals to classical adaptations, our productions feature original compositions and beloved classics, bringing stories to life through the power of music. Each performance showcases the versatility of our talented ensemble, as they seamlessly transition between dialogue and song, creating emotional peaks and valleys that define the musical theater experience."
+  },
+  { 
+    id: 4, 
+    title: "ROOH-E-DASTAAN", 
+    subtitle: "- The Monologue Act",
+    image: "/images/MajorEvents/openmike.png",
+    description: "In the intimate space of Rooh-e-Dastaan, a single performer holds the stage, bearing their soul through the art of monologue. This purest form of theatrical expression strips away all distractions, leaving only the raw power of words and emotion. Our monologue performances explore the depths of human experience—from joy and triumph to despair and redemption. Each piece is a journey into the psyche of a character, offering audiences a window into lives, thoughts, and feelings that reflect our shared humanity. The monologue act demands exceptional skill, as performers must captivate audiences through voice, expression, and presence alone."
+  },
+  { 
+    id: 5, 
+    title: "DASTAAN-E-ALFAAZ", 
+    subtitle: "- OPEN MIC",
+    image: "/images/MajorEvents/standup.png",
+    description: "Dastaan-e-Alfaaz opens the stage to all voices, celebrating the democratic spirit of open mic performances. This platform welcomes poets, storytellers, comedians, and performers from all walks of life to share their unique perspectives and talents. From spoken word poetry that moves hearts to stand-up comedy that brings laughter, from personal narratives to social commentary, the open mic creates a vibrant tapestry of expression. It's a space where emerging artists find their voice, where established performers experiment with new material, and where audiences discover fresh talent. Every session is unpredictable, authentic, and electric with creative energy."
+  },
 ]
 
 const Page = React.forwardRef(({ children, number, pageTitle }, ref) => {
@@ -176,41 +205,32 @@ export default function DastaanEHunar() {
 
               {/* Event Pages */}
               {eventPosters.map((event, index) => (
-                <Page key={event.id} number={index + 1} pageTitle={`PAGE HEADER - ${index + 1}`}>
+                <Page key={event.id} number={index + 1} pageTitle="">
                   <div className="w-full h-full flex flex-col">
-                    {/* Placeholder for event poster image */}
-                    <div className="flex-1 overflow-hidden mb-6 bg-gradient-to-br from-amber-200 via-orange-200 to-red-200 flex items-center justify-center">
-                      <div className="text-center p-6">
-                        <div className="w-20 h-20 mx-auto mb-4 bg-amber-900/20 rounded-full flex items-center justify-center">
-                          <span className="text-4xl">🎭</span>
-                        </div>
-                        <h3 className="text-2xl font-serif text-amber-900 font-bold mb-2">
-                          {event.title}
-                        </h3>
-                        <p className="text-amber-800 text-sm mb-3 font-semibold">
-                          {event.date}
-                        </p>
-                        <p className="text-amber-700 text-sm italic">
-                          {event.description}
-                        </p>
-                        <div className="mt-6 text-xs text-amber-600">
-                          [Event Poster Image Will Go Here]
-                        </div>
-                      </div>
+                    {/* Event poster image */}
+                    <div className="flex-1 overflow-hidden mb-4 bg-white flex items-center justify-center">
+                      <img 
+                        src={event.image} 
+                        alt={event.title}
+                        className="w-full h-full object-contain"
+                        onError={(e) => {
+                          e.target.onerror = null;
+                          e.target.src = 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="400" height="300"%3E%3Crect fill="%23f0e6d2" width="400" height="300"/%3E%3Ctext x="50%25" y="50%25" text-anchor="middle" fill="%238B4513" font-size="16" font-family="serif"%3EImage Loading...%3C/text%3E%3C/svg%3E';
+                        }}
+                      />
                     </div>
                     
-                    {/* Lorem ipsum text below image */}
-                    <div className="text-xs text-gray-700 leading-relaxed text-justify">
-                      <p>
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. In cursus mollis nibh, non convallis ex 
-                        convallis eu. Suspendisse potenti. Aenean vitae pellentesque est. Integer non tristique quam. 
-                        Suspendisse rutrum, augue ac sollicitudin mollis, eros velit viverra metus, a venenatis tellus 
-                        tellus id magna. Aliquam ac nulla rhoncus, accumsan egestas sed, viverra enim. Pellentesque 
-                        non justo vel nibh sollicitudin pharetra suscipit ut ipsum. Lorem ipsum dolor sit amet, 
-                        consectetur adipiscing elit. In cursus mollis nibh, non convallis ex convallis eu. Suspendisse 
-                        potenti. Aenean vitae pellentesque est. Integer non tristique quam. Suspendisse rutrum, 
-                        augue ac sollicitudin mollis, eros velit viverra metus a venenatis tellus tellus id magna.
+                    {/* Event Title and Description */}
+                    <div className="mt-2">
+                      <h3 className="text-lg font-serif text-amber-900 font-bold text-center mb-1">
+                        {event.title}
+                      </h3>
+                      <p className="text-sm font-serif text-amber-800 text-center mb-3 italic">
+                        {event.subtitle}
                       </p>
+                      <div className="text-xs text-gray-700 leading-relaxed text-justify">
+                        <p>{event.description}</p>
+                      </div>
                     </div>
                   </div>
                 </Page>
