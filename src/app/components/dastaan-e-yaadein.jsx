@@ -50,7 +50,7 @@ export default function DastaanEYaadein() {
         {/* Title */}
             <div className={`relative mb-0 mt-40 ${isMobile ? "mt-48" : "mt-40"}`}>
             <h1
-                className={`font-rye text-[#8B0000] text-center tracking-wider whitespace-nowrap transition-opacity duration-1000 ease-out ${
+                className={`font-rye text-[#8B0000] text-center tracking-wider whitespace-wrap transition-opacity duration-1000 ease-out ${
                 fadeIn ? "opacity-100" : "opacity-0"
                 } ${isMobile ? "text-5xl" : "text-4xl md:text-[70px]"}`}
             >
