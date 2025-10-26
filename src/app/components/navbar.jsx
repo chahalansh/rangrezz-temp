@@ -35,7 +35,7 @@ const Navbar = () => {
               Home
             </a>
             <a
-              href="#about"
+              href="/#about"
               className="font-rye transition ease-in-out duration-300 transform hover:scale-110"
               style={{ color: '#feeebe' }}
             >
@@ -164,7 +164,7 @@ const Navbar = () => {
     <a href="/" onClick={() => setIsMenuOpen(false)} className="w-1/2 text-center hover:underline">
       Home
     </a>
-    <a href="#about" onClick={() => setIsMenuOpen(false)} className="w-1/2 text-center hover:underline">
+    <a href="/#about" onClick={() => setIsMenuOpen(false)} className="w-1/2 text-center hover:underline">
       About
     </a>
     <a href="/hunar" onClick={() => setIsMenuOpen(false)} className="w-full text-center hover:underline">
