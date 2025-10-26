@@ -138,7 +138,7 @@ export default function DastaanEHunar() {
       </div> */}
 
       {/* Main content */}
-      <div className={`relative z-20 w-full min-h-screen flex flex-col items-center justify-start ${isMobile ? "pt-24" : "pt-12 pb-32"}`}>
+      <div className={`relative z-20 w-full min-h-screen flex flex-col items-center justify-start ${isMobile ? "pt-24" : "pt-12 pb-34"}`}>
         
         {/* Title */}
         <div className={`relative mb-8 ${isMobile ? "mt-16" : "mt-32"}`}>
