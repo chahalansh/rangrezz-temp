@@ -41,18 +41,26 @@ export default function Team() {
         } h-auto min-h-screen`}
       >
         {/* Title */}
-        <div
-          className={`relative mb-0 mt-15 md:mt-28 ${
-            isMobile ? "mt-60" : ""
-          }`}
-        >
+        {/* Title */}
+        <div className={`relative mb-8 ${isMobile ? "mt-16" : "mt-32"}`}>
           <h1
-            className={`font-rye text-[#8B0000] text-center tracking-wider md:mt-4 transition-opacity duration-1000 ease-out ${
+            className={`font-rye text-[#8B0000] text-center tracking-wider transition-opacity duration-1000 ease-out ${
               fadeIn ? "opacity-100" : "opacity-0"
-            } ${isMobile ? "text-4xl" : "text-3xl md:text-[70px]"}`}
+            } ${isMobile ? "text-4xl px-4" : "text-5xl md:text-[70px] whitespace-nowrap"}`}
+            style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.5)' }}
           >
             THE FACES BEHIND RANGREZZ
           </h1>
+         
+        </div>
+
+        {/* Image Section - Team Member */}
+        <div className="relative w-full flex justify-center items-center mt-8 px-4">
+          <img
+            src="/images/Team/new_2025/neelam_mam_new.png"
+            alt="Team Member"
+            className={`transition-opacity duration-1000 ${fadeIn ? "opacity-100" : "opacity-0"} ${isMobile ? "w-4/5" : "w-3/5 md:w-1/2"} max-w-2xl`}
+          />
         </div>
       </div>
     </div>
