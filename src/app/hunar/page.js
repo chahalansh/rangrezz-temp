@@ -32,20 +32,7 @@ useEffect(() => {
   return (
     <>
       <main className="min-h-screen bg-black relative overflow-hidden">
-        {showAnimation ? (
-          // 🎬 Step 1: Show Namaste Animation
-          <NamasteAnimation />
-        ) : (
-          // 🌟 Step 2: Show the rest of the page after animation
-          <div
-            className="fade-in"
-            style={{
-              animation: 'fadeIn 1.5s ease-in forwards',
-            }}
-          >
           <DastaanEHunar />
-          </div>
-        )}
         </main>
         </>
       );
