@@ -6,8 +6,6 @@ import Navbar from "../components/navbar"
 export default function DastaanEYaadein() {
   const [isMobile, setIsMobile] = useState(false)
   const [fadeIn, setFadeIn] = useState(false)
-  const [currentFrame, setCurrentFrame] = useState(0)
-
 
   useEffect(() => {
     const handleResize = () => setIsMobile(window.innerWidth <= 640)
@@ -16,16 +14,13 @@ export default function DastaanEYaadein() {
 
     const timer = setTimeout(() => setFadeIn(true), 200)
 
-    const interval = setInterval(() => {
-      setCurrentFrame(prev => (prev + 1) % frames.length)
-    }, 6000)
-
     return () => {
       clearTimeout(timer)
-      clearInterval(interval)
       window.removeEventListener('resize', handleResize)
     }
   }, [])
+
+  const images = Array.from({ length: 12 }, (_, i) => `/images/yaadein/${i + 1}.png`)
 
   return (
     <div className="relative w-full bg-black overflow-hidden">
@@ -48,21 +43,42 @@ export default function DastaanEYaadein() {
         }`}
       >
         {/* Title */}
-            <div className={`relative mb-0 mt-40 ${isMobile ? "mt-48" : "mt-40"}`}>
-            <h1
-                className={`font-rye text-[#8B0000] text-center tracking-wider whitespace-wrap transition-opacity duration-1000 ease-out ${
-                fadeIn ? "opacity-100" : "opacity-0"
-                } ${isMobile ? "text-5xl" : "text-4xl md:text-[70px]"}`}
-            >
-                DASTAAN-E-YAADEIN
-            </h1>
-            </div>
-
-
-        {/* Image Section */}
-        <div className="relative w-full flex justify-center items-center mt-8 h-[700px] overflow-visible">
-
+        <div className={`relative mb-0 mt-40 ${isMobile ? "mt-48" : "mt-40"}`}>
+          <h1
+            className={`font-rye text-[#8B0000] text-center tracking-wider whitespace-wrap transition-opacity duration-1000 ease-out ${
+              fadeIn ? "opacity-100" : "opacity-0"
+            } ${isMobile ? "text-5xl" : "text-4xl md:text-[70px]"}`}
+          >
+            DASTAAN-E-YAADEIN
+          </h1>
         </div>
+
+{/* Image Slideshow Section */}
+<div className="relative w-full mt-12 overflow-hidden slideshow">
+  <div className="flex animate-scroll w-max">
+    {images.map((src, i) => (
+      <img
+        key={i}
+        src={src}
+        alt={`yaadein ${i + 1}`}
+        className="h-[55vh] w-auto flex-shrink-0 object-fill m-0 p-0"
+        draggable="false"
+      />
+    ))}
+    {images.map((src, i) => (
+      <img
+        key={`dup-${i}`}
+        src={src}
+        alt={`yaadein duplicate ${i + 1}`}
+        className="h-[55vh] w-auto flex-shrink-0 object-fill m-0 p-0"
+        draggable="false"
+      />
+    ))}
+  </div>
+
+  {/* Optional overlay fade on sides */}
+  <div className="absolute inset-0 bg-gradient-to-r from-black/10 via-transparent to-black/10 pointer-events-none" />
+</div>
       </div>
     </div>
   )
