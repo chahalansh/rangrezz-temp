@@ -350,6 +350,7 @@ const eventPosters = [
   },
 ]
 
+// Page component with forwardRef for react-pageflip library
 const Page = React.forwardRef(({ children, number, pageTitle }, ref) => {
   return (
     <div ref={ref} className="page bg-white shadow-2xl overflow-hidden relative">
@@ -381,34 +382,42 @@ export default function DastaanEHunar() {
   const [fadeIn, setFadeIn] = useState(false)
   const [currentPage, setCurrentPage] = useState(0)
   const [isLoading, setIsLoading] = useState(true)
-  const [videoEnded, setVideoEnded] = useState(false)
+  const [startFadeOut, setStartFadeOut] = useState(false)
   const book = useRef()
   const audioRef = useRef(null)
 
   useEffect(() => {
+    // Handle responsive design - detect mobile devices
     const handleResize = () => setIsMobile(window.innerWidth <= 640)
     window.addEventListener('resize', handleResize)
     handleResize()
 
+    // Fade in animation timer
     const timer = setTimeout(() => setFadeIn(true), 100)
 
-    // Create audio element for page flip sound
+    // Create audio element for page flip sound effect
     audioRef.current = new Audio('/files/book.mp3')
     audioRef.current.volume = 0.3
 
+    // Timer to start the fade-out animation (adjust timing to match your GIF duration)
+    const fadeOutTimer = setTimeout(() => {
+      setStartFadeOut(true)
+    }, 2500) // Start fading out after 2.5 seconds (adjust based on your GIF length)
+
+    // Timer to completely remove the loading screen after fade-out completes
+    const loadingTimer = setTimeout(() => {
+      setIsLoading(false)
+    }, 4000) // Remove after 4 seconds (2.5s + 1.5s fade duration)
+
     return () => {
       clearTimeout(timer)
+      clearTimeout(fadeOutTimer)
+      clearTimeout(loadingTimer)
       window.removeEventListener('resize', handleResize)
     }
   }, [])
 
-  const handleVideoEnd = () => {
-    setVideoEnded(true)
-    setTimeout(() => {
-      setIsLoading(false)
-    }, 500)
-  }
-
+  // Play page flip sound effect
   const playFlipSound = () => {
     if (audioRef.current) {
       audioRef.current.currentTime = 0
@@ -416,11 +425,13 @@ export default function DastaanEHunar() {
     }
   }
 
+  // Handle page flip event
   const onFlip = (e) => {
     setCurrentPage(e.data)
     playFlipSound()
   }
 
+  // Navigation functions for flipbook
   const nextPage = () => {
     book.current?.pageFlip()?.flipNext()
   }
@@ -441,23 +452,18 @@ export default function DastaanEHunar() {
         backgroundImage: "url('/images/aboutusbg - Copy.png')",
       }}
     >
-      {/* Loading Animation */}
+      {/* Loading Animation - GIF that plays once with fade-out effect */}
       {isLoading && (
         <div 
-          className={`fixed inset-0 bg-black flex items-center justify-center transition-opacity duration-500 ${
-            videoEnded ? 'opacity-0' : 'opacity-100'
+          className={`fixed inset-0 bg-black flex items-center justify-center z-[100000] transition-opacity duration-[1500ms] ${
+            startFadeOut ? 'opacity-0' : 'opacity-100'
           }`}
-          style={{ zIndex: 100000 }}
         >
-          <video
-            autoPlay
-            muted
-            playsInline
-            onEnded={handleVideoEnd}
+          <img
+            src="/images/4.gif"
+            alt="Loading animation"
             className="w-full h-full object-cover"
-          >
-            <source src="/images/loading_animation_dastaan-e-raunak.mp4" type="video/mp4" />
-          </video>
+          />
         </div>
       )}
 
@@ -467,7 +473,7 @@ export default function DastaanEHunar() {
       {/* Main content */}
       <div className={`relative z-20 w-full min-h-screen flex flex-col items-center justify-start ${isMobile ? "pt-24" : "pt-12 pb-34"}`}>
         
-        {/* Title */}
+        {/* Page Title */}
         <div className={`relative mb-8 ${isMobile ? "mt-16" : "mt-32"}`}>
           <h1
             className={`font-rye text-[#8B0000] text-center tracking-wider transition-opacity duration-1000 ease-out ${
@@ -479,6 +485,7 @@ export default function DastaanEHunar() {
           </h1>
         </div>
 
+        {/* Book container with 3D perspective */}
         <div
           className="relative"
           style={{
@@ -487,10 +494,10 @@ export default function DastaanEHunar() {
             transformOrigin: 'top center',
           }}
         >
-          {/* Book Container */}
+          {/* Flipbook wrapper with fade-in animation */}
           <div className={`relative flex flex-col items-center justify-center duration-1000 delay-500 ${fadeIn ? "opacity-100" : "opacity-0"} mb-12`}>
             
-            {/* FlipBook */}
+            {/* HTMLFlipBook component */}
             <div className="relative" style={{ perspective: '2000px' }}>
               <HTMLFlipBook
                 key={isMobile ? 'mobile' : 'desktop'}
@@ -521,8 +528,8 @@ export default function DastaanEHunar() {
                         DASTAAN-E-HUNAR
                       </h2>
                       <div className="w-24 h-1 bg-amber-900 mx-auto mb-4"></div>
-                      <p classx e="text-lg text-amber-800 italic">Event Chronicles</p>
-                      <div class  e="mt-8 text-amber-700">
+                      <p className="text-lg text-amber-800 italic">Event Chronicles</p>
+                      <div className="mt-8 text-amber-700">
                         <p className="text-sm">Flip to explore</p>
                         <p className="text-2xl mt-2">→</p>
                       </div>
@@ -530,13 +537,13 @@ export default function DastaanEHunar() {
                   </div>
                 </Page>
 
-                {/* Event Pages */}
+                {/* Event Pages - Different layouts for mobile and desktop */}
                 {isMobile
-                  ? // 📱 MOBILE — poster + text together
+                  ? // 📱 MOBILE — poster + text together on same page
                     eventPosters.map((event, index) => (
                       <Page key={event.id} number={index + 1} pageTitle="">
                         <div className="w-full h-full flex flex-col">
-                          {/* Poster */}
+                          {/* Event Poster */}
                           <div className="flex-1 overflow-hidden mb-4 bg-white flex items-center justify-center">
                             <img 
                               src={event.image}
@@ -545,7 +552,7 @@ export default function DastaanEHunar() {
                             />
                           </div>
 
-                          {/* Text */}
+                          {/* Event Details */}
                           <div className="mt-2">
                             <h3 className="text-lg font-serif text-amber-900 font-bold text-center mb-1">
                               {event.title}
@@ -560,8 +567,9 @@ export default function DastaanEHunar() {
                         </div>
                       </Page>
                     ))
-                  : // 🖥️ DESKTOP — split poster and content on separate pages
+                  : // 🖥️ DESKTOP — split poster and content on separate pages (facing pages)
                     eventPosters.flatMap((event, index) => [
+                      // Left page - Event poster
                       <Page key={`${event.id}-poster`} number={index * 2 + 1} pageTitle="">
                         <div className="w-full h-full flex items-center justify-center bg-white">
                           <img
@@ -571,6 +579,7 @@ export default function DastaanEHunar() {
                           />
                         </div>
                       </Page>,
+                      // Right page - Event details
                       <Page key={`${event.id}-text`} number={index * 2 + 2} pageTitle="">
                         <div className="w-full h-full flex flex-col justify-center p-6">
                           <h3 className="text-[20px] font-serif text-amber-900 font-bold text-center mt-4 whitespace-wrap px-4">
@@ -618,7 +627,7 @@ export default function DastaanEHunar() {
             </div>
 
             {/* Page Counter */}
-            <div className="mt-4 text-[#8B0000]-400 text-sm">
+            <div className="mt-4 text-[#8B0000] text-sm">
               Page {currentPage + 1} of {eventPosters.length + 2}
             </div>
           </div>
