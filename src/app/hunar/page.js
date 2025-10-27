@@ -29,6 +29,7 @@ useEffect(() => {
 
   return () => clearTimeout(timer);
 }, []);
+
   return (
     <>
       <main className="min-h-screen bg-black relative overflow-hidden">
