@@ -46,7 +46,7 @@ const Navbar = () => {
               className="font-rye transition ease-in-out duration-300 transform hover:scale-110"
               style={{ color: '#feeebe' }}
             >
-              Dastaan-E-Hunar
+              Dastaan-E-Tamasha
             </a>
             <a
               href="/raunak"
@@ -168,7 +168,7 @@ const Navbar = () => {
       About
     </a>
     <a href="/hunar" onClick={() => setIsMenuOpen(false)} className="w-full text-center hover:underline">
-      Dastaan-E-Hunar
+      Dastaan-E-Tamasha
     </a>
     <a href="/raunak" onClick={() => setIsMenuOpen(false)} className="w-1/2 text-center hover:underline">
       Dastaan-E-Raunak
