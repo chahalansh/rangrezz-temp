@@ -45,11 +45,11 @@ const CurtainAnimation = ({ onStart, onFinished }) => {
       <div className={textFadeClass}>
         <div className="flex flex-col items-center space-y-4">
           <img
-            src="/images/logos/chitkara.png"
+            src="/icons/chitkara.png"
             alt="Chitkara University Logo"
-            className="w-20 h-20 sm:w-60 sm:h-60"
+            className="w-120 h-20 sm:w-160 sm:h-60"
           />
-          <h1 className="text-xl sm:text-[80px] sm:leading-[1.1] font-bold">CHITKARA UNIVERSITY</h1>
+          {/* <h1 className="text-xl sm:text-[80px] sm:leading-[1.1] font-bold">CHITKARA UNIVERSITY</h1> */}
           <p className="mt-4 text-candle sm:text-[90.8px] tracking-widest font-rye">PRESENTS</p>
         </div>
       </div>
