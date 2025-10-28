@@ -26,6 +26,7 @@ export default function DastaanKhel() {
 
   return (
     <div className="relative w-full bg-black overflow-hidden">
+      
       {/* ✅ Navbar */}
       <Navbar />
 

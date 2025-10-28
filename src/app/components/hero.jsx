@@ -67,7 +67,7 @@ export default function Hero() {
           />
           <div className="absolute top-[25%] w-full flex flex-col items-center justify-center gap-8 text-center">
             <a
-              href="/files/brochure.pdf"
+              href="/files/brouchure1.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="text-black font-rye text-xs sm:text-sm md:text-[25px] hover:underline"
@@ -75,7 +75,7 @@ export default function Hero() {
               Brochure
             </a>
             <a
-              href="/files/rules.pdf"
+              href="/files/rulebook.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="text-black font-rye text-xs sm:text-sm md:text-[25px] hover:underline"
