@@ -58,7 +58,7 @@ export default function Hero() {
       </div>
 
       {/* Wooden Planks only on large screens */}
-      <div className="hidden lg:flex absolute top-3 right-2 sm:right-10 z-30 flex-col items-center">
+      <div className="hidden lg:flex absolute top-1 right-2 sm:-right-5 z-30 flex-col items-center">
         <div className="relative w-52 h-58 sm:w-44 sm:h-36 md:w-[540px] md:h-[540px]">
           <img
             src="/images/wooden planks.png"

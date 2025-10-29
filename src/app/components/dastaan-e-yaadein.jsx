@@ -245,7 +245,7 @@ export default function DastaanEYaadein() {
 
         {/* 1️⃣ Section */}
         <div className="relative w-full mt-12 overflow-hidden slideshow">
-          <div className="flex animate-scroll w-max">
+          <div className="flex animate-scroll-right w-max">
             {images.concat(images).map((src, i) => (
               <img
                 key={i}
@@ -261,7 +261,7 @@ export default function DastaanEYaadein() {
 
         {/* 2️⃣ Section */}
         <div className="relative w-full mt-12 overflow-hidden slideshow">
-          <div className="flex animate-scroll w-max">
+          <div className="flex animate-scroll-left w-max">
             {images17.concat(images17).map((src, i) => (
               <img
                 key={i}
@@ -277,7 +277,7 @@ export default function DastaanEYaadein() {
 
         {/* 3️⃣ Section */}
         <div className="relative w-full mt-12 overflow-hidden slideshow">
-          <div className="flex animate-scroll w-max">
+          <div className="flex animate-scroll-right w-max">
             {images18.concat(images18).map((src, i) => (
               <img
                 key={i}
@@ -293,7 +293,7 @@ export default function DastaanEYaadein() {
 
         {/* 4️⃣ Section */}
         <div className="relative w-full mt-12 overflow-hidden slideshow">
-          <div className="flex animate-scroll w-max">
+          <div className="flex animate-scroll-left w-max">
             {images19.concat(images19).map((src, i) => (
               <img
                 key={i}
