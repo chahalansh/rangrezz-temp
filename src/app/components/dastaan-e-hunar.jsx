@@ -481,7 +481,7 @@ export default function DastaanEHunar() {
             } ${isMobile ? "text-4xl px-4" : "text-5xl md:text-[70px] whitespace-nowrap"}`}
             style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.5)' }}
           >
-            DASTAAN-E-HUNAR
+            DASTAAN-E-TAMASHA
           </h1>
 
         </div>
@@ -525,11 +525,11 @@ export default function DastaanEHunar() {
                 <Page number="" pageTitle="">
                   <div className="w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-amber-100 to-amber-200">
                     <div className="text-center">
-                      <h2 className="text-4xl md:text-5xl font-serif text-amber-900 mb-4">
-                        DASTAAN-E-HUNAR
+                      <h2 className="text-4xl md:text-4xl font-rye text-amber-900 mb-4">
+                        DASTAAN-E-TAMASHA
                       </h2>
                       <div className="w-24 h-1 bg-amber-900 mx-auto mb-4"></div>
-                      <p className="text-lg text-amber-800 italic">Event Chronicles</p>
+                      {/* <p className="text-lg text-amber-800 italic">Event Chronicles</p> */}
                       <div className="mt-8 text-amber-700">
                         <p className="text-sm">Flip to explore</p>
                         <p className="text-2xl mt-2">→</p>
