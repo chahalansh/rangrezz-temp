@@ -779,6 +779,11 @@ export default function DastaanEHunar() {
   const bookWidth = isMobile ? 300 : 600
   const bookHeight = isMobile ? 550 : 1000
 
+  // Calculate total pages for desktop and mobile
+  const totalPages = isMobile 
+    ? eventPosters.length + 2  // Mobile: 1 cover + events + 1 back cover
+    : (eventPosters.length * 2) + 2  // Desktop: 1 cover + (events × 2) + 1 back cover
+
   return (
     <div
       className="relative w-full min-h-screen overflow-x-hidden bg-cover bg-center bg-no-repeat"
@@ -874,8 +879,8 @@ export default function DastaanEHunar() {
                     eventPosters.map((event, index) => (
                       <Page key={event.id} number={index + 1} pageTitle="">
                         <div className="w-full h-full flex flex-col">
-                          {/* Event Poster */}
-                          <div className="flex-1 overflow-hidden mb-4 bg-white flex items-center justify-center">
+                          {/* Event Poster - Increased size */}
+                          <div className="flex-[2] overflow-hidden mb-3 bg-white flex items-center justify-center">
                             <img 
                               src={event.image}
                               alt={event.title}
@@ -884,24 +889,24 @@ export default function DastaanEHunar() {
                           </div>
 
                           {/* Event Details */}
-                          <div className="mt-2">
-                            <h3 className="text-lg font-serif text-amber-900 font-bold text-center mb-1">
+                          <div className="flex-1 flex flex-col">
+                            <h3 className="text-base font-serif text-amber-900 font-bold text-center mb-1">
                               {event.title}
                             </h3>
-                            <p className="text-sm font-serif text-amber-800 text-center mb-3 italic">
+                            <p className="text-xs font-serif text-amber-800 text-center mb-2 italic">
                               {event.subtitle}
                             </p>
-                            <div className="text-xs text-gray-700 leading-relaxed text-justify mb-3">
+                            <div className="text-[10px] text-gray-700 leading-relaxed text-justify mb-2 flex-1 overflow-hidden">
                               <p>{event.description}</p>
                             </div>
                             
                             {/* Register Button for Mobile */}
-                            <div className="flex justify-center mt-4">
+                            <div className="flex justify-center mt-2">
                               <a
                                 href="https://paym.chitkara.edu.in/rangrezz-2025"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="bg-[#8B0000] text-white px-6 py-2 rounded-lg font-semibold shadow-lg hover:bg-red-700 text-sm"
+                                className="bg-[#8B0000] text-white px-5 py-2 rounded-lg font-semibold shadow-lg hover:bg-red-700 text-xs"
                               >
                                 Register Now
                               </a>
@@ -976,7 +981,7 @@ export default function DastaanEHunar() {
               </button>
               <button
                 onClick={nextPage}
-                disabled={currentPage >= eventPosters.length + 1}
+                disabled={currentPage >= totalPages - 1}
                 className="px-6 py-3 bg-amber-900 text-white rounded-lg hover:bg-amber-800 transition-colors disabled:opacity-50 disabled:cursor-not-allowed shadow-lg font-serif"
               >
                 Next →
@@ -985,7 +990,7 @@ export default function DastaanEHunar() {
 
             {/* Page Counter */}
             <div className="mt-4 text-[#8B0000] text-sm">
-              Page {currentPage + 1} of {eventPosters.length + 2}
+              Page {currentPage + 1} of {totalPages}
             </div>
           </div>
         </div>
