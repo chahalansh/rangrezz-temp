@@ -110,6 +110,7 @@ import React, { useEffect, useState } from "react"
 
 export default function Khel() {
   const [isMobile, setIsMobile] = useState(false);
+  const [isPaused, setIsPaused] = useState(false);
 
   useEffect(() => {
     const handleResize = () => {
@@ -140,83 +141,93 @@ export default function Khel() {
         } h-auto min-h-screen`}  
       >
         {/* Title */}
-        {/* <div
-          className={`relative mb-0 mt-15 md:mt-28 ${
-            isMobile ? "mt-60" : ""
-          }`}
+        <div
+          className={`relative mb-0 mt-15 md:mt-28 ${isMobile ? "mt-60" : ""}`}
         >
-          <h1
-            className={`font-rye text-[#8B0000] text-center tracking-wider md:mt-28 ${
-              isMobile ? "text-5xl" : "text-4xl md:text-[87px]"
-            }`}
-          >
-            DASTAAN-E-KHEL
-          </h1>
-
+          <div className="flex items-center justify-center gap-4">
+            <h1
+              className={`font-rye text-[#8B0000] text-center tracking-wider md:mt-28 ${
+                isMobile ? "text-5xl" : "text-4xl md:text-[87px]"
+              }`}
+            >
+              DASTAAN-E-KHEL
+            </h1>
+          </div>
         </div>
- */}
-
- {/* Title */}
-<div
-  className={`relative mb-0 mt-15 md:mt-28 ${
-    isMobile ? "mt-60" : ""
-  }`}
->
-  <div className="flex items-center justify-center gap-4">
-    {/* Heading text */}
-    <h1
-      className={`font-rye text-[#8B0000] text-center tracking-wider md:mt-28 ${
-        isMobile ? "text-5xl" : "text-4xl md:text-[87px]"
-      }`}
-    >
-      DASTAAN-E-KHEL
-    </h1>
-
-    {/* Logo — visible only on large screens */}
-    {/* <img
-      src="/images/chai.png"
-      alt="Chitkara Logo"
-      className="hidden lg:block h-50 xl:h-52 w-auto animate-float mt-20"
-    /> */}
-  </div>
-</div>
 
         {/* Animated frames container */}
         <div
-          className={`w-full pb-16 mt-8 ${  /* changed margin-top so it doesn’t push too high */
-            isMobile ? "mt‑8 pb‑[900px]" : ""
+          className={`w-full pb-16 mt-8 ${
+            isMobile ? "mt-8 pb-[900px]" : ""
           }`}
         >
-          <div className="animate-marquee flex gap-0 w-max">
-            {[1,2,3,4,5].map((i) => (
-              <div key={i} className="flex-shrink-0 relative">
+          <div
+            className={`flex gap-0 w-max animate-marquee ${
+              isPaused ? "paused" : ""
+            }`}
+          >
+            {[1, 2, 3, 4, 5].map((i) => (
+              <div
+                key={i}
+                className="flex-shrink-0 relative group cursor-pointer"
+                onMouseEnter={() => setIsPaused(true)}
+                onMouseLeave={() => setIsPaused(false)}
+              >
+                {/* Frame Image */}
                 <img
                   src="/images/framefinal.png"
                   alt={`frame ${i}`}
-                  className={`object-contain ${
+                  className={`object-contain transition-transform duration-300 group-hover:scale-105 ${
                     isMobile
                       ? "w-[460px] h-[640px]"
                       : "w-[400px] h-[550px] md:w-[860px] md:h-[580px]"
                   }`}
                 />
-                <div className="absolute inset-0 flex items-center justify-center p-8">
-                  {/* Optional frame content */}
+
+                {/* Hover Overlay + Button */}
+                <div
+                  className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+                >
+                  <a
+                    href="https://paym.chitkara.edu.in/rangrezz-2025"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="bg-[#8B0000] text-white px-6 py-3 rounded-lg font-semibold shadow-lg hover:bg-red-700"
+                  >
+                    Register Now
+                  </a>
                 </div>
               </div>
             ))}
-            {[1,2,3,4,5].map((i) => (
-              <div key={`dup-${i}`} className="flex-shrink-0 relative">
+
+            {[1, 2, 3, 4, 5].map((i) => (
+              <div
+                key={`dup-${i}`}
+                className="flex-shrink-0 relative group cursor-pointer"
+                onMouseEnter={() => setIsPaused(true)}
+                onMouseLeave={() => setIsPaused(false)}
+              >
                 <img
                   src="/images/frame.png"
                   alt={`frame duplicate ${i}`}
-                  className={`object-contain ${
+                  className={`object-contain transition-transform duration-300 group-hover:scale-105 ${
                     isMobile
                       ? "w-[460px] h-[640px]"
                       : "w-[400px] h-[550px] md:w-[860px] md:h-[580px]"
                   }`}
                 />
-                <div className="absolute inset-0 flex items-center justify-center p-8">
-                  {/* Optional frame content */}
+
+                <div
+                  className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+                >
+                  <a
+                    href="https://paym.chitkara.edu.in/rangrezz-2025"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="bg-[#8B0000] text-white px-6 py-3 rounded-lg font-semibold shadow-lg hover:bg-red-700"
+                  >
+                    Register Now
+                  </a>
                 </div>
               </div>
             ))}
