@@ -640,10 +640,12 @@
 // }
 
 
+
 'use client'
 
 import React, { useEffect, useState, useRef } from "react"
 import HTMLFlipBook from "react-pageflip"
+import Navbar from "../components/navbar"
 
 // Event data with specific headings and images
 const eventPosters = [
@@ -805,6 +807,9 @@ export default function DastaanEHunar() {
           />
         </div>
       )}
+
+      {/* Navbar */}
+      <Navbar />
 
       {/* Main content */}
       <div className={`relative z-20 w-full min-h-screen flex flex-col items-center justify-start ${isMobile ? "pt-24" : "pt-12 pb-34"}`}>
