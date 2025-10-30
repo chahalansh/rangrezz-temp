@@ -247,36 +247,68 @@ export default function Team() {
     };
   }, []);
 
-  // Team data for reuse
+  // Core team data
   const teamMembers = [
     {
       title: "Chancellor, Chitkara University",
       name: "Dr. Ashok K Chitkara",
-      img: "/images/Team/new_2025/neelam_mam_new.png",
-      instagram: "https://www.instagram.com/neelamverma_11/",
-      linkedin: "https://www.linkedin.com/in/dr-neelam-verma-43581a79/",
+      img: "/images/Team/new_2025/ashoksir.jpeg",
+      linkedin: "https://www.linkedin.com/",
     },
     {
       title: "Pro-Chancellor, Chitkara University",
       name: "Dr. Madhu Chitkara",
-      img: "/images/Team/new_2025/neelam_mam_new.png",
-      instagram: "https://www.instagram.com/neelamverma_11/",
-      linkedin: "https://www.linkedin.com/in/dr-neelam-verma-43581a79/",
+      img: "/images/Team/new_2025/madhumam.jpeg",
+      linkedin: "https://www.linkedin.com/",
     },
     {
       title: "Vice President",
       name: "Mohit Chitkara",
       img: "/images/Team/new_2025/neelam_mam_new.png",
-      instagram: "https://www.instagram.com/neelamverma_11/",
-      linkedin: "https://www.linkedin.com/in/dr-neelam-verma-43581a79/",
+      linkedin: "https://www.linkedin.com/",
     },
     {
       title: "Organizing Chairperson",
       name: "Dr. Neelam Verma",
       img: "/images/Team/new_2025/neelam_mam_new.png",
-      instagram: "https://www.instagram.com/neelamverma_11/",
-      linkedin: "https://www.linkedin.com/in/dr-neelam-verma-43581a79/",
+      linkedin: "https://www.linkedin.com/",
     },
+  ];
+
+  // Media team data
+  const mediaTeam = [
+    {
+      name: "Aarav Sharma",
+      title: "Head Photographer",
+      img: "/images/Team/new_2025/neelam_mam_new.png",
+      linkedin: "https://www.linkedin.com/in/aarav-sharma",
+    },
+    {
+      name: "Priya Verma",
+      title: "Editor",
+      img: "/images/Team/new_2025/neelam_mam_new.png",
+      linkedin: "https://www.linkedin.com/in/priya-verma",
+    },
+    {
+      name: "Rohan Singh",
+      title: "Videographer",
+      img: "/images/Team/new_2025/neelam_mam_new.png",
+      linkedin: "https://www.linkedin.com/in/rohan-singh",
+    },
+    {
+      name: "Simran Kaur",
+      title: "Social Media Lead",
+      img: "/images/Team/new_2025/neelam_mam_new.png",
+      linkedin: "https://www.linkedin.com/in/simran-kaur",
+    },
+    {
+      name: "Karan Patel",
+      title: "Graphic Designer",
+      img: "/images/Team/amisha.png",
+      linkedin: "https://www.linkedin.com/in/karan-patel",
+    },
+    
+    
   ];
 
   return (
@@ -285,7 +317,7 @@ export default function Team() {
       <div className="absolute inset-0 z-0">
         <img
           src="/images/Background.png"
-          alt="rangmanch background"
+          alt="team background"
           className="w-full h-full object-cover"
         />
       </div>
@@ -301,7 +333,7 @@ export default function Team() {
           <h1
             className={`font-rye text-[#8B0000] text-center tracking-wider transition-opacity duration-1000 ease-out ${
               fadeIn ? "opacity-100" : "opacity-0"
-            } ${isMobile ? "text-4xl px-4" : "text-5xl md:text-[70px] whitespace-nowrap"}`}
+            } ${isMobile ? "text-4xl px-4" : "text-5xl md:text-[70px]"}`}
             style={{ textShadow: "2px 2px 4px rgba(0,0,0,0.5)" }}
           >
             THE FACES BEHIND RANGREZZ
@@ -326,8 +358,8 @@ export default function Team() {
                     fadeIn ? "opacity-100" : "opacity-0"
                   } ${
                     isMobile
-                      ? "w-4/5"   // same as old mobile size
-                      : "w-3/5 md:w-1/2 lg:w-1/2" // same as original desktop scaling
+                      ? "w-4/5"
+                      : "w-3/5 md:w-1/2 lg:w-1/2"
                   } max-w-2xl`}
                 />
               </div>
@@ -340,64 +372,20 @@ export default function Team() {
                   fadeIn ? "opacity-100" : "opacity-0"
                 }`}
               >
-                <h2
-                  className="font-rye text-[#8B0000] text-3xl md:text-4xl"
-                  style={{
-                    textShadow: "2px 2px 4px rgba(0,0,0,0.5)",
-                    wordSpacing: "0.1em",
-                  }}
-                >
+                <h2 className="font-rye text-[#8B0000] text-3xl md:text-4xl">
                   {member.title}
                 </h2>
-                <h2
-                  className="font-rye text-[#8B0000] text-3xl md:text-4xl"
-                  style={{
-                    textShadow: "2px 2px 4px rgba(0,0,0,0.5)",
-                    wordSpacing: "0.1em",
-                  }}
-                >
+                <h2 className="font-rye text-[#8B0000] text-3xl md:text-4xl">
                   {member.name}
                 </h2>
 
-                {/* Social Media Icons */}
-                <div className="flex gap-6 mt-3">
-                  {/* Instagram
-                  <a
-                    href={member.instagram}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-[#00000] hover:text-red-700 transition-colors"
-                  >
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="32"
-                      height="32"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                    >
-                      <rect
-                        x="2"
-                        y="2"
-                        width="20"
-                        height="20"
-                        rx="5"
-                        ry="5"
-                      ></rect>
-                      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                      <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                    </svg>
-                  </a> */}
-
-                  {/* LinkedIn */}
+                {/* LinkedIn */}
+                <div className="flex gap-4 mt-3">
                   <a
                     href={member.linkedin}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-[#00000] hover:text-red-700 transition-colors"
+                    className="hover:text-red-700"
                   >
                     <svg
                       xmlns="http://www.w3.org/2000/svg"
@@ -409,6 +397,7 @@ export default function Team() {
                       strokeWidth="2"
                       strokeLinecap="round"
                       strokeLinejoin="round"
+                      className="text-[#8B0000]"
                     >
                       <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
                       <rect x="2" y="9" width="4" height="12"></rect>
@@ -420,6 +409,314 @@ export default function Team() {
             </div>
           ))}
         </div>
+
+        {/* MEDIA TEAM SECTION */}
+        <div className="w-full flex flex-col items-center pb-16 mt-8">
+          <h2
+            className="font-rye text-[#8B0000] text-center text-4xl md:text-5xl mb-10"
+            style={{ textShadow: "2px 2px 4px rgba(0,0,0,0.5)" }}
+          >
+            MEDIA TEAM
+          </h2>
+
+          <div className="flex flex-wrap justify-center gap-10 px-6">
+            {mediaTeam.map((member, index) => (
+              <div
+                key={index}
+                className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
+              >
+                <img
+                  src={member.img}
+                  alt={member.name}
+                  className="w-48 h-48 rounded-full object-cover border-4 border-[#8B0000] mb-4"
+                />
+                <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
+                <p className="text-[#8B0000] text-sm mb-2">{member.title}</p>
+
+                <a
+                  href={member.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-red-700"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="26"
+                    height="26"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    className="text-[#8B0000]"
+                  >
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect x="2" y="9" width="4" height="12"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                  </svg>
+                </a>
+              </div>
+            ))}
+          </div>
+        </div>
+
+                {/* MEDIA TEAM SECTION */}
+                <div className="w-full flex flex-col items-center pb-16 mt-8">
+          <h2
+            className="font-rye text-[#8B0000] text-center text-4xl md:text-5xl mb-10"
+            style={{ textShadow: "2px 2px 4px rgba(0,0,0,0.5)" }}
+          >
+            MEDIA TEAM
+          </h2>
+
+          <div className="flex flex-wrap justify-center gap-10 px-6">
+            {mediaTeam.map((member, index) => (
+              <div
+                key={index}
+                className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
+              >
+                <img
+                  src={member.img}
+                  alt={member.name}
+                  className="w-48 h-48 rounded-full object-cover border-4 border-[#8B0000] mb-4"
+                />
+                <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
+                <p className="text-[#8B0000] text-sm mb-2">{member.title}</p>
+
+                <a
+                  href={member.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-red-700"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="26"
+                    height="26"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    className="text-[#8B0000]"
+                  >
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect x="2" y="9" width="4" height="12"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                  </svg>
+                </a>
+              </div>
+            ))}
+          </div>
+        </div>
+
+                {/* MEDIA TEAM SECTION */}
+                <div className="w-full flex flex-col items-center pb-16 mt-8">
+          <h2
+            className="font-rye text-[#8B0000] text-center text-4xl md:text-5xl mb-10"
+            style={{ textShadow: "2px 2px 4px rgba(0,0,0,0.5)" }}
+          >
+            MEDIA TEAM
+          </h2>
+
+          <div className="flex flex-wrap justify-center gap-10 px-6">
+            {mediaTeam.map((member, index) => (
+              <div
+                key={index}
+                className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
+              >
+                <img
+                  src={member.img}
+                  alt={member.name}
+                  className="w-48 h-48 rounded-full object-cover border-4 border-[#8B0000] mb-4"
+                />
+                <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
+                <p className="text-[#8B0000] text-sm mb-2">{member.title}</p>
+
+                <a
+                  href={member.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-red-700"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="26"
+                    height="26"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    className="text-[#8B0000]"
+                  >
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect x="2" y="9" width="4" height="12"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                  </svg>
+                </a>
+              </div>
+            ))}
+          </div>
+        </div>
+
+                {/* MEDIA TEAM SECTION */}
+                <div className="w-full flex flex-col items-center pb-16 mt-8">
+          <h2
+            className="font-rye text-[#8B0000] text-center text-4xl md:text-5xl mb-10"
+            style={{ textShadow: "2px 2px 4px rgba(0,0,0,0.5)" }}
+          >
+            MEDIA TEAM
+          </h2>
+
+          <div className="flex flex-wrap justify-center gap-10 px-6">
+            {mediaTeam.map((member, index) => (
+              <div
+                key={index}
+                className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
+              >
+                <img
+                  src={member.img}
+                  alt={member.name}
+                  className="w-48 h-48 rounded-full object-cover border-4 border-[#8B0000] mb-4"
+                />
+                <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
+                <p className="text-[#8B0000] text-sm mb-2">{member.title}</p>
+
+                <a
+                  href={member.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-red-700"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="26"
+                    height="26"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    className="text-[#8B0000]"
+                  >
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect x="2" y="9" width="4" height="12"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                  </svg>
+                </a>
+              </div>
+            ))}
+          </div>
+        </div>
+
+                {/* MEDIA TEAM SECTION */}
+                <div className="w-full flex flex-col items-center pb-16 mt-8">
+          <h2
+            className="font-rye text-[#8B0000] text-center text-4xl md:text-5xl mb-10"
+            style={{ textShadow: "2px 2px 4px rgba(0,0,0,0.5)" }}
+          >
+            MEDIA TEAM
+          </h2>
+
+          <div className="flex flex-wrap justify-center gap-10 px-6">
+            {mediaTeam.map((member, index) => (
+              <div
+                key={index}
+                className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
+              >
+                <img
+                  src={member.img}
+                  alt={member.name}
+                  className="w-48 h-48 rounded-full object-cover border-4 border-[#8B0000] mb-4"
+                />
+                <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
+                <p className="text-[#8B0000] text-sm mb-2">{member.title}</p>
+
+                <a
+                  href={member.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-red-700"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="26"
+                    height="26"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    className="text-[#8B0000]"
+                  >
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect x="2" y="9" width="4" height="12"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                  </svg>
+                </a>
+              </div>
+            ))}
+          </div>
+        </div>
+
+                {/* MEDIA TEAM SECTION */}
+                <div className="w-full flex flex-col items-center pb-16 mt-8">
+          <h2
+            className="font-rye text-[#8B0000] text-center text-4xl md:text-5xl mb-10"
+            style={{ textShadow: "2px 2px 4px rgba(0,0,0,0.5)" }}
+          >
+            MEDIA TEAM
+          </h2>
+
+          <div className="flex flex-wrap justify-center gap-10 px-6">
+            {mediaTeam.map((member, index) => (
+              <div
+                key={index}
+                className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
+              >
+                <img
+                  src={member.img}
+                  alt={member.name}
+                  className="w-48 h-48 rounded-full object-cover border-4 border-[#8B0000] mb-4"
+                />
+                <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
+                <p className="text-[#8B0000] text-sm mb-2">{member.title}</p>
+
+                <a
+                  href={member.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-red-700"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="26"
+                    height="26"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    className="text-[#8B0000]"
+                  >
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect x="2" y="9" width="4" height="12"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                  </svg>
+                </a>
+              </div>
+            ))}
+          </div>
+        </div>
+
+
       </div>
     </div>
   );
