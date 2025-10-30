@@ -719,10 +719,12 @@ export default function DastaanEHunar() {
   const [currentPage, setCurrentPage] = useState(0)
   const [isLoading, setIsLoading] = useState(true)
   const [startFadeOut, setStartFadeOut] = useState(false)
+  const [hasMounted, setHasMounted] = useState(false)
   const book = useRef()
   const audioRef = useRef(null)
 
   useEffect(() => {
+    setHasMounted(true)
     // Handle responsive design - detect mobile devices
     const handleResize = () => setIsMobile(window.innerWidth <= 640)
     window.addEventListener('resize', handleResize)
