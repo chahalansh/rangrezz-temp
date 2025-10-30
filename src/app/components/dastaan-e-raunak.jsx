@@ -171,7 +171,7 @@ export default function DastaanERaunak() {
           alt="background"
           className="w-full h-full object-cover"
         />
-      </div>
+      </div>  
 
       {/* Main content */}
       <div
