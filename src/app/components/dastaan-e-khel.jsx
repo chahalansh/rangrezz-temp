@@ -141,39 +141,41 @@ export default function DastaanKhel() {
         </div>
 
         {/* ✅ Three Static Frames in One Row with Fade-In Animation */}
-          <div
-            className={`w-full flex justify-center items-center gap-8 mt-20 ${
-              isMobile ? "flex-col gap-8" : "flex-row"
-            }`}
-          >
-            {[1, 2, 3].map((i) => (
-              <div
-                key={i}
-                className={`flex flex-col items-center gap-4 transition-opacity duration-1000 ease-out ${
-                  fadeIn ? "opacity-100" : "opacity-0"
-                }`}
-                style={{ transitionDelay: `${i * 200}ms` }}
-              >
-                <img
-                  src="/images/khel_frame.png"
-                  alt={`frame ${i}`}
-                  className={`object-contain rounded-2xl shadow-2xl ${
-                    isMobile
-                      ? "w-[280px] h-[380px]"
-                      : "w-[400px] h-[520px] md:w-[460px] md:h-[560px]"
-                  }`}
-                />
-                <a
-                  href="https://paym.chitkara.edu.in/rangrezz-2025"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="bg-[#8B0000] text-white px-6 py-3 rounded-lg font-semibold shadow-lg hover:bg-red-700 transition-colors duration-200"
-                >
-                  Register Now
-                </a>
-              </div>
-            ))}
-          </div>
+        <div
+  className={`w-full flex justify-center items-center gap-8 mt-20 ${
+    isMobile ? "flex-col gap-8" : "flex-row"
+  }`}
+>
+  {[1, 2, 3].map((i) => (
+    <div
+      key={i}
+      className={`relative group flex flex-col items-center transition-opacity duration-1000 ease-out ${
+        fadeIn ? "opacity-100" : "opacity-0"
+      }`}
+      style={{ transitionDelay: `${i * 200}ms` }}
+    >
+      <img
+        src="/images/khel_frame.png"
+        alt={`frame ${i}`}
+        className={`object-contain rounded-2xl shadow-2xl ${
+          isMobile
+            ? "w-[280px] h-[380px]"
+            : "w-[400px] h-[520px] md:w-[460px] md:h-[560px]"
+        }`}
+      />
+      {/* Hover Button */}
+      <a
+        href="https://paym.chitkara.edu.in/rangrezz-2025"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-[#8B0000] text-white px-6 py-3 rounded-lg font-semibold shadow-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap"
+      >
+        Register Now
+      </a>
+    </div>
+  ))}
+</div>
+
 
       </div>
     </div>
