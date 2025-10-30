@@ -38,7 +38,7 @@ export default function AboutUs() {
         <img
           src="/images/mask element.png"
           alt="mask element"
-          className="absolute left-[-220px] top-[25%] transform translate-y-0 z-20 animate-float hidden sm:block"
+          className="absolute left-[-220px] top-[15%] transform translate-y-0 z-20 animate-float hidden sm:block"
           style={{
             width: '72vw',
             maxWidth: '1100px',
@@ -53,12 +53,12 @@ export default function AboutUs() {
           isMobile ? "relative mt-[-260px]" : "absolute top-1/3 right-0 transform translate-y-0"
         } z-20 w-full flex justify-center sm:justify-end`}
       >
-        <div className="relative w-[95vw] sm:w-[80vw] max-w-[870px]">
+        <div className="relative w-[95vw] sm:w-[80vw] max-w-[870px] lg:-top-[25px]">
           {/* Content image */}
           <img
             src="/images/about us.png"
             alt="about us content element"
-            className="w-full h-auto object-contain"
+            className="w-full h-auto object-contain "
           />
 
           {/* Overlay text */}

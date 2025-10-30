@@ -48,7 +48,7 @@ export default function ContactUs() {
                 </h1>
                 <div className="w-[115%] mt-0 flex justify-center">
                   <img
-                    src="/images/contact_footer.png"
+                    src="/images/contact_footerf.png"
                     alt="contact footer"
                     className="w-full h-[90vh] object-cover"
                     style={{ objectPosition: 'center bottom' }}

@@ -294,7 +294,7 @@ export default function Raunak() {
               isMobile ? "text-5xl" : "text-4xl md:text-[87px]"
             }`}
           >
-            DASTAAN-E-HUNAR
+            DASTAAN-E-TAMASHA
           </h1>
           {/* <img
       src="/images/puppets.png"

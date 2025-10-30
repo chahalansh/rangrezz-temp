@@ -24,7 +24,7 @@ useEffect(() => {
   // Wait for Namaste animation (~3.5s + buffer)
   const timer = setTimeout(() => {
     setShowAnimation(false);
-  }, 7000); // 4 seconds total
+  }, 3500); // 4 seconds total
 
   return () => clearTimeout(timer);
 }, []);
@@ -39,7 +39,7 @@ useEffect(() => {
           <div
             className="fade-in"
             style={{
-              animation: 'fadeIn 1.5s ease-in forwards',
+              animation: 'duration-[6000ms] ease-in-out',
             }}
           >
           < DastaanEKhel/>
