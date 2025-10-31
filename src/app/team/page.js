@@ -37,7 +37,7 @@ export default function TeamPage() {
     // Wait for Namaste animation (~3.5s + buffer)
     const timer = setTimeout(() => {
       setShowAnimation(false);
-    }, 7000); // 4 seconds total
+    }, 3500); // 4 seconds total
 
     return () => clearTimeout(timer);
   }, []);

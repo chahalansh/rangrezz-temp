@@ -262,8 +262,8 @@ export default function Team() {
       linkedin: "https://www.linkedin.com/",
     },
     {
-      title: "Vice President",
-      name: "Mohit Chitkara",
+      title: "Vice President, Chitkara University",
+      name: "Mr. Mohit Chitkara",
       img: "/images/Team/new_2025/neelam_mam_new.png",
       linkedin: "https://www.linkedin.com/",
     },
@@ -355,7 +355,7 @@ export default function Team() {
                   src={member.img}
                   alt={member.name}
                   className={`transition-opacity duration-1000 ${
-                    fadeIn ? "opacity-100" : "opacity-0"
+                    fadeIn ? "opacity-100 rounded-full" : "opacity-0"
                   } ${
                     isMobile
                       ? "w-4/5"
@@ -373,10 +373,10 @@ export default function Team() {
                 }`}
               >
                 <h2 className="font-rye text-[#8B0000] text-3xl md:text-4xl">
-                  {member.title}
-                </h2>
-                <h2 className="font-rye text-[#8B0000] text-3xl md:text-4xl">
                   {member.name}
+                </h2>
+                <h2 className="font-serif text-[#8B0000] text-3xl md:text-4xl">
+                  {member.title}
                 </h2>
 
                 {/* LinkedIn */}
