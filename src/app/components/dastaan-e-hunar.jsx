@@ -649,8 +649,7 @@ import Navbar from "../components/navbar"
 const eventPosters = [
   { 
     id: 1, 
-    title: "DASTAAN-E-RANGMANCH", 
-    subtitle: "(Proscenium - Stage Play)",
+    title: "Proscenium - Stage Play",
     image: "/images/MajorEvents/fringe.png",
     descriptionHindi: "जहां रंगमंच सजता है, वहां दास्तां लिखी जाती है।",
     description: "The Proscenium is where tradition meets theatrical brilliance. Watch stories come alive as actors bring their characters to life with poise, precision, and power. Each play is a journey that transcends time and emotion.",
@@ -665,8 +664,7 @@ const eventPosters = [
   },
   { 
     id: 2, 
-    title: "DASTAAN-E-RANGMANCH", 
-    subtitle: "(Nukkad Natak - Street Play)",
+    title: "Nukkad Natak - Street Play",
     image: "/images/MajorEvents/improv.png",
     descriptionHindi: "जब आवाज सच बोलती है, तो दुनिया सुनने लगती है।",
     description: "Bold. Raw. Real. The Nukkad Natak captures the pulse of the people and the power of truth. It's theatre in its truest form - performed in the open, for the people, by the people - where every shout, gesture, and silence carries a message that moves hearts.",
@@ -681,10 +679,8 @@ const eventPosters = [
   },
   { 
     id: 3, 
-    title: "DASTAAN-E-RANGMANCH", 
-    subtitle: "(Musical Theatre)",
+    title: "Musical Theatre",
     image: "/images/MajorEvents/Musical.png",
-    descriptionHindi: "जब शब्द कम पड़ जाते हैं, तो संगीत बोल उठता है।",
     description: "When words fall short, music takes over. Musical Theatre blends storytelling, rhythm, and movement into an unforgettable experience. Feel the harmony of emotion and melody as performers create a spectacle that moves both heart and soul.",
     registrationFee: "₹2,500",
     prizePool: "₹45,000",
@@ -696,10 +692,8 @@ const eventPosters = [
   },
   { 
     id: 4, 
-    title: "DASTAAN-E-RANGMANCH", 
-    subtitle: "(Monologue - One Soul, One Story)",
+    title: "Monologue - One Soul, One Story",
     image: "/images/MajorEvents/openmike.png",
-    descriptionHindi: "जहां एक आवाज़ बन जाती है पूरी कहानी।",
     description: "For those who dare to hold the stage alone - where a single performer becomes the storyteller, the character, and the emotion. The Monologue event is a tribute to solo artistry, where one voice commands the silence and transforms it into a world of imagination.",
     registrationFee: "₹500",
     prizePool: "₹22,000",
@@ -711,10 +705,8 @@ const eventPosters = [
   },
   { 
     id: 5, 
-    title: "DASTAAN-E-ALFAAZ", 
-    subtitle: "(Open Mic)",
+    title: "Open Mic",
     image: "/images/MajorEvents/standup.png",
-    descriptionHindi: "हर लफ़्ज़ का एक दिल होता है — और हर दिल की एक दास्तान।",
     description: "Every word has a heartbeat. Dastaan-e-Alfaaz, Rangrezz's Open Mic, celebrates the courage to express and the beauty of authenticity. Poetry, music, or story — whatever your medium, this is where every voice finds its echo and every story finds its listener.",
     registrationFee: "₹500",
     prizePool: "₹15,000 (Five Prizes of ₹3,000 each)",
@@ -871,18 +863,18 @@ export default function DastaanEHunar() {
                 {/* Cover */}
                 <Page number="">
                   <div className="w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-amber-100 to-amber-200 px-6">
-                    <h2 className={`font-rye text-[#8B0000] text-center mb-2 ${isMobile ? 'text-2xl' : 'text-4xl'}`}>
-                      DASTAAN-E-TAMASHA -<br />The Talent Stage
+                    <h2 className={`font-rye text-[#8B0000] text-center mb-2 ${isMobile ? 'text-2xl' : 'text-2xl mt-2'}`}>
+                      DASTAAN-E-TAMASHA <br /><br />The Talent Stage
                     </h2>
                     <div className="w-24 h-1 bg-amber-900 mx-auto mb-4"></div>
                     <div className={`text-justify ${isMobile ? 'text-[10px]' : 'text-sm'} text-gray-800 leading-relaxed`}>
-                      <p className="mb-3">
+                      <p className="mb-3 mt-3">
                         Every great performance begins with a spark – and every spark deserves its stage. At the heart of{' '}
                         <span className="text-[#8B0000] font-bold">Rangrezz</span> lies{' '}
                         <span className="text-[#8B0000] font-bold">Dastaan-e-Rangmanch</span>, a celebration of creativity, competition, and craft.
                       </p>
                     </div>
-                    <p className={`${isMobile ? 'text-xs' : 'text-sm'} text-amber-700 mt-6`}>Flip to explore →</p>
+                    <p className={`${isMobile ? 'text-xs' : 'text-sm'} text-amber-700 mt-4 mb-5`}>Flip to explore →</p>
                   </div>
                 </Page>
 
@@ -890,43 +882,45 @@ export default function DastaanEHunar() {
                 {isMobile
                   ? eventPosters.map((event, index) => (
                       <Page key={event.id} number={index + 1}>
-                        <div className="w-full h-full flex flex-col">
-                          {/* Further reduced poster size to flex-[0.9] for mobile */}
-                          <div className="flex-[0.9] mb-1 flex items-center justify-center">
-                            <img src={event.image} alt={event.title} className="w-full h-full object-contain" />
+                        <div className="w-full h-full flex flex-col p-4">
+                          {/* Significantly reduced poster size for mobile - only 30% of page height */}
+                          <div className="mb-5 flex items-center justify-center" style={{ height: '30%' }}>
+                            <img src={event.image} alt={event.title} className="max-h-full w-auto object-contain" />
                           </div>
                           
-                          {/* Content section without scroll */}
-                          <div className="flex-1 flex flex-col">
-                            <h3 className="text-[11px] font-serif text-amber-900 font-bold text-center mb-0.5 leading-tight">{event.title}</h3>
-                            <p className="text-[9px] font-serif text-amber-800 text-center mb-0.5 italic leading-tight">{event.subtitle}</p>
-                            
-                            {event.descriptionHindi && (
-                              <p className="text-[8px] text-[#600001] text-center mb-0.5 font-bold leading-tight">{event.descriptionHindi}</p>
-                            )}
-                            
-                            <p className="text-[8px] text-gray-700 text-justify mb-0.5 leading-tight">{event.description}</p>
-                            
-                            <div className="text-[8px] text-gray-800 mb-0.5 leading-tight">
-                              <p className="mb-0"><b>Fee:</b> {event.registrationFee} | <b>Prize:</b> {event.prizePool}</p>
-                              {event.prizes && (
-                                <div className="mt-0.5">
-                                  {event.prizes.note ? (
-                                    <p className="text-[7px]">{event.prizes.note}</p>
-                                  ) : (
-                                    <p className="text-[7px]">
-                                      🥇 {event.prizes.first} | 🥈 {event.prizes.second} | 🥉 {event.prizes.third}
-                                      {event.prizes.consolation && ` | 🎖️ ${event.prizes.consolation}`}
-                                    </p>
-                                  )}
-                                </div>
+                          {/* Content section without scroll - increased font sizes and line spacing */}
+                          <div className="flex-1 flex flex-col justify-between">
+                            <div>
+                              <h3 className="text-sm font-serif text-amber-900 font-bold text-center mb-1 leading-snug">{event.title}</h3>
+                              <p className="text-[11px] font-serif text-amber-800 text-center mb-1  italic leading-relaxed">{event.subtitle}</p>
+                              
+                              {event.descriptionHindi && (
+                                <p className="text-[10px] text-[#600001] text-center mb-1 font-bold leading-relaxed">{event.descriptionHindi}</p>
                               )}
+                              
+                              <p className="text-[10px] text-gray-700 text-justify mt-5 mb-2 leading-relaxed">{event.description}</p>
+                              
+                              <div className="text-[10px] text-gray-800 mb-2 leading-relaxed">
+                                <p className="mb-1"><b>Fee:</b> {event.registrationFee} | <b>Prize:</b> {event.prizePool}</p>
+                                {event.prizes && (
+                                  <div className="mt-1">
+                                    {event.prizes.note ? (
+                                      <p className="text-[9px] leading-relaxed">{event.prizes.note}</p>
+                                    ) : (
+                                      <p className="text-[9px] leading-relaxed">
+                                        🥇 {event.prizes.first} | 🥈 {event.prizes.second} | 🥉 {event.prizes.third}
+                                        {event.prizes.consolation && ` | 🎖️ ${event.prizes.consolation}`}
+                                      </p>
+                                    )}
+                                  </div>
+                                )}
+                              </div>
                             </div>
                             
-                            {/* Register button - always visible */}
-                            <div className="flex justify-center mt-1">
+                            {/* Register button - always visible at bottom */}
+                            <div className="flex justify-center">
                               <a href="https://paym.chitkara.edu.in/rangrezz-2025" target="_blank" rel="noopener noreferrer"
-                                className="bg-[#8B0000] text-white px-3 py-1 rounded-lg font-semibold shadow-lg hover:bg-red-700 text-[9px]">
+                                className="bg-[#8B0000] text-white px-5 py-2 rounded-lg font-semibold shadow-lg hover:bg-red-700 text-[11px]">
                                 Register Now
                               </a>
                             </div>
