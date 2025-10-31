@@ -872,7 +872,7 @@ export default function DastaanEHunar() {
                 <Page number="">
                   <div className="w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-amber-100 to-amber-200 px-6">
                     <h2 className={`font-rye text-[#8B0000] text-center mb-2 ${isMobile ? 'text-2xl' : 'text-4xl'}`}>
-                      DASTAAN-E-RANGMANCH -<br />The Talent Stage
+                      DASTAAN-E-TAMASHA -<br />The Talent Stage
                     </h2>
                     <div className="w-24 h-1 bg-amber-900 mx-auto mb-4"></div>
                     <div className={`text-justify ${isMobile ? 'text-[10px]' : 'text-sm'} text-gray-800 leading-relaxed`}>
@@ -881,9 +881,6 @@ export default function DastaanEHunar() {
                         <span className="text-[#8B0000] font-bold">Rangrezz</span> lies{' '}
                         <span className="text-[#8B0000] font-bold">Dastaan-e-Rangmanch</span>, a celebration of creativity, competition, and craft.
                       </p>
-                      {/* <p>
-                        From timeless classics to bold contemporary acts, this is where passion meets performance and art finds its purest form.
-                      </p> */}
                     </div>
                     <p className={`${isMobile ? 'text-xs' : 'text-sm'} text-amber-700 mt-6`}>Flip to explore →</p>
                   </div>
@@ -894,45 +891,42 @@ export default function DastaanEHunar() {
                   ? eventPosters.map((event, index) => (
                       <Page key={event.id} number={index + 1}>
                         <div className="w-full h-full flex flex-col">
-                          {/* Reduced poster size from flex-[2] to flex-[1.3] */}
-                          <div className="flex-[1.3] mb-2 flex items-center justify-center">
+                          {/* Further reduced poster size to flex-[0.9] for mobile */}
+                          <div className="flex-[0.9] mb-1 flex items-center justify-center">
                             <img src={event.image} alt={event.title} className="w-full h-full object-contain" />
                           </div>
                           
-                          {/* Content section with optimized spacing */}
-                          <div className="flex-1 flex flex-col overflow-y-auto">
-                            <h3 className="text-sm font-serif text-amber-900 font-bold text-center mb-1 leading-tight">{event.title}</h3>
-                            <p className="text-[10px] font-serif text-amber-800 text-center mb-1 italic leading-tight">{event.subtitle}</p>
+                          {/* Content section without scroll */}
+                          <div className="flex-1 flex flex-col">
+                            <h3 className="text-[11px] font-serif text-amber-900 font-bold text-center mb-0.5 leading-tight">{event.title}</h3>
+                            <p className="text-[9px] font-serif text-amber-800 text-center mb-0.5 italic leading-tight">{event.subtitle}</p>
                             
                             {event.descriptionHindi && (
-                              <p className="text-[9px] text-[#600001] text-center mb-1 font-bold leading-tight">{event.descriptionHindi}</p>
+                              <p className="text-[8px] text-[#600001] text-center mb-0.5 font-bold leading-tight">{event.descriptionHindi}</p>
                             )}
                             
-                            <p className="text-[9px] text-gray-700 text-justify mb-1 leading-tight">{event.description}</p>
+                            <p className="text-[8px] text-gray-700 text-justify mb-0.5 leading-tight">{event.description}</p>
                             
-                            <div className="text-[9px] text-gray-800 mb-1 leading-tight">
-                              <p className="mb-0.5"><b>Registration Fee:</b> {event.registrationFee}</p>
-                              <p className="mb-0.5"><b>Prize Pool:</b> {event.prizePool}</p>
+                            <div className="text-[8px] text-gray-800 mb-0.5 leading-tight">
+                              <p className="mb-0"><b>Fee:</b> {event.registrationFee} | <b>Prize:</b> {event.prizePool}</p>
                               {event.prizes && (
                                 <div className="mt-0.5">
                                   {event.prizes.note ? (
-                                    <p>{event.prizes.note}</p>
+                                    <p className="text-[7px]">{event.prizes.note}</p>
                                   ) : (
-                                    <>
-                                      <p className="mb-0.5">🥇 {event.prizes.first}</p>
-                                      <p className="mb-0.5">🥈 {event.prizes.second}</p>
-                                      <p className="mb-0.5">🥉 {event.prizes.third}</p>
-                                      {event.prizes.consolation && <p className="mb-0.5">🎖️ {event.prizes.consolation}</p>}
-                                    </>
+                                    <p className="text-[7px]">
+                                      🥇 {event.prizes.first} | 🥈 {event.prizes.second} | 🥉 {event.prizes.third}
+                                      {event.prizes.consolation && ` | 🎖️ ${event.prizes.consolation}`}
+                                    </p>
                                   )}
                                 </div>
                               )}
                             </div>
                             
-                            {/* Register button with better visibility */}
+                            {/* Register button - always visible */}
                             <div className="flex justify-center mt-1">
                               <a href="https://paym.chitkara.edu.in/rangrezz-2025" target="_blank" rel="noopener noreferrer"
-                                className="bg-[#8B0000] text-white px-4 py-1.5 rounded-lg font-semibold shadow-lg hover:bg-red-700 text-[10px]">
+                                className="bg-[#8B0000] text-white px-3 py-1 rounded-lg font-semibold shadow-lg hover:bg-red-700 text-[9px]">
                                 Register Now
                               </a>
                             </div>
