@@ -201,6 +201,7 @@ export default function DastaanEYaadein() {
   const images17 = Array.from({ length: 12 }, (_, i) => `/images/yaadein/2017/${i + 1}.png`)
   const images18 = Array.from({ length: 12 }, (_, i) => `/images/yaadein/2018/${i + 1}.png`)
   const images19 = Array.from({ length: 12 }, (_, i) => `/images/yaadein/2019/${i + 1}.png`)
+  const images24 = Array.from({ length: 12 }, (_, i) => `/images/yaadein/2024/${i + 1}.jpg`)
 
   return (
     <div className="relative w-full overflow-hidden bg-black">
@@ -257,6 +258,11 @@ export default function DastaanEYaadein() {
             ))}
           </div>
           <div className="absolute inset-0 bg-gradient-to-r from-black/10 via-transparent to-black/10 pointer-events-none" />
+          <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+    <h2 className="font-rye text-[#f8c564] text-6xl drop-shadow-[2px_2px_6px_rgba(0,0,0,0.8)] tracking-wider">
+      RANGREZZ 16
+    </h2>
+  </div>
         </div>
 
         {/* 2️⃣ Section */}
@@ -273,6 +279,11 @@ export default function DastaanEYaadein() {
             ))}
           </div>
           <div className="absolute inset-0 bg-gradient-to-r from-black/10 via-transparent to-black/10 pointer-events-none" />
+          <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+    <h2 className="font-rye text-[#f8c564] text-6xl drop-shadow-[2px_2px_6px_rgba(0,0,0,0.8)] tracking-wider">
+      RANGREZZ 17
+    </h2>
+  </div>
         </div>
 
         {/* 3️⃣ Section */}
@@ -289,6 +300,11 @@ export default function DastaanEYaadein() {
             ))}
           </div>
           <div className="absolute inset-0 bg-gradient-to-r from-black/10 via-transparent to-black/10 pointer-events-none" />
+          <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+    <h2 className="font-rye text-[#f8c564] text-6xl drop-shadow-[2px_2px_6px_rgba(0,0,0,0.8)] tracking-wider">
+      RANGREZZ 18
+    </h2>
+  </div>
         </div>
 
         {/* 4️⃣ Section */}
@@ -305,6 +321,32 @@ export default function DastaanEYaadein() {
             ))}
           </div>
           <div className="absolute inset-0 bg-gradient-to-r from-black/10 via-transparent to-black/10 pointer-events-none" />
+          <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+    <h2 className="font-rye text-[#f8c564] text-6xl drop-shadow-[2px_2px_6px_rgba(0,0,0,0.8)] tracking-wider">
+      RANGREZZ 19
+    </h2>
+  </div>
+        </div>
+
+                {/* 5 Section */}
+                <div className="relative w-full mt-12 overflow-hidden slideshow">
+          <div className="flex animate-scroll-right w-max">
+            {images24.concat(images24).map((src, i) => (
+              <img
+                key={i}
+                src={src}
+                alt={`yaadein19 ${i + 1}`}
+                className="h-[55vh] w-auto flex-shrink-0 object-fill m-0 p-0"
+                draggable="false"
+              />
+            ))}
+          </div>
+          <div className="absolute inset-0 bg-gradient-to-r from-black/10 via-transparent to-black/10 pointer-events-none" />
+          <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+    <h2 className="font-rye text-[#f8c564] text-6xl drop-shadow-[2px_2px_6px_rgba(0,0,0,0.8)] tracking-wider">
+      RANGREZZ 24
+    </h2>
+  </div>
         </div>
       </div>
     </div>
