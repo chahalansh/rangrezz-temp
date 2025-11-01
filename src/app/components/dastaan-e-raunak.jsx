@@ -186,7 +186,7 @@ export default function DastaanERaunak() {
               fadeIn ? "opacity-100" : "opacity-0"
             } ${isMobile ? "text-5xl" : "text-4xl md:text-[70px]"}`}
           >
-            DASTAAN-E-RAUNAK
+            DASTAAN-E-RAUNAQ
           </h1>
 
           {/* Puppet Animation - Right Side */}
