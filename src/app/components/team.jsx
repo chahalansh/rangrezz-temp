@@ -253,74 +253,343 @@ export default function Team() {
       title: "Chancellor, Chitkara University",
       name: "Dr. Ashok K Chitkara",
       img: "/images/Team/new_2025/ashoksir.jpeg",
-      linkedin: "https://www.linkedin.com/",
     },
     {
       title: "Pro-Chancellor, Chitkara University",
       name: "Dr. Madhu Chitkara",
       img: "/images/Team/new_2025/madhumam.jpeg",
-      linkedin: "https://www.linkedin.com/",
     },
     {
       title: "Vice President, Chitkara University",
       name: "Mr. Mohit Chitkara",
       img: "/images/Team/new_2025/neelam_mam_new.png",
-      linkedin: "https://www.linkedin.com/",
+    },
+    {
+      title: "Vice President, Chitkara University",
+      name: "Dr. Sandeep Sharma",
+      img: "/images/Team/new_2025/neelam_mam_new.png",
+    },
+    {
+      title: "Vice President, Chitkara University",
+      name: "Dr. Rakesh Sharma",
+      img: "/images/Team/new_2025/neelam_mam_new.png",
     },
     {
       title: "Organizing Chairperson",
       name: "Dr. Neelam Verma",
       img: "/images/Team/new_2025/neelam_mam_new.png",
-      linkedin: "https://www.linkedin.com/",
     },
   ];
 
-  // Media team data
-  const mediaTeam = [
+  const facultyCo = [
     {
-      name: "Aarav Sharma",
-      title: "Head Photographer",
+      name: "Mr. Sunil",
       img: "/images/Team/new_2025/neelam_mam_new.png",
+    },
+    {
+      name: "Mr. Saksham",
+      img: "/images/Team/new_2025/neelam_mam_new.png",
+    },
+    {
+      name: "Ms. Simran",
+      img: "/images/Team/new_2025/neelam_mam_new.png",
+    },
+    {
+      name: "Mr. Kundan",
+      img: "/images/Team/new_2025/neelam_mam_new.png",
+    },
+    {
+      name: "Mr. Manav",
+      img: "/images/Team/amisha.png",
+    },
+    {
+      name: "Mr. Parikshit",
+      img: "/images/Team/amisha.png",
+    },    {
+      name: "Mr. Madhav",
+      img: "/images/Team/amisha.png",
+    },    {
+      name: "Mr. Aadarsh",
+      img: "/images/Team/amisha.png",
+    },
+    {
+      name: "Mr. Vikram",
+      img: "/images/Team/amisha.png",
+    },
+    {
+      name: "Mr. Khyat",
+      img: "/images/Team/amisha.png",
+    },
+    {
+      name: "Ms. Gurleen",
+      img: "/images/Team/amisha.png",
+    },
+    
+  ];
+
+  const stLeads = [
+    {
+      name: "Ansh Chahal",
+      title: "Fest Head",
+      img: "/images/team_members_svg/teammembers/ansh_fh.svg",
       linkedin: "https://www.linkedin.com/in/aarav-sharma",
     },
     {
-      name: "Priya Verma",
-      title: "Editor",
-      img: "/images/Team/new_2025/neelam_mam_new.png",
+      name: "Ms. Manya Rajput",
+      title: "Fest Head",
+      img: "/images/team_members_svg/teammembers/manya_fh.svg",
       linkedin: "https://www.linkedin.com/in/priya-verma",
     },
     {
-      name: "Rohan Singh",
-      title: "Videographer",
-      img: "/images/Team/new_2025/neelam_mam_new.png",
+      name: "Mukul Garg",
+      title: "C2S2 President",
+      img: "/images/team_members_svg/teammembers/mukul.svg",
       linkedin: "https://www.linkedin.com/in/rohan-singh",
     },
+  ];
+
+  const strMan = [
     {
-      name: "Simran Kaur",
-      title: "Social Media Lead",
-      img: "/images/Team/new_2025/neelam_mam_new.png",
-      linkedin: "https://www.linkedin.com/in/simran-kaur",
+      name: "Aman",
+      img: "/images/team_members_svg/teammembers/aman_str.svg",
     },
     {
-      name: "Karan Patel",
-      title: "Graphic Designer",
+      name: "Khushi",
+      img: "/images/team_members_svg/teammembers/khushi_str.svg",
+    },
+    {
+      name: "Ms. Parneet Kaur",
+      img: "/images/team_members_svg/teammembers/parneet_str.svg",
+    },
+    {
+      name: "Parth Mehta",
+      img: "/images/team_members_svg/teammembers/parth_str.svg",
+    },
+
+
+
+  ];
+
+
+  // Media team data
+  const promoTeam = [
+    {
+      name: "Dishant Singla",
+      img: "/images/team_members_svg/teammembers/dishant_promo.svg",
+    },
+    {
+      name: "Divyanshu Mehta",
+      img: "/images/team_members_svg/teammembers/diyanshu_promo.svg",
+    },
+    {
+      name: "Harshil Mahajan",
+      img: "/images/team_members_svg/teammembers/harshil_promo.svg",
+    },
+    {
+      name: "Ishika Chopra",
+      img: "/images/team_members_svg/teammembers/ishika_promo.svg",
+    },
+    {
+      name: "Kaavy Gambhir",
+      img: "/images/team_members_svg/teammembers/kaavy_promo.svg",
+    },
+    {
+      name: "Kunwarpreet Singh",
+      img: "/images/team_members_svg/teammembers/kunwarpreet_promo.svg",
+    },
+    {
+      name: "Lakshay",
       img: "/images/Team/amisha.png",
-      linkedin: "https://www.linkedin.com/in/karan-patel",
+    },
+    {
+      name: "Nida Gulzar",
+      img: "/images/team_members_svg/teammembers/nida_promo.svg",
+    },
+    {
+      name: "Sajal Khan",
+      img: "/images/team_members_svg/teammembers/sajal_promo.svg",
     },
     
+    
+    
+  ];
+
+  const inVal = [
+    {
+      name: "Aavishka",
+      img: "/images/team_members_svg/teammembers/aavishka_iv.svg",
+    },
+    {
+      name: "Jaskirat",
+      img: "/images/team_members_svg/teammembers/kirat_iv.svg",
+    },
+  ];
+
+  const graph = [
+    {
+      name: "Aditi Saini",
+      img: "/images/Team/new_2025/ashoksir.jpeg",
+    },
+    {
+      name: "Arshia Sharma",
+      img: "/images/team_members_svg/teammembers/arshia_gd.svg",
+    },
+    {
+      name: "Deetya Rupani",
+      img: "/images/Team/new_2025/ashoksir.jpeg",
+    },
+    {
+      name: "Jai Rohila",
+      img: "/images/team_members_svg/teammembers/jai_gd.svg",
+    },
+    {
+      name: "Kashvi Kalra",
+      img: "/images/Team/new_2025/neelam_mam_new.png",
+    },
+    {
+      name: "Mudit Singla",
+      img: "/images/team_members_svg/teammembers/mudit_gd.svg",
+    },
+    
+  ];
+
+  const web = [
+    {
+      name: "Goyam Jain",
+      img: "/images/team_members_svg/teammembers/goyam_web.svg",
+    },
+    {
+      name: "Poorvika Grover",
+      img: "/images/team_members_svg/teammembers/poorvika_web.svg",
+    },
+    {
+      name: "Rachit Goyal",
+      img: "/images/team_members_svg/teammembers/rachit_web.svg",
+    },
+    
+  ];
+
+  const media = [
+    {
+      name: "Aagnya",
+      img: "/images/Team/new_2025/ashoksir.jpeg",
+    },
+    {
+      name: "Abhinav",
+      img: "/images/team_members_svg/teammembers/abhinav_media.svg",
+    },
+    {
+      name: "Dilshan singh Virk",
+      img: "/images/team_members_svg/teammembers/dilshan_media.svg",
+    },
+    {
+      name: "Dushyant",
+      img: "/images/team_members_svg/teammembers/dushyant_medi.svg",
+    },
+    {
+      name: "Jagjot Singh",
+      img: "/images/team_members_svg/teammembers/jagjot_media.svg",
+    },
+    {
+      name: "Kanan",
+      img: "/images/team_members_svg/teammembers/kanan_media.svg",
+    },
+    {
+      name: "Yuvraj",
+      img: "/images/team_members_svg/teammembers/yuvraj_media.svg",
+    },
+    
+  ];
+
+
+  const hosp = [
+    {
+      name: "Amisha Pundir",
+      img: "/images/team_members_svg/teammembers/amisha_hosp.svg",
+    },
+    {
+      name: "Arsh Sharma",
+      img: "/images/team_members_svg/teammembers/arsh_hosp.svg",
+    },
+    {
+      name: "Deepanshu Garg",
+      img: "/images/team_members_svg/teammembers/deepnshu_hosp.svg",
+    },
+
+    {
+      name: "Divyedeep Bishnoi",
+      img: "/images/team_members_svg/teammembers/divyedeep_hosp.svg",
+    },
+    {
+      name: "Diya Ghai",
+      img: "/images/team_members_svg/teammembers/diya_hosp.svg",
+    },
+    {
+      name: "Harshita Singla",
+      img: "/images/team_members_svg/teammembers/harshita_hosp.svg",
+    },
+    {
+      name: "Lavleen Sahoo",
+      img: "/images/Team/new_2025/ashoksir.jpeg",
+    },
+    {
+      name: "Nitin Kumar",
+      img: "/images/team_members_svg/teammembers/nitin_hosp.svg",
+    },
+    {
+      name: "Pragya Paliwal",
+      img: "/images/Team/new_2025/ashoksir.jpeg",
+    },
+    {
+      name: "Shefali Sachdeva",
+      img: "/images/team_members_svg/teammembers/shefali_hosp.svg",
+    },
+    {
+      name: "Tansihque Maini",
+      img: "/images/team_members_svg/teammembers/Tanishque_hosp.svg",
+    },
+    
+  ];
+
+  const cat = [
+    {
+      name: "Pranjan Gupta",
+      img: "/images/team_members_svg/teammembers/pranjan_cat.svg",
+    },
+  ];
+
+
+  const log = [
+    {
+      name: "Aaryan Verma",
+      img: "/images/team_members_svg/teammembers/aaryan_logistics.svg",
+    },
+    {
+      name: "Mitansh Kaushal",
+      img: "/images/team_members_svg/teammembers/mtansh_log.svg",
+    },
+    {
+      name: "Rudraksh Khurana",
+      img: "/images/team_members_svg/teammembers/rudraksh_log.svg",
+    },
+    {
+      name: "Vaibhav Kochar",
+      img: "/images/team_members_svg/teammembers/vaibhav_log.svg",
+    },
     
   ];
 
   return (
     <div className="relative w-full bg-black overflow-visible">
       {/* Background image */}
-      <div className="absolute inset-0 z-0">
-        <img
-          src="/images/Background.png"
-          alt="team background"
-          className="w-full h-full object-cover"
-        />
-      </div>
+      <div
+  className="absolute inset-0 z-0 bg-top bg-repeat-y"
+  style={{
+    backgroundImage: "url('/images/Background.png')",
+    backgroundSize: "100% auto",   // Keeps width fixed, height repeats naturally
+  }}
+></div>
+
 
       {/* Main content */}
       <div
@@ -381,46 +650,23 @@ export default function Team() {
 
                 {/* LinkedIn */}
                 <div className="flex gap-4 mt-3">
-                  <a
-                    href={member.linkedin}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="hover:text-red-700"
-                  >
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="32"
-                      height="32"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      className="text-[#8B0000]"
-                    >
-                      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-                      <rect x="2" y="9" width="4" height="12"></rect>
-                      <circle cx="4" cy="4" r="2"></circle>
-                    </svg>
-                  </a>
                 </div>
               </div>
             </div>
           ))}
         </div>
 
-        {/* MEDIA TEAM SECTION */}
+        {/* Faculty cooridinators SECTION */}
         <div className="w-full flex flex-col items-center pb-16 mt-8">
           <h2
             className="font-rye text-[#8B0000] text-center text-4xl md:text-5xl mb-10"
             style={{ textShadow: "2px 2px 4px rgba(0,0,0,0.5)" }}
           >
-            MEDIA TEAM
+            FACULTY COORDINATORS
           </h2>
 
           <div className="flex flex-wrap justify-center gap-10 px-6">
-            {mediaTeam.map((member, index) => (
+            {facultyCo.map((member, index) => (
               <div
                 key={index}
                 className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
@@ -428,38 +674,181 @@ export default function Team() {
                 <img
                   src={member.img}
                   alt={member.name}
-                  className="w-48 h-48 rounded-full object-cover border-4 border-[#8B0000] mb-4"
+                  className="w-58 h-58 rounded-full object-cover border-4 border-[#8B0000] mb-4"
                 />
                 <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
-                <p className="text-[#8B0000] text-sm mb-2">{member.title}</p>
+                {/* <p className="text-[#8B0000] text-sm mb-2">{member.title}</p> */}
 
-                <a
-                  href={member.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-red-700"
-                >
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="26"
-                    height="26"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    className="text-[#8B0000]"
-                  >
-                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-                    <rect x="2" y="9" width="4" height="12"></rect>
-                    <circle cx="4" cy="4" r="2"></circle>
-                  </svg>
-                </a>
               </div>
             ))}
           </div>
         </div>
+
+                {/* Student leads  SECTION */}
+                <div className="w-full flex flex-col items-center pb-16 mt-8">
+          <h2
+            className="font-rye text-[#8B0000] text-center text-4xl md:text-5xl mb-10"
+            style={{ textShadow: "2px 2px 4px rgba(0,0,0,0.5)" }}
+          >
+            STUDENT LEADS
+          </h2>
+
+          <div className="flex flex-wrap justify-center gap-10 px-6">
+            {stLeads.map((member, index) => (
+              <div
+                key={index}
+                className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
+              >
+                <img
+                  src={member.img}
+                  alt={member.name}
+                  className="w-80 h-72 object-contain bg-[#F2F0EF] rounded-full border-4 border-[#8B0000] mb-4"
+                  style={{ display: 'block' }}
+                />
+                <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
+                <p className="text-[#8B0000] text-sm mb-2">{member.title}</p>
+
+              </div>
+            ))}
+          </div>
+        </div>
+
+                        {/* STrategy Manager  SECTION */}
+                        <div className="w-full flex flex-col items-center pb-16 mt-8">
+          <h2
+            className="font-rye text-[#8B0000] text-center text-4xl md:text-5xl mb-10"
+            style={{ textShadow: "2px 2px 4px rgba(0,0,0,0.5)" }}
+          >
+            STRATEGY MANAGERS
+          </h2>
+
+          <div className="flex flex-wrap justify-center gap-10 px-6">
+            {strMan.map((member, index) => (
+              <div
+                key={index}
+                className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
+              >
+                <img
+                  src={member.img}
+                  alt={member.name}
+                  className="w-56 h-57 rounded-full object-cover border-4 border-[#8B0000] mb-4"
+                />
+                <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
+
+              </div>
+            ))}
+          </div>
+        </div>
+
+
+                {/* promo TEAM SECTION */}
+                <div className="w-full flex flex-col items-center pb-16 mt-8">
+          <h2
+            className="font-rye text-[#8B0000] text-center text-4xl md:text-5xl mb-10"
+            style={{ textShadow: "2px 2px 4px rgba(0,0,0,0.5)" }}
+          >
+            PROMOTIONS HEAD
+          </h2>
+
+          <div className="flex flex-wrap justify-center gap-10 px-6">
+            {promoTeam.map((member, index) => (
+              <div
+                key={index}
+                className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
+              >
+                <img
+                  src={member.img}
+                  alt={member.name}
+                  className="w-48 h-48 rounded-full object-contain bg-[#F2F0EF] border-4 border-[#8B0000] mb-4"
+                />
+                <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
+
+              </div>
+            ))}
+          </div>
+        </div>
+
+                {/* inaugraral TEAM SECTION */}
+                <div className="w-full flex flex-col items-center pb-16 mt-8">
+          <h2
+            className="font-rye text-[#8B0000] text-center text-4xl md:text-5xl mb-10"
+            style={{ textShadow: "2px 2px 4px rgba(0,0,0,0.5)" }}
+          >
+            INAUGRAL AND VALEDICTORY HEADS
+          </h2>
+
+          <div className="flex flex-wrap justify-center gap-10 px-6">
+            {inVal.map((member, index) => (
+              <div
+                key={index}
+                className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
+              >
+                <img
+                  src={member.img}
+                  alt={member.name}
+                  className="w-48 h-48 rounded-full object-contain bg-[#F2F0EF] border-4 border-[#8B0000] mb-4"
+                />
+                <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
+
+              </div>
+            ))}
+          </div>
+        </div>
+
+                        {/* Graphics TEAM SECTION */}
+                        <div className="w-full flex flex-col items-center pb-16 mt-8">
+          <h2
+            className="font-rye text-[#8B0000] text-center text-4xl md:text-5xl mb-10"
+            style={{ textShadow: "2px 2px 4px rgba(0,0,0,0.5)" }}
+          >
+            GRAPHICS HEADS
+          </h2>
+
+          <div className="flex flex-wrap justify-center gap-10 px-6">
+            {graph.map((member, index) => (
+              <div
+                key={index}
+                className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
+              >
+                <img
+                  src={member.img}
+                  alt={member.name}
+                  className="w-48 h-48 rounded-full object-contain bg-[#F2F0EF] border-4 border-[#8B0000] mb-4"
+                />
+                <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
+
+              </div>
+            ))}
+          </div>
+        </div>
+
+                                {/* web TEAM SECTION */}
+                                <div className="w-full flex flex-col items-center pb-16 mt-8">
+          <h2
+            className="font-rye text-[#8B0000] text-center text-4xl md:text-5xl mb-10"
+            style={{ textShadow: "2px 2px 4px rgba(0,0,0,0.5)" }}
+          >
+            WEB DEVELOPERS
+          </h2>
+
+          <div className="flex flex-wrap justify-center gap-10 px-6">
+            {web.map((member, index) => (
+              <div
+                key={index}
+                className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
+              >
+                <img
+                  src={member.img}
+                  alt={member.name}
+                  className="w-48 h-48 rounded-full object-contain bg-[#F2F0EF] border-4 border-[#8B0000] mb-4"
+                />
+                <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
+
+              </div>
+            ))}
+          </div>
+        </div>
+
 
                 {/* MEDIA TEAM SECTION */}
                 <div className="w-full flex flex-col items-center pb-16 mt-8">
@@ -467,11 +856,11 @@ export default function Team() {
             className="font-rye text-[#8B0000] text-center text-4xl md:text-5xl mb-10"
             style={{ textShadow: "2px 2px 4px rgba(0,0,0,0.5)" }}
           >
-            MEDIA TEAM
+            MEDIA HEADS
           </h2>
 
           <div className="flex flex-wrap justify-center gap-10 px-6">
-            {mediaTeam.map((member, index) => (
+            {media.map((member, index) => (
               <div
                 key={index}
                 className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
@@ -479,50 +868,26 @@ export default function Team() {
                 <img
                   src={member.img}
                   alt={member.name}
-                  className="w-48 h-48 rounded-full object-cover border-4 border-[#8B0000] mb-4"
+                  className="w-48 h-48 rounded-full object-contain bg-[#F2F0EF] border-4 border-[#8B0000] mb-4"
                 />
                 <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
-                <p className="text-[#8B0000] text-sm mb-2">{member.title}</p>
 
-                <a
-                  href={member.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-red-700"
-                >
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="26"
-                    height="26"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    className="text-[#8B0000]"
-                  >
-                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-                    <rect x="2" y="9" width="4" height="12"></rect>
-                    <circle cx="4" cy="4" r="2"></circle>
-                  </svg>
-                </a>
               </div>
             ))}
           </div>
         </div>
 
-                {/* MEDIA TEAM SECTION */}
+                {/* Hospitality TEAM SECTION */}
                 <div className="w-full flex flex-col items-center pb-16 mt-8">
           <h2
             className="font-rye text-[#8B0000] text-center text-4xl md:text-5xl mb-10"
             style={{ textShadow: "2px 2px 4px rgba(0,0,0,0.5)" }}
           >
-            MEDIA TEAM
+            HOSPITALITY HEADS 
           </h2>
 
           <div className="flex flex-wrap justify-center gap-10 px-6">
-            {mediaTeam.map((member, index) => (
+            {hosp.map((member, index) => (
               <div
                 key={index}
                 className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
@@ -530,50 +895,26 @@ export default function Team() {
                 <img
                   src={member.img}
                   alt={member.name}
-                  className="w-48 h-48 rounded-full object-cover border-4 border-[#8B0000] mb-4"
+                  className="w-48 h-48 rounded-full object-contain bg-[#F2F0EF] border-4 border-[#8B0000] mb-4"
                 />
                 <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
-                <p className="text-[#8B0000] text-sm mb-2">{member.title}</p>
 
-                <a
-                  href={member.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-red-700"
-                >
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="26"
-                    height="26"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    className="text-[#8B0000]"
-                  >
-                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-                    <rect x="2" y="9" width="4" height="12"></rect>
-                    <circle cx="4" cy="4" r="2"></circle>
-                  </svg>
-                </a>
               </div>
             ))}
           </div>
         </div>
 
-                {/* MEDIA TEAM SECTION */}
+                {/* catalogue TEAM SECTION */}
                 <div className="w-full flex flex-col items-center pb-16 mt-8">
           <h2
             className="font-rye text-[#8B0000] text-center text-4xl md:text-5xl mb-10"
             style={{ textShadow: "2px 2px 4px rgba(0,0,0,0.5)" }}
           >
-            MEDIA TEAM
+            CATALOGUE HEAD
           </h2>
 
           <div className="flex flex-wrap justify-center gap-10 px-6">
-            {mediaTeam.map((member, index) => (
+            {cat.map((member, index) => (
               <div
                 key={index}
                 className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
@@ -581,50 +922,26 @@ export default function Team() {
                 <img
                   src={member.img}
                   alt={member.name}
-                  className="w-48 h-48 rounded-full object-cover border-4 border-[#8B0000] mb-4"
+                  className="w-48 h-48 rounded-full object-contain bg-[#F2F0EF] border-4 border-[#8B0000] mb-4"
                 />
                 <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
-                <p className="text-[#8B0000] text-sm mb-2">{member.title}</p>
 
-                <a
-                  href={member.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-red-700"
-                >
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="26"
-                    height="26"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    className="text-[#8B0000]"
-                  >
-                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-                    <rect x="2" y="9" width="4" height="12"></rect>
-                    <circle cx="4" cy="4" r="2"></circle>
-                  </svg>
-                </a>
               </div>
             ))}
           </div>
         </div>
 
-                {/* MEDIA TEAM SECTION */}
-                <div className="w-full flex flex-col items-center pb-16 mt-8">
+                        {/* logistics TEAM SECTION */}
+                        <div className="w-full flex flex-col items-center pb-16 mt-8">
           <h2
             className="font-rye text-[#8B0000] text-center text-4xl md:text-5xl mb-10"
             style={{ textShadow: "2px 2px 4px rgba(0,0,0,0.5)" }}
           >
-            MEDIA TEAM
+            LOGISTICS HEADS
           </h2>
 
           <div className="flex flex-wrap justify-center gap-10 px-6">
-            {mediaTeam.map((member, index) => (
+            {log.map((member, index) => (
               <div
                 key={index}
                 className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
@@ -632,85 +949,10 @@ export default function Team() {
                 <img
                   src={member.img}
                   alt={member.name}
-                  className="w-48 h-48 rounded-full object-cover border-4 border-[#8B0000] mb-4"
+                  className="w-64 h-64 rounded-full object-contain bg-[#F2F0EF] bg-[#F2F0EF] border-4 border-[#8B0000] mb-4"
                 />
                 <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
-                <p className="text-[#8B0000] text-sm mb-2">{member.title}</p>
 
-                <a
-                  href={member.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-red-700"
-                >
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="26"
-                    height="26"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    className="text-[#8B0000]"
-                  >
-                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-                    <rect x="2" y="9" width="4" height="12"></rect>
-                    <circle cx="4" cy="4" r="2"></circle>
-                  </svg>
-                </a>
-              </div>
-            ))}
-          </div>
-        </div>
-
-                {/* MEDIA TEAM SECTION */}
-                <div className="w-full flex flex-col items-center pb-16 mt-8">
-          <h2
-            className="font-rye text-[#8B0000] text-center text-4xl md:text-5xl mb-10"
-            style={{ textShadow: "2px 2px 4px rgba(0,0,0,0.5)" }}
-          >
-            MEDIA TEAM
-          </h2>
-
-          <div className="flex flex-wrap justify-center gap-10 px-6">
-            {mediaTeam.map((member, index) => (
-              <div
-                key={index}
-                className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
-              >
-                <img
-                  src={member.img}
-                  alt={member.name}
-                  className="w-48 h-48 rounded-full object-cover border-4 border-[#8B0000] mb-4"
-                />
-                <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
-                <p className="text-[#8B0000] text-sm mb-2">{member.title}</p>
-
-                <a
-                  href={member.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-red-700"
-                >
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="26"
-                    height="26"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    className="text-[#8B0000]"
-                  >
-                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-                    <rect x="2" y="9" width="4" height="12"></rect>
-                    <circle cx="4" cy="4" r="2"></circle>
-                  </svg>
-                </a>
               </div>
             ))}
           </div>
