@@ -187,6 +187,8 @@
 import React, { useEffect, useState } from "react"
 import DastaanEKhel from "../components/dastaan-e-khel"
 import NamasteAnimation from "../components/NamasteAnimation"
+import ComingSoon from "../components/comingsoon"
+import Navbar from "../components/navbar"
 
 export default function RaunakPage() {
   const [showAnimation, setShowAnimation] = useState(true)
@@ -209,6 +211,7 @@ export default function RaunakPage() {
 
   return (
     <main className="min-h-screen bg-black relative overflow-hidden">
+      
       {/* Step 1: Show Namaste first */}
       {showAnimation && <NamasteAnimation />}
 
@@ -218,7 +221,9 @@ export default function RaunakPage() {
           fadeInNext ? 'opacity-100' : 'opacity-0'
         }`}
       >
-        <DastaanEKhel />
+        <Navbar />
+        <ComingSoon />
+        {/* <DastaanEKhel /> */}
       </div>
     </main>
   )
