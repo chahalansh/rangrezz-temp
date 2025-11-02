@@ -340,6 +340,10 @@ export default function Team() {
       img: "/images/team_members_svg/teammembers/manya_fh.svg",
       linkedin: "https://www.linkedin.com/in/priya-verma",
     },
+
+  ];
+
+  const pres = [
     {
       name: "Mukul Garg",
       title: "C2S2 President",
@@ -347,6 +351,7 @@ export default function Team() {
       linkedin: "https://www.linkedin.com/in/rohan-singh",
     },
   ];
+
 
   const strMan = [
     {
@@ -690,11 +695,40 @@ export default function Team() {
             className="font-rye text-[#8B0000] text-center text-4xl md:text-5xl mb-10"
             style={{ textShadow: "2px 2px 4px rgba(0,0,0,0.5)" }}
           >
-            STUDENT LEADS
+            FEST HEADS
           </h2>
 
           <div className="flex flex-wrap justify-center gap-10 px-6">
             {stLeads.map((member, index) => (
+              <div
+                key={index}
+                className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[320px] transition-transform duration-300 hover:scale-105"
+              >
+                <img
+                  src={member.img}
+                  alt={member.name}
+                  className="w-80 h-80 object-contain bg-[#F2F0EF] rounded-full border-4 border-[#8B0000] mb-4"
+                  style={{ display: 'block' }}
+                />
+                <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
+                {/* <p className="text-[#8B0000] text-sm mb-2">{member.title}</p> */}
+
+              </div>
+            ))}
+          </div>
+        </div>
+
+                        {/* Student leads  SECTION */}
+                        <div className="w-full flex flex-col items-center pb-16 mt-8">
+          <h2
+            className="font-rye text-[#8B0000] text-center text-4xl md:text-5xl mb-10"
+            style={{ textShadow: "2px 2px 4px rgba(0,0,0,0.5)" }}
+          >
+            C2S2 PRESIDENT / TECHNICAL ADVISOR
+          </h2>
+
+          <div className="flex flex-wrap justify-center gap-10 px-6">
+            {pres.map((member, index) => (
               <div
                 key={index}
                 className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
@@ -702,11 +736,11 @@ export default function Team() {
                 <img
                   src={member.img}
                   alt={member.name}
-                  className="w-80 h-72 object-contain bg-[#F2F0EF] rounded-full border-4 border-[#8B0000] mb-4"
+                  className="w-64 h-64 object-cover bg-[#F2F0EF] rounded-full border-4 border-[#8B0000] mb-4"
                   style={{ display: 'block' }}
                 />
                 <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
-                <p className="text-[#8B0000] text-sm mb-2">{member.title}</p>
+                {/* <p className="text-[#8B0000] text-sm mb-2">{member.title}</p> */}
 
               </div>
             ))}
@@ -731,7 +765,7 @@ export default function Team() {
                 <img
                   src={member.img}
                   alt={member.name}
-                  className="w-56 h-57 rounded-full object-cover border-4 border-[#8B0000] mb-4"
+                  className="w-64 h-64 rounded-full bg-[#F2F0EF] object-contain border-4 border-[#8B0000] mb-4"
                 />
                 <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
 
@@ -759,7 +793,7 @@ export default function Team() {
                 <img
                   src={member.img}
                   alt={member.name}
-                  className="w-48 h-48 rounded-full object-contain bg-[#F2F0EF] border-4 border-[#8B0000] mb-4"
+                  className="w-64 h-64 rounded-full object-contain bg-[#F2F0EF] border-4 border-[#8B0000] mb-4"
                 />
                 <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
 
@@ -786,7 +820,7 @@ export default function Team() {
                 <img
                   src={member.img}
                   alt={member.name}
-                  className="w-48 h-48 rounded-full object-contain bg-[#F2F0EF] border-4 border-[#8B0000] mb-4"
+                  className="w-64 h-64 rounded-full object-contain bg-[#F2F0EF] border-4 border-[#8B0000] mb-4"
                 />
                 <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
 
@@ -813,7 +847,7 @@ export default function Team() {
                 <img
                   src={member.img}
                   alt={member.name}
-                  className="w-48 h-48 rounded-full object-contain bg-[#F2F0EF] border-4 border-[#8B0000] mb-4"
+                  className="w-64 h-64 rounded-full object-contain bg-[#F2F0EF] border-4 border-[#8B0000] mb-4"
                 />
                 <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
 
@@ -840,7 +874,7 @@ export default function Team() {
                 <img
                   src={member.img}
                   alt={member.name}
-                  className="w-48 h-48 rounded-full object-contain bg-[#F2F0EF] border-4 border-[#8B0000] mb-4"
+                  className="w-64 h-64 rounded-full object-contain bg-[#F2F0EF] border-4 border-[#8B0000] mb-4"
                 />
                 <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
 
@@ -868,7 +902,7 @@ export default function Team() {
                 <img
                   src={member.img}
                   alt={member.name}
-                  className="w-48 h-48 rounded-full object-contain bg-[#F2F0EF] border-4 border-[#8B0000] mb-4"
+                  className="w-64 h-64 rounded-full object-contain bg-[#F2F0EF] border-4 border-[#8B0000] mb-4"
                 />
                 <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
 
@@ -895,7 +929,7 @@ export default function Team() {
                 <img
                   src={member.img}
                   alt={member.name}
-                  className="w-48 h-48 rounded-full object-contain bg-[#F2F0EF] border-4 border-[#8B0000] mb-4"
+                  className="w-64 h-64 rounded-full object-contain bg-[#F2F0EF] border-4 border-[#8B0000] mb-4"
                 />
                 <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
 
@@ -922,7 +956,7 @@ export default function Team() {
                 <img
                   src={member.img}
                   alt={member.name}
-                  className="w-48 h-48 rounded-full object-contain bg-[#F2F0EF] border-4 border-[#8B0000] mb-4"
+                  className="w-64 h-64 rounded-full object-contain bg-[#F2F0EF] border-4 border-[#8B0000] mb-4"
                 />
                 <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
 
