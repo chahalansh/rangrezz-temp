@@ -287,7 +287,7 @@ export default function Team() {
       img: "/images/Team/new_2025/neelam_mam_new.png",
     },
     {
-      name: "Mr. Saksham",
+      name: "Dr. Saksham Sahni",
       img: "/images/Team/new_2025/neelam_mam_new.png",
     },
     {
@@ -674,12 +674,12 @@ export default function Team() {
             {facultyCo.map((member, index) => (
               <div
                 key={index}
-                className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
+                className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[320px] transition-transform duration-300 hover:scale-105"
               >
                 <img
                   src={member.img}
                   alt={member.name}
-                  className="w-58 h-58 rounded-full object-cover border-4 border-[#8B0000] mb-4"
+                  className="w-80 h-80 rounded-full object-cover border-4 border-[#8B0000] mb-4"
                 />
                 <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
                 {/* <p className="text-[#8B0000] text-sm mb-2">{member.title}</p> */}
