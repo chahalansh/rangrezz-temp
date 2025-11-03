@@ -8,7 +8,7 @@ const Navbar = () => {
       <div className="container mx-auto flex flex-wrap lg:flex-nowrap items-center justify-between lg:gap-3 xl:gap-4 2xl:gap-6">
         {/* Left Logo Section */}
         <div className="flex items-center w-[50%] sm:w-auto lg:w-auto lg:gap-2">
-          <div className="flex items-center md:hidden lg:hidden w-[10%] sm:w-auto">
+          <div className="flex items-center md:hidden lg:hidden w-[20%] sm:w-auto">
             <img
               src="images/logos/chitkara.png"
               alt="Chitkara Logo debug"
@@ -147,11 +147,13 @@ const Navbar = () => {
     className="lg:hidden mt-4 p-4 bg-black bg-opacity-70 rounded-lg shadow-lg"
     style={{
       color: '#feeebe',
-      width: '350px',
-      height: '380px',
+      width: '360px',
+      height: '390px',
       position: 'absolute',
+      left: '50%',
+      transform: 'translateX(-50%)',
       top: '60px',  // adjust based on navbar height
-      right: '1rem',  // align to right with some margin
+      // right: '1rem',  // align to right with some margin
       display: 'flex',
       flexWrap: 'wrap',
       justifyContent: 'center',

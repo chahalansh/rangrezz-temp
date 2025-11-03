@@ -5,23 +5,46 @@ import React, { useEffect, useState } from 'react';
 const CurtainAnimation = ({ onStart, onFinished }) => {
   const [animate, setAnimate] = useState(false);
 
+  // useEffect(() => {
+  //   // Start animation after 1s delay
+  //   const startTimer = setTimeout(() => {
+  //     setAnimate(true);
+  //     if (onStart) onStart();
+  //   }, 1000);
+
+  //   // Call onFinished after 6s (curtain slide duration)
+  //   const finishTimer = setTimeout(() => {
+  //     if (onFinished) onFinished();
+  //   }, 7000); // 1s delay + 6s animation
+
+  //   return () => {
+  //     clearTimeout(startTimer);
+  //     clearTimeout(finishTimer);
+  //   };
+  // }, [onStart, onFinished]);
+
   useEffect(() => {
     // Start animation after 1s delay
     const startTimer = setTimeout(() => {
       setAnimate(true);
-      if (onStart) onStart();
+  
+      // Delay calling onStart slightly, so curtains start moving first
+      setTimeout(() => {
+        if (onStart) onStart();
+      }, 800); // adjust this delay (0.8s looks good)
     }, 1000);
-
-    // Call onFinished after 6s (curtain slide duration)
+  
+    // Call onFinished after 7s
     const finishTimer = setTimeout(() => {
       if (onFinished) onFinished();
-    }, 7000); // 1s delay + 6s animation
-
+    }, 7000);
+  
     return () => {
       clearTimeout(startTimer);
       clearTimeout(finishTimer);
     };
   }, [onStart, onFinished]);
+  
 
   const leftCurtainClasses = `absolute flex top-[-10%] w-full h-[110%] justify-start transition-transform duration-[6000ms] ${
     animate ? '-translate-x-[150vw] scale-x-0' : '-translate-x-[5vw]'
