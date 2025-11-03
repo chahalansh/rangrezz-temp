@@ -433,7 +433,7 @@ export default function Team() {
   const graph = [
     {
       name: "Aditi Saini",
-      img: "/images/Team/new_2025/ashoksir.jpeg",
+      img: "/images/team_members_svg/Sortedpng/aditi_gd.png",
     },
     {
       name: "Arshia Sharma",
