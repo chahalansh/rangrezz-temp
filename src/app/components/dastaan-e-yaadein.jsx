@@ -201,7 +201,7 @@ export default function DastaanEYaadein() {
   const images17 = Array.from({ length: 12 }, (_, i) => `/images/yaadein/2017/${i + 1}.png`)
   const images18 = Array.from({ length: 12 }, (_, i) => `/images/yaadein/2018/${i + 1}.png`)
   const images19 = Array.from({ length: 12 }, (_, i) => `/images/yaadein/2019/${i + 1}.png`)
-  const images24 = Array.from({ length: 12 }, (_, i) => `/images/yaadein/2024/${i + 1}.jpg`)
+  const images24 = Array.from({ length: 12 }, (_, i) => `/images/yaadein/2024/${i + 1}.png`)
 
   return (
     <div className="relative w-full overflow-hidden bg-black">
@@ -209,21 +209,13 @@ export default function DastaanEYaadein() {
       <Navbar />
 
       {/* Background images */}
-      <div className="absolute top-0 left-0 w-full z-0">
-        {/* Top background */}
-        <img
-          src="/images/aboutusbg - Copy.png"
-          alt="background top"
-          className="w-full min-h-[120vh] object-cover object-top"
-        />
-
-        {/* Bottom background */}
-        <img
-          src="/images/Background.png"
-          alt="background bottom"
-          className="w-full min-h-[150vh] object-cover object-top"
-        />
-      </div>
+      <div
+  className="absolute inset-0 z-0 bg-top bg-repeat-y"
+  style={{
+    backgroundImage: "url('/images/Background.png')",
+    backgroundSize: "100% auto",   // Keeps width fixed, height repeats naturally
+  }}
+      ></div>
 
       {/* Main content */}
       <div
