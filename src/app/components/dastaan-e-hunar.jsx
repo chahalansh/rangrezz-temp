@@ -2,13 +2,14 @@
 import React, { useEffect, useState, useRef } from "react"
 import HTMLFlipBook from "react-pageflip"
 import Navbar from "../components/navbar"
+import NamasteAnimation from "../components/NamasteAnimation" 
 
 const eventPosters = [
   { 
     id: 1, 
-    title: "Dastaan-E-Rangmanch",
+    title: "DASTAAN-E-RANGMANCH",
     subtitle: "Proscenium - Stage Play",
-    image: "/images/MajorEvents/fringe.png",
+    image: "/images/MajorEvents/proscenium_new.png",
     descriptionHindi: "जहां रंगमंच सजता है, वहां दास्तां लिखी जाती है।",
     description: "The Proscenium is where tradition meets theatrical brilliance. Watch stories come alive as actors bring their characters to life with poise, precision, and power. Each play is a journey that transcends time and emotion.",
     registrationFee: "₹4,000",
@@ -22,9 +23,9 @@ const eventPosters = [
   },
   { 
     id: 2, 
-    title: "Dastaan-E-Rangmanch",
+    title: "DASTAAN-E-AWAAM",
     subtitle: "Nukkad Natak - Street Play",
-    image: "/images/MajorEvents/improv.png",
+    image: "/images/MajorEvents/nukkad_natak.png",
     descriptionHindi: "जब आवाज सच बोलती है, तो दुनिया सुनने लगती है।",
     description: "Bold. Raw. Real. The Nukkad Natak captures the pulse of the people and the power of truth. It's theatre in its truest form - performed in the open, for the people, by the people - where every shout, gesture, and silence carries a message that moves hearts.",
     registrationFee: "₹3,500",
@@ -38,9 +39,9 @@ const eventPosters = [
   },
   { 
     id: 3, 
-    title: "Dastaan-E-Rangmanch",
+    title: "DASTAAN-E-SUR",
     subtitle: "Musical Theatre",
-    image: "/images/MajorEvents/Musical.png",
+    image: "/images/MajorEvents/musical_theatre.png",
     description: "When words fall short, music takes over. Musical Theatre blends storytelling, rhythm, and movement into an unforgettable experience. Feel the harmony of emotion and melody as performers create a spectacle that moves both heart and soul.",
     registrationFee: "₹2,500",
     prizePool: "₹45,000",
@@ -52,8 +53,9 @@ const eventPosters = [
   },
   { 
     id: 4, 
-    title: "Monologue - One Soul, One Story",
-    image: "/images/MajorEvents/openmike.png",
+    title: "ROOH-E-DASTAAN",
+    subtitle: "The Monologue Act",
+    image: "/images/MajorEvents/monologue.png",
     description: "For those who dare to hold the stage alone - where a single performer becomes the storyteller, the character, and the emotion. The Monologue event is a tribute to solo artistry, where one voice commands the silence and transforms it into a world of imagination.",
     registrationFee: "₹500",
     prizePool: "₹22,000",
@@ -65,8 +67,9 @@ const eventPosters = [
   },
   { 
     id: 5, 
-    title: "Alfaaz - Open Mic",
-    image: "/images/MajorEvents/standup.png",
+    title: "DASTAAN-E-ALFAAZ",
+    subtitle: "Open Mic",
+    image: "/images/MajorEvents/alfaaz.png",
     description: "Every word has a heartbeat. Dastaan-e-Alfaaz, Rangrezz's Open Mic, celebrates the courage to express and the beauty of authenticity. Poetry, music, or story — whatever your medium, this is where every voice finds its echo and every story finds its listener.",
     registrationFee: "₹500",
     prizePool: "₹15,000 (Five Prizes of ₹3,000 each)",
@@ -111,6 +114,8 @@ export default function DastaanEHunar() {
   const [hasMounted, setHasMounted] = useState(false)
   const book = useRef()
   const audioRef = useRef(null)
+  const [showNamaste, setShowNamaste] = useState(true);
+
 
   useEffect(() => {
     setHasMounted(true)
@@ -171,9 +176,16 @@ export default function DastaanEHunar() {
             startFadeOut ? 'opacity-0' : 'opacity-100'
           }`}
         >
-          <img src="/images/4.gif" alt="Loading animation" className="w-full h-full object-cover" />
+          {/* <img src="/images/4.gif" alt="Loading animation" className="w-full h-full object-cover" /> */}
         </div>
       )}
+
+      {showNamaste && (
+        <NamasteAnimation onFinished={() => setShowNamaste(false)} />
+      )}
+      
+
+      
 
       <Navbar />
 
@@ -185,7 +197,7 @@ export default function DastaanEHunar() {
             } ${isMobile ? "text-4xl px-4" : "text-5xl md:text-[70px] whitespace-nowrap"}`}
             style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.5)' }}
           >
-            DASTAAN-E-TAMASHA
+            DASTAAN-E-RANGMANCH
           </h1>
         </div>
 
@@ -224,7 +236,7 @@ export default function DastaanEHunar() {
                 <Page number="">
                   <div className="w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-amber-100 to-amber-200 px-6">
                     <h2 className={`font-rye text-[#8B0000] text-center mb-2 ${isMobile ? 'text-2xl' : 'text-2xl mt-2'}`}>
-                      DASTAAN-E-TAMASHA <br /><br />The Talent Stage
+                      DASTAAN-E-RANGMANCH <br /><br />The Talent Stage
                     </h2>
                     <div className="w-24 h-1 bg-amber-900 mx-auto mb-4"></div>
                     <div className={`text-justify ${isMobile ? 'text-[10px]' : 'text-sm'} text-gray-800 leading-relaxed`}>
@@ -358,3 +370,4 @@ export default function DastaanEHunar() {
     </div>
   )
 }
+
