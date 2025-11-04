@@ -53,7 +53,7 @@
 //               className="font-rye transition ease-in-out duration-300 transform hover:scale-110"
 //               style={{ color: '#feeebe' }}
 //             >
-//               Dastaan-E-RaunaQ
+//               Dastaan-E-Raunaq
 //             </a>
 
 //             {/* <a
@@ -173,7 +173,7 @@
 //       Dastaan-E-Tamasha
 //     </a>
 //     <a href="/raunak" onClick={() => setIsMenuOpen(false)} className="w-1/2 text-center hover:underline">
-//       Dastaan-E-RaunaQ
+//       Dastaan-E-Raunaq
 //     </a>
 //     {/* <a href="/khel" onClick={() => setIsMenuOpen(false)} className="w-1/2 text-center hover:underline">
 //       Dastaan-E-Khel
@@ -269,7 +269,7 @@ const Navbar = () => {
               Dastaan-E-Rangmanch
             </a>
             <a href="/raunak" className="font-rye transition ease-in-out duration-300 transform hover:scale-110" style={{ color: '#feeebe' }}>
-              Dastaan-E-RaunaQ
+              Dastaan-E-Raunaq
             </a>
             {/* <a href="/khel" className="font-rye transition ease-in-out duration-300 transform hover:scale-110" style={{ color: '#feeebe' }}>
               Dastaan-E-Khel
@@ -352,7 +352,7 @@ const Navbar = () => {
           <a href="/" onClick={() => setIsMenuOpen(false)} className="w-1/2 text-center hover:underline">Home</a>
           <a href="/#about" onClick={() => setIsMenuOpen(false)} className="w-1/2 text-center hover:underline">About</a>
           <a href="/hunar" onClick={() => setIsMenuOpen(false)} className="w-full text-center hover:underline">Dastaan-E-Rangmanch</a>
-          <a href="/raunak" onClick={() => setIsMenuOpen(false)} className="w-1/2 text-center hover:underline">Dastaan-E-RaunaQ</a>
+          <a href="/raunak" onClick={() => setIsMenuOpen(false)} className="w-1/2 text-center hover:underline">Dastaan-E-Raunaq</a>
           {/* <a href="/khel" onClick={() => setIsMenuOpen(false)} className="w-1/2 text-center hover:underline">Dastaan-E-Khel</a> */}
           <a href="/yaadein" onClick={() => setIsMenuOpen(false)} className="w-full text-center hover:underline">Dastaan-E-Yaadein</a>
           <a href="/team" onClick={() => setIsMenuOpen(false)} className="w-1/2 text-center hover:underline">Our Team</a>
