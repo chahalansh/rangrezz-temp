@@ -60,45 +60,49 @@ export default function Team() {
   const facultyCo = [
     {
       name: "Mr. Sunil Madaan",
-      img: "/images/Team/new_2025/neelam_mam_new.png",
+      img: "/images/osastaff/sunil.png",
     },
     {
       name: "Dr. Saksham Sahni",
-      img: "/images/Team/new_2025/neelam_mam_new.png",
+      img: "/images/osastaff/saksham.png",
     },
     {
       name: "Ms. Gursimran Chauhan",
-      img: "/images/Team/new_2025/neelam_mam_new.png",
+      img: "/images/osastaff/gursimran.png",
     },
     {
       name: "Mr. Kundan",
-      img: "/images/Team/new_2025/neelam_mam_new.png",
+      img: "/images/Team/avatar.png",
     },
     {
       name: "Mr. Manav Bhagat",
-      img: "/images/Team/amisha.png",
+      img: "/images/osastaff/manav.png",
     },
     {
       name: "Mr. Parikshit",
-      img: "/images/Team/amisha.png",
+      img: "/images/osastaff/Parikshit.png",
     },    {
       name: "Mr. Madhav Panchal",
-      img: "/images/Team/amisha.png",
+      img: "/images/osastaff/madhav.png",
     },    {
-      name: "Mr. Aadarsh",
-      img: "/images/Team/amisha.png",
+      name: "Mr. Aadarsh Kumar",
+      img: "/images/osastaff/aadarsh.png",
     },
     {
       name: "Mr. Vikram Sharma",
-      img: "/images/Team/amisha.png",
+      img: "/images/osastaff/vikram.png",
     },
     {
-      name: "Mr. Khayat Sharma",
-      img: "/images/Team/amisha.png",
+      name: "Mr. Khayat Sharma",
+      img: "/images/Team/avatar.png",
     },
     {
       name: "Ms. Gurleen Kaur",
-      img: "/images/Team/amisha.png",
+      img: "/images/Team/avatar.png",
+    },
+    {
+      name: "Mr. Llywellyn Sana Thaoroijam",
+      img: "/images/osastaff/sana.png",
     },
     
   ];
@@ -111,7 +115,7 @@ export default function Team() {
       linkedin: "https://www.linkedin.com/in/aarav-sharma",
     },
     {
-      name: "Ms. Manya Rajput",
+      name: "Manya Rajput",
       title: "Fest Head",
       img: "/images/team_members_svg/Sortedpng/manya_fh.png",
       linkedin: "https://www.linkedin.com/in/priya-verma",
@@ -131,7 +135,7 @@ export default function Team() {
 
   const strMan = [
     {
-      name: "Aman",
+      name: "Aman Vashishtha",
       img: "/images/team_members_svg/Sortedpng/aman_str.png",
     },
     {
@@ -179,7 +183,7 @@ export default function Team() {
       img: "/images/team_members_svg/Sortedpng/kunwarpreet_promo.png",
     },
     {
-      name: "Lakshay",
+      name: "Lakshay Sharma",
       img: "/images/team_members_svg/Sortedpng/lakshay_promo.png",
     },
     {
@@ -201,7 +205,7 @@ export default function Team() {
       img: "/images/team_members_svg/Sortedpng/aavishka_iv.png",
     },
     {
-      name: "Jaskirat",
+      name: "Jaskirat Kaur",
       img: "/images/team_members_svg/Sortedpng/kirat_iv.png",
     },
   ];
@@ -217,15 +221,15 @@ export default function Team() {
     },
     {
       name: "Deetya Rupani",
-      img: "/images/Team/new_2025/ashoksir.jpeg",
+      img: "/images/Team/deetya_gd.png",
     },
     {
-      name: "Jai Rohila",
+      name: "Jai Rohilla",
       img: "/images/team_members_svg/Sortedpng/jai_gd.png",
     },
     {
       name: "Kashvi Kalra",
-      img: "/images/Team/new_2025/neelam_mam_new.png",
+      img: "/images/Team/avatar.png",
     },
     {
       name: "Mudit Singla",
@@ -311,7 +315,7 @@ export default function Team() {
     },
     {
       name: "Lavleen Sahoo",
-      img: "/images/Team/new_2025/ashoksir.jpeg",
+      img: "/images/Team/lavellen_hosp.png",
     },
     {
       name: "Nitin Kumar",
@@ -319,7 +323,7 @@ export default function Team() {
     },
     {
       name: "Pragya Paliwal",
-      img: "/images/Team/new_2025/ashoksir.jpeg",
+      img: "/images/Team/pragya_hosp.png",
     },
     {
       name: "Shefali Sachdeva",
@@ -363,11 +367,11 @@ export default function Team() {
   const stlead = [
     {
       name: "Bhavya Singla",
-      img: "/images/team_members_svg/Sortedpng/aaryan_logistics.png",
+      img: "/images/Team/bhavya_sh.png",
     },
     {
       name: "Harshit Sharma",
-      img: "/images/team_members_svg/Sortedpng/mtansh_log.png",
+      img: "/images/Team/harshil_sh.png",
     },
   ];
 
@@ -466,7 +470,7 @@ export default function Team() {
                 <img
                   src={member.img}
                   alt={member.name}
-                  className="w-80 h-80 rounded-full object-cover border-4 border-[#8B0000] mb-4"
+                  className="w-80 h-80 rounded-full bg-[#F2F0EF] object-cover border-4 border-[#8B0000] mb-4"
                 />
                 <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
                 {/* <p className="text-[#8B0000] text-sm mb-2">{member.title}</p> */}
