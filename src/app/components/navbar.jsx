@@ -56,13 +56,13 @@ const Navbar = () => {
               Dastaan-E-RaunaQ
             </a>
 
-            <a
+            {/* <a
               href="/khel"
               className="font-rye transition ease-in-out duration-300 transform hover:scale-110"
               style={{ color: '#feeebe' }}
             >
               Dastaan-E-Khel
-            </a>
+            </a> */}
 
             <a
               href="/yaadein"
@@ -175,9 +175,9 @@ const Navbar = () => {
     <a href="/raunak" onClick={() => setIsMenuOpen(false)} className="w-1/2 text-center hover:underline">
       Dastaan-E-RaunaQ
     </a>
-    <a href="/khel" onClick={() => setIsMenuOpen(false)} className="w-1/2 text-center hover:underline">
+    {/* <a href="/khel" onClick={() => setIsMenuOpen(false)} className="w-1/2 text-center hover:underline">
       Dastaan-E-Khel
-    </a>
+    </a> */}
     <a href="/yaadein" onClick={() => setIsMenuOpen(false)} className="w-full text-center hover:underline">
       Dastaan-E-Yaadein
     </a>
