@@ -303,7 +303,7 @@ export default function Raunak() {
         {/* Animated frames */}
         <div
           className={`w-full pb-16 mt-8 ${
-            isMobile ? "mt-8 pb-[900px]" : ""
+            isMobile ? "mt-8 pb-[90px]" : ""
           }`}
         >
           <div

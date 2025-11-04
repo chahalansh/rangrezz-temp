@@ -266,7 +266,7 @@ export default function Raunak() {
         {/* Animated frames container */}
         <div
           className={`w-full pb-16 mt-8 ${
-            isMobile ? "mt-8 pb-[900px]" : ""
+            isMobile ? "mt-8 pb-[90px]" : ""
           }`}
         >
           {/* Add pause logic via dynamic class */}
