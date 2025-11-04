@@ -848,6 +848,48 @@ export default function Team() {
 
 
       </div>
+
+      {/* Footer / bottom links */}
+<div className="w-full py-4 font-sans relative z-30">
+  <div className="max-w-6xl mx-auto text-center">
+    <p className="text-black text-lg mb-4 drop-shadow-[2px_2px_4px_rgba(0,0,0,0.8)]">
+      © {new Date().getFullYear()} Rangrezz. All rights reserved.
+    </p>
+
+    <div className="flex justify-center space-x-6 mb-4">
+      <a href="https://instagram.com/rangrezz.ntf" target="_blank" rel="noopener noreferrer">
+        <img
+          src="/icons/black-instagram-icon.svg"
+          className="w-8 pt-2 hover:-translate-y-2 transition duration-100"
+          alt="Instagram"
+        />
+      </a>
+      <a href="https://www.facebook.com/rangrezz.ntf/" target="_blank" rel="noopener noreferrer">
+        <img
+          src="/icons/icons8-facebook.svg"
+          className="w-12 hover:-translate-y-2 transition duration-100"
+          alt="Facebook"
+        />
+      </a>
+      <a href="https://www.x.com/rangrezz_ntf/" target="_blank" rel="noopener noreferrer">
+        <img
+          src="/icons/x.png"
+          className="w-[35px] pt-2 hover:-translate-y-2 transition duration-100"
+          alt="X"
+        />
+      </a>
+    </div>
+
+    <div className="flex flex-col sm:flex-row justify-center gap-2 sm:gap-4 text-black text-sm drop-shadow-[2px_2px_4px_rgba(0,0,0,0.8)]">
+      <a href="https://www.termsfeed.com/live/857c4a2c-d01f-4a7e-b7e1-66542903fb64" target="_blank" rel="noopener noreferrer">
+        <p>Privacy Policy</p>
+      </a>
+      <a href="https://www.termsfeed.com/live/c6b3906f-202d-4f7e-ba0f-c0b74b85b36c" target="_blank" rel="noopener noreferrer">
+        <p>Terms of Service</p>
+      </a>
+    </div>
+  </div>
+</div>
     </div>
   );
 }

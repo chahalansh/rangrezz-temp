@@ -369,7 +369,7 @@ export default function DastaanEHunar() {
             {/* Footer / bottom links */}
 <div className="w-full py-4 font-sans relative z-30">
   <div className="max-w-6xl mx-auto text-center">
-    <p className="text-black text-sm md:text-lg mb-4 drop-shadow-[2px_2px_4px_rgba(0,0,0,0.8)]">
+    <p className="text-black text-[10px] md:text-[14px] mb-4 drop-shadow-[2px_2px_4px_rgba(0,0,0,0.8)]">
       © {new Date().getFullYear()} Rangrezz. All rights reserved.
     </p>
 
@@ -397,7 +397,7 @@ export default function DastaanEHunar() {
       </a>
     </div>
 
-    <div className="flex flex-col sm:flex-row justify-center gap-2 sm:gap-4 text-black text-sm drop-shadow-[2px_2px_4px_rgba(0,0,0,0.8)]">
+    <div className="flex flex-col sm:flex-row justify-center gap-4 sm:gap-2 text-black text-sm drop-shadow-[2px_2px_4px_rgba(0,0,0,0.8)]">
       <a href="https://www.termsfeed.com/live/857c4a2c-d01f-4a7e-b7e1-66542903fb64" target="_blank" rel="noopener noreferrer">
         <p>Privacy Policy</p>
       </a>

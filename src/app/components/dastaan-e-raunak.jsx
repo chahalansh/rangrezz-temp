@@ -256,7 +256,7 @@ export default function DastaanERaunak() {
 
       {/* Mobile Register Button (fixed below carousel) */}
       {isMobile && (
-        <div className="fixed bottom-12 left-1/2 transform -translate-x-1/2 z-50 ">
+        <div className="relative -top-56 flex justify-center items-center z-50">
           <a
             href="https://paym.chitkara.edu.in/rangrezz-2025"
             target="_blank"
@@ -269,7 +269,7 @@ export default function DastaanERaunak() {
       )}
 
       {/* Footer / bottom links */}
-<div className="w-full py-4 font-sans relative z-30">
+<div className="w-full  -mt-44 sm:-mt-44 md:mt-0 py-4 font-sans relative z-30">
   <div className="max-w-6xl mx-auto text-center">
     <p className="text-black text-lg mb-4 drop-shadow-[2px_2px_4px_rgba(0,0,0,0.8)]">
       © {new Date().getFullYear()} Rangrezz. All rights reserved.
