@@ -78,7 +78,7 @@ export default function Team() {
       img: "/images/Team/amisha.png",
     },
     {
-      name: "Mr. Parikshit Prateek",
+      name: "Mr. Parikshit",
       img: "/images/Team/amisha.png",
     },    {
       name: "Mr. Madhav Panchal",
