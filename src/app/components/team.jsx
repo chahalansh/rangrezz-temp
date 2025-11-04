@@ -40,7 +40,7 @@ export default function Team() {
       img: "/images/Team/new_2025/mohit.png",
     },
     {
-      title: "Vice President, Chitkara University",
+      title: "Vice Chancellor, Chitkara University",
       name: "Dr. Sandhir Sharma",
       img: "/images/Team/new_2025/sandhir.jpeg",
     },
