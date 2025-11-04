@@ -173,7 +173,7 @@
 
 import React, { useEffect, useState } from "react"
 import Navbar from "../components/navbar"
-import NamasteAnimation from "../components/namasteanimation"
+import NamasteAnimation from "../components/NamasteAnimation.jsx"
 
 export default function DastaanEYaadein() {
   const [isMobile, setIsMobile] = useState(false)
