@@ -1,5 +1,6 @@
 'use client'
 
+import { Bokor } from "next/font/google";
 import React, { useEffect, useState } from "react"
 
 export default function Team() {
@@ -66,7 +67,7 @@ export default function Team() {
       img: "/images/Team/new_2025/neelam_mam_new.png",
     },
     {
-      name: "Ms. Gursimran Kaur Chauhan",
+      name: "Ms. Gursimran Chauhan",
       img: "/images/Team/new_2025/neelam_mam_new.png",
     },
     {
@@ -810,3 +811,4 @@ export default function Team() {
     </div>
   );
 }
+
