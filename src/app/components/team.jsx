@@ -375,6 +375,15 @@ export default function Team() {
     },
   ];
 
+  const enh = [
+    {
+      name: "Tarnnum Soni",
+      img: "/images/team_members_svg/Sortedpng/tarnum.png",
+    },
+
+  ];
+
+
   return (
     <div className="relative w-full bg-black overflow-visible">
       {/* Background image */}
@@ -794,6 +803,33 @@ export default function Team() {
 
           <div className="flex flex-wrap justify-center gap-10 px-6">
             {stlead.map((member, index) => (
+              <div
+                key={index}
+                className="flex flex-col items-center text-center w-[320px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
+              >
+                <img
+                  src={member.img}
+                  alt={member.name}
+                  className="w-64 h-64 rounded-full object-contain bg-[#F2F0EF] bg-[#F2F0EF] border-4 border-[#8B0000] mb-4"
+                />
+                <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
+
+              </div>
+            ))}
+          </div>
+        </div>
+
+                                        {/* Stage TEAM SECTION */}
+                                        <div className="w-full flex flex-col items-center pb-16 mt-8">
+          <h2
+            className="font-rye text-[#8B0000] text-center text-4xl md:text-5xl mb-10"
+            style={{ textShadow: "2px 2px 4px rgba(0,0,0,0.5)" }}
+          >
+            ENGAGEMENT HEADS
+          </h2>
+
+          <div className="flex flex-wrap justify-center gap-10 px-6">
+            {enh.map((member, index) => (
               <div
                 key={index}
                 className="flex flex-col items-center text-center w-[320px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"

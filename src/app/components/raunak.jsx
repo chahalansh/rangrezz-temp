@@ -17,6 +17,15 @@ export default function Raunak() {
     return () => window.removeEventListener('resize', handleResize);
   }, []);
 
+  // ✅ new frame list
+  const frames = [
+    "/images/raunak-frame-1.png",
+    "/images/raunak-frame-2.png",
+    "/images/raunak-frame-3.png",
+    "/images/raunak-frame-4.png",
+    "/images/raunak-frame-5.png",
+  ];
+
   return (
     <div className="relative w-full bg-black overflow-visible">
       {/* Background image */}
@@ -51,15 +60,19 @@ export default function Raunak() {
           </div>
         </div>
 
-        {/* Animated frames container */}
+        {/* Animated frames */}
         <div
           className={`w-full pb-16 mt-8 ${
             isMobile ? "mt-8 pb-[90px]" : ""
           }`}
         >
-          {/* Add pause logic via dynamic class */}
-          <div className={`animate-marquee flex gap-0 w-max ${isPaused ? "paused" : ""}`}>
-            {[1,2,3,4,5].map((i) => (
+          <div
+            className={`flex gap-0 w-max animate-marquee ${
+              isPaused ? "paused" : ""
+            }`}
+          >
+            {/* ✅ first set */}
+            {frames.map((frame, i) => (
               <div
                 key={i}
                 className="flex-shrink-0 relative group cursor-pointer"
@@ -67,15 +80,15 @@ export default function Raunak() {
                 onMouseLeave={() => setIsPaused(false)}
               >
                 <img
-                  src="/images/framefinal.png"
-                  alt={`frame ${i}`}
-                  className={`object-contain ${
+                  src={frame}
+                  alt={`frame ${i + 1}`}
+                  className={`object-contain transition-transform duration-300 group-hover:scale-105 ${
                     isMobile
                       ? "w-[460px] h-[640px]"
                       : "w-[400px] h-[550px] md:w-[860px] md:h-[580px]"
                   }`}
                 />
-                {/* Hover button */}
+
                 <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                   <a
                     href="https://paym.chitkara.edu.in/rangrezz-2025"
@@ -89,7 +102,8 @@ export default function Raunak() {
               </div>
             ))}
 
-            {[1,2,3,4,5].map((i) => (
+            {/* ✅ duplicate set for infinite loop */}
+            {frames.map((frame, i) => (
               <div
                 key={`dup-${i}`}
                 className="flex-shrink-0 relative group cursor-pointer"
@@ -97,15 +111,15 @@ export default function Raunak() {
                 onMouseLeave={() => setIsPaused(false)}
               >
                 <img
-                  src="/images/frame.png"
-                  alt={`frame duplicate ${i}`}
-                  className={`object-contain ${
+                  src={frame}
+                  alt={`frame duplicate ${i + 1}`}
+                  className={`object-contain transition-transform duration-300 group-hover:scale-105 ${
                     isMobile
                       ? "w-[460px] h-[640px]"
                       : "w-[400px] h-[550px] md:w-[860px] md:h-[580px]"
                   }`}
                 />
-                {/* Hover button */}
+
                 <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                   <a
                     href="https://paym.chitkara.edu.in/rangrezz-2025"
