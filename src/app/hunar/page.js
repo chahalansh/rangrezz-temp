@@ -1,42 +1,36 @@
-// 'use client'
-
-// import React from "react"
-// import DastaanEHunar from "../components/dastaan-e-hunar"
-
-// export default function KhelPage() {
-//   return (
-//     <div className="bg-black min-h-screen">
-//       <DastaanEHunar />
-//     </div>
-//   )
-// }
-
-
 'use client'
 
-import React,{useEffect,useState} from "react"
+import React, { useEffect, useState } from "react"
 import DastaanEHunar from "../components/dastaan-e-hunar"
-import NamasteAnimation from "../components/NamasteAnimation";
+import NamasteAnimation from "../components/NamasteAnimation"
 
-export default function RaunakPage() {
-const [showAnimation, setShowAnimation] = useState(true);
+export default function HunarPage() {
+  const [showAnimation, setShowAnimation] = useState(true)
 
-useEffect(() => {
-  // Wait for Namaste animation (~3.5s + buffer)
-  const timer = setTimeout(() => {
-    setShowAnimation(false);
-  }, 3500); // 4 seconds total
+  useEffect(() => {
+    // Wait for Namaste animation (~3.5s + buffer)
+    const timer = setTimeout(() => {
+      setShowAnimation(false)
+    }, 3500)
 
-  return () => clearTimeout(timer);
-}, []);
+    return () => clearTimeout(timer)
+  }, [])
 
   return (
-    <>
-      <main className="min-h-screen bg-black relative overflow-hidden">
-          <DastaanEHunar />
-        </main>
-        </>
-      );
-    }
+    <main className="relative min-h-screen overflow-hidden">
+      
+      {/* ✅ Page Always Rendered */}
+      <div className="relative z-0">
+        <DastaanEHunar />
+      </div>
 
-    
+      {/* ✅ Namaste overlay (fades away) */}
+      {showAnimation && (
+        <div className="absolute inset-0 z-50 pointer-events-none">
+          <NamasteAnimation />
+        </div>
+      )}
+
+    </main>
+  )
+}
