@@ -37,22 +37,22 @@ export default function Team() {
     {
       title: "Vice President, Chitkara University",
       name: "Mr. Mohit Chitkara",
-      img: "/images/Team/new_2025/neelam_mam_new.png",
+      img: "/images/Team/new_2025/mohit.png",
     },
     {
-      title: "Vice President, Chitkara University",
-      name: "Dr. Sandeep Sharma",
-      img: "/images/Team/new_2025/neelam_mam_new.png",
+      title: "Vice Chancellor, Chitkara University",
+      name: "Dr. Sandhir Sharma",
+      img: "/images/Team/new_2025/sandhir.jpeg",
     },
     {
-      title: "Vice President, Chitkara University",
+      title: "Registrar, Chitkara University",
       name: "Lt Col (Dr) Rakesh Sharma (Retd)",
-      img: "/images/Team/new_2025/neelam_mam_new.png",
+      img: "/images/Team/new_2025/rakesh.jpg",
     },
     {
-      title: "Organizing Chairperson",
+      title: "Dean, OSA & Programme Coordinator, NSS, Chitkara University, Punjab",
       name: "Dr. Neelam Verma",
-      img: "/images/Team/new_2025/neelam_mam_new.png",
+      img: "/images/Team/new_2025/neelam.png",
     },
   ];
 
@@ -138,7 +138,7 @@ export default function Team() {
       img: "/images/team_members_svg/Sortedpng/khushi_str.png",
     },
     {
-      name: "Ms. Parneet Kaur",
+      name: "Parneet Kaur",
       img: "/images/team_members_svg/Sortedpng/parneet_str.png",
     },
     {
@@ -357,6 +357,17 @@ export default function Team() {
       img: "/images/team_members_svg/Sortedpng/vaibhav_log.png",
     },
     
+  ];
+
+  const stlead = [
+    {
+      name: "Bhavya Singla",
+      img: "/images/team_members_svg/Sortedpng/aaryan_logistics.png",
+    },
+    {
+      name: "Harshit Sharma",
+      img: "/images/team_members_svg/Sortedpng/mtansh_log.png",
+    },
   ];
 
   return (
@@ -751,6 +762,33 @@ export default function Team() {
 
           <div className="flex flex-wrap justify-center gap-10 px-6">
             {log.map((member, index) => (
+              <div
+                key={index}
+                className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
+              >
+                <img
+                  src={member.img}
+                  alt={member.name}
+                  className="w-64 h-64 rounded-full object-contain bg-[#F2F0EF] bg-[#F2F0EF] border-4 border-[#8B0000] mb-4"
+                />
+                <h3 className="font-rye text-[#8B0000] text-xl">{member.name}</h3>
+
+              </div>
+            ))}
+          </div>
+        </div>
+
+                                {/* Stage TEAM SECTION */}
+                                <div className="w-full flex flex-col items-center pb-16 mt-8">
+          <h2
+            className="font-rye text-[#8B0000] text-center text-4xl md:text-5xl mb-10"
+            style={{ textShadow: "2px 2px 4px rgba(0,0,0,0.5)" }}
+          >
+            STAGE HEADS
+          </h2>
+
+          <div className="flex flex-wrap justify-center gap-10 px-6">
+            {stlead.map((member, index) => (
               <div
                 key={index}
                 className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
