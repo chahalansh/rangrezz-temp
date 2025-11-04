@@ -194,14 +194,10 @@ export default function Theme() {
                 <div className="mt-3 sm:mt-4 px-2 sm:px-4">
                   <p className="font-rye text-[0.53rem] sm:text-[14px] md:text-lg leading-relaxed text-[#600001] font-extrabold">
                     <b>
-                      Chitkara University takes pride in its rich legacy and
-                      vibrant culture, inviting you to dive into the enchanting
-                      experience of Rangrezz 2025. As India&apos;s largest
-                      theatre festival, Rangrezz serves as a platform where
-                      memories transform into powerful performances. Here,
-                      emotions take center stage, and stories come to life,
-                      creating a unique tapestry of expression. Rangrezz 2025
-                      embraces the theme{" "}
+                      When memories seek voices, the stage awaits... Rangrezz 2025 opens its arms to you!”
+Welcome to Rangrezz 2025, the grand stage of Chitkara University’s National Theatre Fest, where every heartbeat syncs with rhythm, every story finds expression, and every performance becomes a lasting memory.
+This year’s theme – Dastaan: Journey in Rhythm, Stories in Motion – celebrates the flow of emotions, movement, and stories that connect us all.
+Here, theatre transcends words, art finds soul, and silence turns into stories that echo beyond the curtain.{" "}
                       <strong>
                         Dastaan — Journey in Rhythm, Stories in Motion
                       </strong>{" "}
