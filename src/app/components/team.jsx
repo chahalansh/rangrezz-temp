@@ -66,7 +66,7 @@ export default function Team() {
       img: "/images/Team/new_2025/neelam_mam_new.png",
     },
     {
-      name: "Ms. Simran",
+      name: "Ms. Gursimran Kaur Chauhan",
       img: "/images/Team/new_2025/neelam_mam_new.png",
     },
     {
