@@ -51,7 +51,7 @@ export default function Team() {
       img: "/images/Team/new_2025/rakesh.jpg",
     },
     {
-      title: "Dean, OSA & Programme Coordinator, NSS, Chitkara University, Punjab",
+      title: "Organising Chairperson\n Dean, OSA & Programme Coordinator, NSS, Chitkara University, Punjab",
       name: "Dr. Neelam Verma",
       img: "/images/Team/new_2025/neelam.png",
     },
@@ -440,7 +440,7 @@ export default function Team() {
                 <h2 className="font-rye text-[#8B0000] text-3xl md:text-4xl">
                   {member.name}
                 </h2>
-                <h2 className="font-serif text-[#8B0000] text-3xl md:text-4xl">
+                <h2 className="font-serif text-[#8B0000] text-3xl md:text-4xl whitespace-pre-line">
                   {member.title}
                 </h2>
 
@@ -465,7 +465,7 @@ export default function Team() {
             {facultyCo.map((member, index) => (
               <div
                 key={index}
-                className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[320px] transition-transform duration-300 hover:scale-105"
+                className="flex flex-col items-center text-center w-[360px] sm:w-[240px] md:w-[320px] transition-transform duration-300 hover:scale-105"
               >
                 <img
                   src={member.img}
@@ -493,7 +493,7 @@ export default function Team() {
             {stLeads.map((member, index) => (
               <div
                 key={index}
-                className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[320px] transition-transform duration-300 hover:scale-105"
+                className="flex flex-col items-center text-center w-[320px] sm:w-[240px] md:w-[320px] transition-transform duration-300 hover:scale-105"
               >
                 <img
                   src={member.img}
@@ -522,7 +522,7 @@ export default function Team() {
             {pres.map((member, index) => (
               <div
                 key={index}
-                className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
+                className="flex flex-col items-center text-center w-[320px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
               >
                 <img
                   src={member.img}
@@ -551,7 +551,7 @@ export default function Team() {
             {strMan.map((member, index) => (
               <div
                 key={index}
-                className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
+                className="flex flex-col items-center text-center w-[320px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
               >
                 <img
                   src={member.img}
@@ -579,7 +579,7 @@ export default function Team() {
             {promoTeam.map((member, index) => (
               <div
                 key={index}
-                className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
+                className="flex flex-col items-center text-center w-[320px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
               >
                 <img
                   src={member.img}
@@ -606,7 +606,7 @@ export default function Team() {
             {inVal.map((member, index) => (
               <div
                 key={index}
-                className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
+                className="flex flex-col items-center text-center w-[320px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
               >
                 <img
                   src={member.img}
@@ -633,7 +633,7 @@ export default function Team() {
             {graph.map((member, index) => (
               <div
                 key={index}
-                className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
+                className="flex flex-col items-center text-center w-[320px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
               >
                 <img
                   src={member.img}
@@ -660,7 +660,7 @@ export default function Team() {
             {web.map((member, index) => (
               <div
                 key={index}
-                className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
+                className="flex flex-col items-center text-center w-[320px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
               >
                 <img
                   src={member.img}
@@ -688,7 +688,7 @@ export default function Team() {
             {media.map((member, index) => (
               <div
                 key={index}
-                className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
+                className="flex flex-col items-center text-center w-[320px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
               >
                 <img
                   src={member.img}
@@ -715,7 +715,7 @@ export default function Team() {
             {hosp.map((member, index) => (
               <div
                 key={index}
-                className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
+                className="flex flex-col items-center text-center w-[320px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
               >
                 <img
                   src={member.img}
@@ -742,7 +742,7 @@ export default function Team() {
             {cat.map((member, index) => (
               <div
                 key={index}
-                className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
+                className="flex flex-col items-center text-center w-[320px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
               >
                 <img
                   src={member.img}
@@ -769,7 +769,7 @@ export default function Team() {
             {log.map((member, index) => (
               <div
                 key={index}
-                className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
+                className="flex flex-col items-center text-center w-[320px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
               >
                 <img
                   src={member.img}
@@ -796,7 +796,7 @@ export default function Team() {
             {stlead.map((member, index) => (
               <div
                 key={index}
-                className="flex flex-col items-center text-center w-[220px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
+                className="flex flex-col items-center text-center w-[320px] sm:w-[240px] md:w-[260px] transition-transform duration-300 hover:scale-105"
               >
                 <img
                   src={member.img}
