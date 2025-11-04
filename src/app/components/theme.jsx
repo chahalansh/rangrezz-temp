@@ -179,7 +179,7 @@ export default function Theme() {
           <div className="relative w-[95vw] sm:w-[80vw] max-w-[870px]">
             {/* Desktop-only content image */}
             <img
-              src="/images/about us.png"
+              src="/images/theme_lappy.png"
               alt="theme content element"
               className="w-full h-auto object-contain"
             />
@@ -188,26 +188,22 @@ export default function Theme() {
             <div className="absolute top-[20%] w-full flex justify-center px-4 sm:px-6 md:px-8 z-30">
               <div className="w-full max-w-[90%] sm:max-w-[700px] text-[#600001] text-center">
                 <h2 className="font-rye leading-tight text-[32px] sm:text-[48px] md:text-[60px] lg:text-[69.1px]">
-                  THEME
+                  {/* THEME */}
                 </h2>
 
                 <div className="mt-3 sm:mt-4 px-2 sm:px-4">
                   <p className="font-rye text-[0.53rem] sm:text-[14px] md:text-lg leading-relaxed text-[#600001] font-extrabold">
-                    <b>
-                      Chitkara University takes pride in its rich legacy and
-                      vibrant culture, inviting you to dive into the enchanting
-                      experience of Rangrezz 2025. As India&apos;s largest
-                      theatre festival, Rangrezz serves as a platform where
-                      memories transform into powerful performances. Here,
-                      emotions take center stage, and stories come to life,
-                      creating a unique tapestry of expression. Rangrezz 2025
-                      embraces the theme{" "}
+                    {/* <b>
+                      When memories seek voices, the stage awaits... Rangrezz 2025 opens its arms to you!”
+                        Welcome to Rangrezz 2025, the grand stage of Chitkara University’s National Theatre Fest, where every heartbeat syncs with rhythm, every story finds expression, and every performance becomes a lasting memory.
+                        This year’s theme – Dastaan: Journey in Rhythm, Stories in Motion – celebrates the flow of emotions, movement, and stories that connect us all.
+                        Here, theatre transcends words, art finds soul, and silence turns into stories that echo beyond the curtain.{" "}
                       <strong>
                         Dastaan — Journey in Rhythm, Stories in Motion
                       </strong>{" "}
                       and encourages participants to remember, reflect, and
-                      voice their innermost thoughts.
-                    </b>
+                      voice their innermost thoughts. */}
+                    {/* </b> */}
                   </p>
                 </div>
               </div>
