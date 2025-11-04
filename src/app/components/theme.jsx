@@ -126,7 +126,6 @@
 // }
 
 
-
 'use client'
 
 import React, { useRef, useEffect, useState } from "react"
@@ -165,80 +164,59 @@ export default function Theme() {
         {/* Mobile overlay image */}
         {isMobile && (
           <img
-            src="/images/about_us_mobile.png"
+            src="/images/theme.png"
             alt="theme mobile overlay"
-            className="absolute top-30 mt-20 bottom-20 left-0 w-full min-h-[40vh] object-cover z-10"
+            className="absolute top-30 mt-20 bottom-20 left-0 w-full min-h-[50vh] object-cover z-10"
           />
         )}
       </div>
 
-      {/* Content (visible on both desktop and mobile, with differences) */}
-      <div
-        className={`absolute z-20 w-full flex justify-center ${
-          isMobile
-            ? "top-[34%] transform -translate-y-[20%] px-4"
-            : "top-1/3 left-0 transform translate-y-0 sm:justify-start"
-        }`}
-      >
+      {/* Content (only visible on desktop now) */}
+      {!isMobile && (
         <div
-          className={`relative w-[95vw] sm:w-[80vw] max-w-[870px] ${
-            isMobile ? "" : ""
-          }`}
+          className="absolute z-20 w-full flex justify-center top-1/3 left-0 transform translate-y-0 sm:justify-start"
         >
-          {/* Desktop-only content image */}
-          {!isMobile && (
+          <div className="relative w-[95vw] sm:w-[80vw] max-w-[870px]">
+            {/* Desktop-only content image */}
             <img
               src="/images/about us.png"
               alt="theme content element"
               className="w-full h-auto object-contain"
             />
-          )}
 
-          {/* Overlay text (shared between desktop & mobile) */}
-          <div
-            className={`absolute top-[20%] w-full flex justify-center px-4 sm:px-6 md:px-8 z-30 ${
-              isMobile ? "relative top-0 mt-4" : ""
-            }`}
-          >
-            <div className="w-full max-w-[90%] sm:max-w-[700px] text-[#600001] text-center">
-              <h2 className="font-rye leading-tight text-[32px] sm:text-[48px] md:text-[60px] lg:text-[69.1px]">
-                THEME
-              </h2>
+            {/* Overlay text (desktop only) */}
+            <div className="absolute top-[20%] w-full flex justify-center px-4 sm:px-6 md:px-8 z-30">
+              <div className="w-full max-w-[90%] sm:max-w-[700px] text-[#600001] text-center">
+                <h2 className="font-rye leading-tight text-[32px] sm:text-[48px] md:text-[60px] lg:text-[69.1px]">
+                  THEME
+                </h2>
 
-              <div
-                className={`mt-3 sm:mt-4 px-2 sm:px-4 ${
-                  isMobile ? "mt-1" : ""
-                }`}
-              >
-                <p
-                  className={`font-rye ${
-                    isMobile
-                      ? "text-[0.9rem]" // bigger font for mobile
-                      : "text-[0.53rem] sm:text-[14px] md:text-lg"
-                  } leading-relaxed text-[#600001] font-extrabold`}
-                >
-                  <b>
-                    Chitkara University takes pride in its rich legacy and
-                    vibrant culture, inviting you to dive into the enchanting
-                    experience of Rangrezz 2025. As India&apos;s largest theatre
-                    festival, Rangrezz serves as a platform where memories
-                    transform into powerful performances. Here, emotions take
-                    center stage, and stories come to life, creating a unique
-                    tapestry of expression. Rangrezz 2025 embraces the theme{" "}
-                    <strong>
-                      Dastaan — Journey in Rhythm, Stories in Motion
-                    </strong>{" "}
-                    and encourages participants to remember, reflect, and voice
-                    their innermost thoughts.
-                  </b>
-                </p>
+                <div className="mt-3 sm:mt-4 px-2 sm:px-4">
+                  <p className="font-rye text-[0.53rem] sm:text-[14px] md:text-lg leading-relaxed text-[#600001] font-extrabold">
+                    <b>
+                      Chitkara University takes pride in its rich legacy and
+                      vibrant culture, inviting you to dive into the enchanting
+                      experience of Rangrezz 2025. As India&apos;s largest
+                      theatre festival, Rangrezz serves as a platform where
+                      memories transform into powerful performances. Here,
+                      emotions take center stage, and stories come to life,
+                      creating a unique tapestry of expression. Rangrezz 2025
+                      embraces the theme{" "}
+                      <strong>
+                        Dastaan — Journey in Rhythm, Stories in Motion
+                      </strong>{" "}
+                      and encourages participants to remember, reflect, and
+                      voice their innermost thoughts.
+                    </b>
+                  </p>
+                </div>
               </div>
             </div>
           </div>
         </div>
-      </div>
+      )}
 
-      {/* Desktop-only elements (untouched) */}
+      {/* Desktop-only decorative elements */}
       {!isMobile && (
         <>
           <img
@@ -270,4 +248,3 @@ export default function Theme() {
     </div>
   );
 }
-
