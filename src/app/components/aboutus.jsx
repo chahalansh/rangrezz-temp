@@ -94,6 +94,7 @@ export default function AboutUs() {
         </div>
       </div>
 {/* Hari OM */}
+{/* Hari OM */}
 
       {/* Desktop-only mask */}
       {!isMobile && (
