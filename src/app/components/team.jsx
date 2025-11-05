@@ -80,7 +80,7 @@ export default function Team() {
     },
     {
       name: "Mr. Parikshit",
-      img: "/images/osastaff/Parikshit.png",
+      img: "/images/osastaff/Parikshit_.png",
     },    {
       name: "Mr. Madhav Panchal",
       img: "/images/osastaff/madhav.png",
