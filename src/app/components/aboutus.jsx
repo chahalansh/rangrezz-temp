@@ -93,6 +93,8 @@ export default function AboutUs() {
           </div>
         </div>
       </div>
+{/* Hari OM */}
+{/* Hari OM */}
 
       {/* Desktop-only mask */}
       {!isMobile && (
@@ -110,6 +112,7 @@ export default function AboutUs() {
     </div>
   );
 }
+
 
 
 

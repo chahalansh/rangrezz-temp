@@ -80,7 +80,7 @@ export default function Team() {
     },
     {
       name: "Mr. Parikshit",
-      img: "/images/osastaff/Parikshit.png",
+      img: "/images/osastaff/Parikshit_.png",
     },    {
       name: "Mr. Madhav Panchal",
       img: "/images/osastaff/madhav.png",
@@ -111,13 +111,13 @@ export default function Team() {
     {
       name: "Ansh Chahal",
       title: "Fest Head",
-      img: "/images/team_members_svg/Sortedpng/ansh_fh.png",
+      img: "/images/team_members_svg/webph/ansh_fh.webp",
       linkedin: "https://www.linkedin.com/in/aarav-sharma",
     },
     {
       name: "Manya Rajput",
       title: "Fest Head",
-      img: "/images/team_members_svg/Sortedpng/manya_fh.png",
+      img: "/images/team_members_svg/webph/manya_fh.webp",
       linkedin: "https://www.linkedin.com/in/priya-verma",
     },
 
@@ -127,7 +127,7 @@ export default function Team() {
     {
       name: "Mukul Garg",
       title: "C2S2 President",
-      img: "/images/team_members_svg/Sortedpng/mukul.png",
+      img: "/images/team_members_svg/webph/mukul.webp",
       linkedin: "https://www.linkedin.com/in/rohan-singh",
     },
   ];
@@ -136,19 +136,19 @@ export default function Team() {
   const strMan = [
     {
       name: "Aman Vashishtha",
-      img: "/images/team_members_svg/Sortedpng/aman_str.png",
+      img: "/images/team_members_svg/webph/aman_str.webp",
     },
     {
       name: "Khushi",
-      img: "/images/team_members_svg/Sortedpng/khushi_str.png",
+      img: "/images/team_members_svg/webph/khushi_str.webp",
     },
     {
       name: "Parneet Kaur",
-      img: "/images/team_members_svg/Sortedpng/parneet_str.png",
+      img: "/images/team_members_svg/webph/parneet_str.webp",
     },
     {
       name: "Parth Mehta",
-      img: "/images/team_members_svg/Sortedpng/parth_str.png",
+      img: "/images/team_members_svg/webph/parth_str.webp",
     },
 
 
@@ -160,39 +160,39 @@ export default function Team() {
   const promoTeam = [
     {
       name: "Dishant Singla",
-      img: "/images/team_members_svg/Sortedpng/dishant_promo.png",
+      img: "/images/team_members_svg/webph/dishant_promo.webp",
     },
     {
       name: "Divyanshu Mehta",
-      img: "/images/team_members_svg/Sortedpng/divyanshu_promo.png",
+      img: "/images/team_members_svg/webph/divyanshu_promo.webp",
     },
     {
       name: "Harshil Mahajan",
-      img: "/images/team_members_svg/Sortedpng/harshil_promo.png",
+      img: "/images/team_members_svg/webph/harshil_promo.webp",
     },
     {
       name: "Ishika Chopra",
-      img: "/images/team_members_svg/Sortedpng/ishika_promo.png",
+      img: "/images/team_members_svg/webph/ishika_promo.webp",
     },
     {
       name: "Kaavy Gambhir",
-      img: "/images/team_members_svg/Sortedpng/kaavy_promo.png",
+      img: "/images/team_members_svg/webph/kaavy_promo.webp",
     },
     {
       name: "Kunwarpreet Singh",
-      img: "/images/team_members_svg/Sortedpng/kunwarpreet_promo.png",
+      img: "/images/team_members_svg/webph/kunwarpreet_promo.webp",
     },
     {
       name: "Lakshay Sharma",
-      img: "/images/team_members_svg/Sortedpng/lakshay_promo.png",
+      img: "/images/team_members_svg/webph/lakshay_promo.webp",
     },
     {
       name: "Nida Gulzar",
-      img: "/images/team_members_svg/Sortedpng/nida_promo.png",
+      img: "/images/team_members_svg/webph/nida_promo.webp",
     },
     {
       name: "Sajal Khan",
-      img: "/images/team_members_svg/Sortedpng/sajal_promo.png",
+      img: "/images/team_members_svg/webph/sajal_promo.webp",
     },
     
     
@@ -202,30 +202,30 @@ export default function Team() {
   const inVal = [
     {
       name: "Aavishka",
-      img: "/images/team_members_svg/Sortedpng/aavishka_iv.png",
+      img: "/images/team_members_svg/webph/aavishka_iv.webp",
     },
     {
       name: "Jaskirat Kaur",
-      img: "/images/team_members_svg/Sortedpng/kirat_iv.png",
+      img: "/images/team_members_svg/webph/kirat_iv.webp",
     },
   ];
 
   const graph = [
     {
       name: "Aditi Saini",
-      img: "/images/team_members_svg/Sortedpng/aditi_gd.png",
+      img: "/images/team_members_svg/webph/aditi_gd.webp",
     },
     {
       name: "Arshia Sharma",
-      img: "/images/team_members_svg/Sortedpng/arshia_gd.png",
+      img: "/images/team_members_svg/webph/arshia_gd.webp",
     },
     {
       name: "Deetya Rupani",
-      img: "/images/Team/deetya_gd.png",
+      img: "/images/team_members_svg/webph/deetya_gd.webp",
     },
     {
       name: "Jai Rohilla",
-      img: "/images/team_members_svg/Sortedpng/jai_gd.png",
+      img: "/images/team_members_svg/webph/jai_gd.webp",
     },
     {
       name: "Kashvi Kalra",
@@ -233,7 +233,7 @@ export default function Team() {
     },
     {
       name: "Mudit Singla",
-      img: "/images/team_members_svg/Sortedpng/mudit_gd.png",
+      img: "/images/team_members_svg/webph/mudit_gd.webp",
     },
     
   ];
@@ -241,15 +241,15 @@ export default function Team() {
   const web = [
     {
       name: "Goyam Jain",
-      img: "/images/team_members_svg/Sortedpng/goyam_web.png",
+      img: "/images/team_members_svg/webph/goyam_web.webp",
     },
     {
       name: "Poorvika Grover",
-      img: "/images/team_members_svg/Sortedpng/poorvika_web.png",
+      img: "/images/team_members_svg/webph/poorvika_web.webp",
     },
     {
       name: "Rachit Goyal",
-      img: "/images/team_members_svg/Sortedpng/rachit_web.png",
+      img: "/images/team_members_svg/webph/rachit_web.webp",
     },
     
   ];
@@ -257,31 +257,31 @@ export default function Team() {
   const media = [
     {
       name: "Aagnya",
-      img: "/images/team_members_svg/Sortedpng/aagnya_media.png",
+      img: "/images/team_members_svg/webph/aagnya_media.webp",
     },
     {
       name: "Abhinav",
-      img: "/images/team_members_svg/Sortedpng/abhinav_media.png",
+      img: "/images/team_members_svg/webph/abhinav_media.webp",
     },
     {
       name: "Dilshan singh Virk",
-      img: "/images/team_members_svg/Sortedpng/dilshan_media.png",
+      img: "/images/team_members_svg/webph/dilshan_media.webp",
     },
     {
       name: "Dushyant",
-      img: "/images/team_members_svg/Sortedpng/dushyant_medi.png",
+      img: "/images/team_members_svg/webph/dushyant_medi.webp",
     },
     {
       name: "Jagjot Singh",
-      img: "/images/team_members_svg/Sortedpng/jagjot_media.png",
+      img: "/images/team_members_svg/webph/jagjot_media.webp",
     },
     {
       name: "Kanan",
-      img: "/images/team_members_svg/Sortedpng/kanan_media.png",
+      img: "/images/team_members_svg/webph/kanan_media.webp",
     },
     {
       name: "Yuvraj",
-      img: "/images/team_members_svg/Sortedpng/yuvraj_media.png",
+      img: "/images/team_members_svg/webph/yuvraj_media.webp",
     },
     
   ];
@@ -290,28 +290,28 @@ export default function Team() {
   const hosp = [
     {
       name: "Amisha Pundir",
-      img: "/images/team_members_svg/Sortedpng/amisha_hosp.png",
+      img: "/images/team_members_svg/webph/amisha_hosp.webp",
     },
     {
       name: "Arsh Sharma",
-      img: "/images/team_members_svg/Sortedpng/arsh_hosp.png",
+      img: "/images/team_members_svg/webph/arsh_hosp.webp",
     },
     {
       name: "Deepanshu Garg",
-      img: "/images/team_members_svg/Sortedpng/deepnshu_hosp.png",
+      img: "/images/team_members_svg/webph/deepnshu_hosp.webp",
     },
 
     {
       name: "Divyedeep Bishnoi",
-      img: "/images/team_members_svg/Sortedpng/divyedeep_hosp.png",
+      img: "/images/team_members_svg/webph/divyedeep_hosp.webp",
     },
     {
       name: "Diya Ghai",
-      img: "/images/team_members_svg/Sortedpng/diya_hosp.png",
+      img: "/images/team_members_svg/webph/diya_hosp.webp",
     },
     {
       name: "Harshita Singla",
-      img: "/images/team_members_svg/Sortedpng/harshita_hosp.png",
+      img: "/images/team_members_svg/webph/harshita_hosp.webp",
     },
     {
       name: "Lavleen Sahoo",
@@ -319,7 +319,7 @@ export default function Team() {
     },
     {
       name: "Nitin Kumar",
-      img: "/images/team_members_svg/Sortedpng/nitin_hosp.png",
+      img: "/images/team_members_svg/webph/nitin_hosp.webp",
     },
     {
       name: "Pragya Paliwal",
@@ -327,11 +327,11 @@ export default function Team() {
     },
     {
       name: "Shefali Sachdeva",
-      img: "/images/team_members_svg/Sortedpng/shefali_hosp.png",
+      img: "/images/team_members_svg/webph/shefali_hosp.webp",
     },
     {
       name: "Tansihque Maini",
-      img: "/images/team_members_svg/Sortedpng/Tanishque_hosp.png",
+      img: "/images/team_members_svg/webph/Tanishque_hosp.webp",
     },
     
   ];
@@ -339,7 +339,7 @@ export default function Team() {
   const cat = [
     {
       name: "Pranjan Gupta",
-      img: "/images/team_members_svg/Sortedpng/pranjan_cat.png",
+      img: "/images/team_members_svg/webph/pranjan_cat.webp",
     },
   ];
 
@@ -347,19 +347,19 @@ export default function Team() {
   const log = [
     {
       name: "Aaryan Verma",
-      img: "/images/team_members_svg/Sortedpng/aaryan_logistics.png",
+      img: "/images/team_members_svg/webph/aaryan_logistics.webp",
     },
     {
       name: "Mitansh Kaushal",
-      img: "/images/team_members_svg/Sortedpng/mtansh_log.png",
+      img: "/images/team_members_svg/webph/mtansh_log.webp",
     },
     {
       name: "Rudraksh Khurana",
-      img: "/images/team_members_svg/Sortedpng/rudraksh_log.png",
+      img: "/images/team_members_svg/webph/rudraksh_log.webp",
     },
     {
       name: "Vaibhav Kochar",
-      img: "/images/team_members_svg/Sortedpng/vaibhav_log.png",
+      img: "/images/team_members_svg/webph/vaibhav_log.webp",
     },
     
   ];
@@ -367,18 +367,18 @@ export default function Team() {
   const stlead = [
     {
       name: "Bhavya Singla",
-      img: "/images/Team/bhavya_sh.png",
+      img: "/images/team_members_svg/webph/bhavya_sh.webp",
     },
     {
       name: "Harshit Sharma",
-      img: "/images/Team/harshil_sh.png",
+      img: "/images/team_members_svg/webph/harshil_sh.webp",
     },
   ];
 
   const enh = [
     {
       name: "Tarnnum Soni",
-      img: "/images/team_members_svg/Sortedpng/tarnum.png",
+      img: "/images/team_members_svg/webph/tarnum.webp",
     },
 
   ];
@@ -507,6 +507,8 @@ export default function Team() {
                 <img
                   src={member.img}
                   alt={member.name}
+                  loading="lazy"
+                  decoding="async"
                   className="w-80 h-80 object-contain bg-[#F2F0EF] rounded-full border-4 border-[#8B0000] mb-4"
                   style={{ display: 'block' }}
                 />
@@ -536,6 +538,9 @@ export default function Team() {
                 <img
                   src={member.img}
                   alt={member.name}
+                  loading="lazy"
+                  decoding="async"
+
                   className="w-64 h-64 object-cover bg-[#F2F0EF] rounded-full border-4 border-[#8B0000] mb-4"
                   style={{ display: 'block' }}
                 />
