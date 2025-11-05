@@ -22,11 +22,11 @@ export default function DastaanEYaadein() {
     }
   }, [])
 
-  const images = Array.from({ length: 12 }, (_, i) => `/images/yaadein/${i + 1}.png`)
-  const images17 = Array.from({ length: 12 }, (_, i) => `/images/yaadein/2017/${i + 1}.png`)
-  const images18 = Array.from({ length: 12 }, (_, i) => `/images/yaadein/2018/${i + 1}.png`)
-  const images19 = Array.from({ length: 12 }, (_, i) => `/images/yaadein/2019/${i + 1}.png`)
-  const images24 = Array.from({ length: 12 }, (_, i) => `/images/yaadein/2024/${i + 1}.png`)
+  const images = Array.from({ length: 12 }, (_, i) => `/images/yaadein/${i + 1}.webp`)
+  const images17 = Array.from({ length: 12 }, (_, i) => `/images/yaadein/2017/${i + 1}.webp`)
+  const images18 = Array.from({ length: 12 }, (_, i) => `/images/yaadein/2018/${i + 1}.webp`)
+  const images19 = Array.from({ length: 12 }, (_, i) => `/images/yaadein/2019/${i + 1}.webp`)
+  const images24 = Array.from({ length: 12 }, (_, i) => `/images/yaadein/2024/${i + 1}.webp`)
 
   return (
     <div className="relative w-full overflow-hidden bg-black">

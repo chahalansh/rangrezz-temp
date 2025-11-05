@@ -294,7 +294,7 @@ export default function Hero() {
               href="/files/brouchure1.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-black font-rye text-xs sm:text-sm md:text-[25px] hover:underline"
+              className="gentle-pulse glow-hover text-black font-rye text-xs sm:text-sm md:text-[25px] hover:underline"
             >
               Brochure
             </a>
@@ -302,7 +302,7 @@ export default function Hero() {
               href="/files/rulebook.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-black font-rye text-xs sm:text-sm md:text-[25px] hover:underline"
+              className="gentle-pulse glow-hover text-black font-rye text-xs sm:text-sm md:text-[25px] hover:underline"
             >
               RuleBook
             </a>

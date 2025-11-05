@@ -203,3 +203,18 @@ body{
 .animate-fadeIn {
   animation: fadeIn 1.5s ease-in-out forwards;
 }
+
+@keyframes gentlePulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+  100% { transform: scale(1); }
+}
+.gentle-pulse {
+  animation: gentlePulse 2.5s ease-in-out infinite;
+}
+
+.glow-hover:hover {
+  color: #6e5636;
+  /* text-shadow: 0px 0px 10px rgba(255, 196, 0, 0.9); */
+  transition: 0.3s ease;
+}
