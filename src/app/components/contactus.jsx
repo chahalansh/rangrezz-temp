@@ -38,7 +38,7 @@ export default function ContactUs() {
           {!isMobile && (
             <>
               <img
-                src="/images/contactfinallap.png"
+                src="/images/contact_us_lappy.png"
                 alt="scroll background desktop"
                 className="w-full h-full object-contain"
               />
@@ -58,21 +58,6 @@ export default function ContactUs() {
             </>
           )}
 
-          {/* Mobile view with enlarged contact image and heading */}
-          {/* {isMobile && (
-            <div className="w-full flex flex-col items-center justify-center mt-8 space-y-4">
-              <h1 className="font-rye text-4xl text-[#8B0000] text-center">
-                CONTACT US
-              </h1>
-              <img
-                src="/images/contactmobile - Copy.png"
-                alt="contact mobile"
-                className="w-full max-w-[95%] h-auto object-cover"
-              />
-            </div>
-          )}
-        </div> */}
-
         {/* Mobile view - show contactmobile.png with embedded text */}
         {isMobile && (
             <div className="w-full flex flex-col items-center justify-center mt-14 sm:mt-8">
@@ -80,7 +65,7 @@ export default function ContactUs() {
                 CONTACT US
               </h1>
               <img
-                src="/images/contactmobile_new.png"
+                src="/images/contact_us_phone.png"
                 alt="contact mobile"
                 className="object-contain"
                 style={{ width: '250vw', maxWidth: 'none' }}

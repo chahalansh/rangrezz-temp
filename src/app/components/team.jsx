@@ -461,7 +461,7 @@ export default function Team() {
           ))}
         </div>
 
-        {/* Faculty cooridinators SECTION */}
+        Faculty cooridinators SECTION
         <div className="w-full flex flex-col items-center pb-16 mt-8">
           <h2
             className="font-rye text-[#8B0000] text-center text-4xl md:text-5xl mb-10"
