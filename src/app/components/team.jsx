@@ -64,7 +64,7 @@ export default function Team() {
     },
     {
       name: "Dr. Saksham Sahni",
-      img: "/images/osastaff/saksham.png",
+      img: "/images/osastaff/Saksham1.png",
     },
     {
       name: "Ms. Gursimran Chauhan",
